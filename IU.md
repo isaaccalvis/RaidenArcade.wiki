@@ -1,1 +1,1 @@
-![UPC](https://www.google.es/search?q=upc&source=lnms&tbm=isch&sa=X&ved=0ahUKEwisuZb-v6jSAhXJXBQKHa8BAbgQ_AUICSgC&biw=1600&bih=794#imgrc=iBayW7fjn5oTNM:)
+![](http://www.ugt.upc.edu/sites/default/files/public/upc-logo.gif)
