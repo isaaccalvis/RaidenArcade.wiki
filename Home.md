@@ -2,17 +2,17 @@
 
 Hello and welcome to Vento Aureo, a team that will replicate Raiden to the fullest!
 
+![Logo Vento Aureo](https://github.com/Soniaremacha/VentoAureo/blob/Images/Logo%20Vento%20Aureo.png)
+
 
 ## Wiki pages
 * [Audio](Audio)
 * [Art](Art)![](https://www.google.es/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&cad=rja&uact=8&ved=0ahUKEwi3lsOpwKjSAhWBHRQKHRViDrcQjRwIBw&url=https%3A%2F%2Fwww.emuparadise.me%2FM.A.M.E._-_Multiple_Arcade_Machine_Emulator_ROMs%2FRaiden%2F15897&psig=AFQjCNHALS54dBLRelcbOz6X3oAgot08sQ&ust=1488017774144898)
 
-![Raiden](https://github.com/Soniaremacha/VentoAureo/blob/Images/Raiden%20Title.png)
-
 
 # Game Title
 
-![](http://imgur.com/vfc8FMR)
+![Raiden](https://github.com/Soniaremacha/VentoAureo/blob/Images/Raiden%20Title.png)
 
 
 # Game Description
