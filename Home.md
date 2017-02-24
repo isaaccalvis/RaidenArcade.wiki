@@ -3,8 +3,8 @@
 Hello and welcome to Vento Aureo, a team that will replicate Raiden to the fullest!
 
 
-## Índice
-* [audio](audio)
+## Wiki pages
+* [Audio](Audio)
 * [Art](Art)
 
 ![](http://prnt.sc/eclc75)
