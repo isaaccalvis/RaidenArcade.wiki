@@ -39,22 +39,22 @@ After defeating the Stage 8 boss, you return to Stage 1 with a harder version of
 ### Eric Marco
 
  - Art
- - Github:[IHakurei](https://github.com/IHakurei)
+ - Github: [IHakurei](https://github.com/IHakurei)
 
 
 ### Sonia Remacha
 
  - Management
- - Github:
+ - Github: [Soniaremacha](https://github.com/Soniaremacha)
 
 
 ### Xavi Fortes
 
  - Code
- - Github:
+ - Github: [SrBraska](https://github.com/SrBraska)
 
 
 ### Isaac Calvís
 
  - Code
- - Github:
+ - Github: [Isaaccalvis](https://github.com/isaaccalvis)
