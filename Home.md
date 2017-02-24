@@ -33,7 +33,7 @@ After defeating the Stage 8 boss, you return to Stage 1 with a harder version of
 ### Sergio Gómez
 
  - Design/QA
- - Github:
+ - Github: [Sersius](https://github.com/Sersius)
 
 
 ### Eric Marco
