@@ -1,0 +1,1 @@
+![](https://www.google.es/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&cad=rja&uact=8&ved=0ahUKEwi3lsOpwKjSAhWBHRQKHRViDrcQjRwIBw&url=https%3A%2F%2Fwww.emuparadise.me%2FM.A.M.E._-_Multiple_Arcade_Machine_Emulator_ROMs%2FRaiden%2F15897&psig=AFQjCNHALS54dBLRelcbOz6X3oAgot08sQ&ust=1488017774144898)
