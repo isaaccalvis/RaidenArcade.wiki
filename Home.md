@@ -39,7 +39,7 @@ After defeating the Stage 8 boss, you return to Stage 1 with a harder version of
 ### Eric Marco
 
  - Art
- - Github:
+ - Github:[IHakurei](https://github.com/IHakurei)
 
 
 ### Sonia Remacha
