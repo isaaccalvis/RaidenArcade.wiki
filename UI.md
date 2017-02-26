@@ -1,1 +1,0 @@
-![](https://github.com/Soniaremacha/VentoAureo/blob/Images/Criatura%20extra%C3%B1a.PNG)
