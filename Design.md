@@ -14,6 +14,7 @@ Quan apareix un d’aquests power ups, si t’esperes un temps (ingame 7 pampall
 Cada cop que mors, si tenies mínim un nivell de power up, en deixares anar un de color random, que podràs pillar després.
 
 *PowerUp vermell (vulcan)*: El power up vermell esta pensat per atacar enemics petits i dèbils, que apareixin en massa, per tant, fa poc mal, però te una gran dispersió. No es la millor opció pera boss’s.
+
 Nivell 1 de power Up, llença dos salves paral•leles i en direcció vertical de 2 bales cada una (4 bales en total).
 Nivell 2 de power Up, llença 3 salves en total, de 2 bales cada una. Una de les salves surt del morro i segueix verticalment, les altres 2 estan simètricament, una a cada banda del morro, amb un angles de uns 30º (m’ho he patillat una mica però ja cola).
 Nivell 3 de power Up, igual que l’anterior, però dispara 3 bales per salva.
@@ -21,7 +22,9 @@ Nivell 4 de powerUp, 5 angles de dispar, 2 bales per salva (les 2 salves noves d
 Nivell 5 de powerUp, com l’anterior però amb 3 bales per salva.
 Nivell 6 de powerUp, 7 angles de dispar, cada salva te 4 bales, les salves 6-7, segueixen a les salves 2-3 en el nivell 2.
 Nivell7 de powerUp, 9 angles de dispar, 4 bales per salva, l’angle de dispar de les salves 8 i 9 segueix al de les 4-5 en el nivell 4.
+
 *PowerUp blau(làser)*: El power Up fa més mal que el vermell, però no te tanta dispersió, per tant, es mes útil contra bosses o enemics pesats i menys contra grans grups de enemics petits. Una bala blaba equival a 2 bales normals. Tenen mes velocitat.
+
 Nivell 1 de power Up, 2 dispars làser des de el morro de la nau.
 Nivell 2 de power Up, 2 dispars làser des de el morro, però de forma continua (es a dir, no surten en paral•lel).
 Nivell 3 de power Up, 2 bales làser per salva(ara si que surten en paral•lel), es pot tirar de forma continua, si es clica un cop el boto surten 5 salves.
