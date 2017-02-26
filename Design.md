@@ -1,11 +1,15 @@
 ![](https://github.com/Soniaremacha/VentoAureo/blob/Images/raiden.png)
 <iframe width="854" height="480" src="https://www.youtube.com/embed/3WmFXNXeQ4M" frameborder="0" allowfullscreen></iframe>
 #Dificultat#
+
 Hi ha 3 rangs de dificultat; Veteran, elite i rookie, no varien ni la intel•ligència dels enemics, ni la seva resistència ni el numero de enemics, canvien el nombre de vides del jugador.
 En el mode rookie comença amb 7 vides i 3 bombes, en el mode veteran comença amb 5 vides i 3 bombes, en el mode elite comença amb 3 vides i 3 bombes.
+
 En els 3 casos el jugador comença amb 3 bombes, així que la única variança es el nombre de vides.
 La dificultat radica en que hi ha molts enemics, i hi ha saturació d’elements en la pantalla, i ha masses osties per a tant poc collider, però la dificultat no esta en ser àgil, sino en memoritzar els nivells, ja que tots els enemics estan preprogramats, i apareixen en les mateixes zones i fan les mateixes accions, la única cosa random son alguns objectes, i encara així la majoria tenen un lloc fix d’spawn.
+
 #Shoot Power Up’s#
+
 L’atac basic consta en 2 bales grogues, que van simètriques. Encara que siguin 2 han de colisionar alhora, es a dir, nomes que una toqui l’enemic exploten les 2. En casos com el 1er nivell de powerUp vermell passa igual, són 2 grups de 2, si nomes toca un, explota aquell grup, però l’altre pot seguir avançant.
 PowerUp’s basics: hi ha 2 power ups basics, el vermell i el blau. El nivell de power up basic es conjunt, i cada cop que agafes una de les peces, independentment del color, puja un nivell, al morir es perden. El power Up s’aplica al disparar, i s’aplicarà el del últim color que hagis agafat, es a dir, si has agafat 2 vermells i un blau, se t’aplicarà el power up blau de nivell 3. En cas d’arribar al nivell màxim i agafar més items es donen punts extra.
 Quan apareix, fins a que l’agafis fa un moviment circular constant.
@@ -84,17 +88,25 @@ La explosió també destrueix les bales enemigues.
 
 *Desert Spider* (Mega Tanc, 1er Boss), el moviment del boss es completament lineal, a traves de unes vies pre-marcades.
 El seu atac es basa en primer, rafegues als costats, en uns 30º del morro simètricament a cada banda  , son 4 rafegues (pot llençar 2 atacs com aquest una mica junts, per tant son 2 atacs de 4 rafegues alhora), i després, atacs lineals d’unes boles vermelles una mica més grans, que apunten directament a tu, 5 rafegues. Despres de les rafagues aquestes fa uns atacs lineals desde els canons laterals frontals i els que te al mig horitzontal, on dispara 4 ragagues en aquella direcció. A mesura que avança fa els atacs més seguits.
+
 En teoria son 2 bessons, un marro (el 1er), i un verd. Fan el mateix, en la versió de pc només n’hi ha 1, el marro (crec).
 
 *Flying Fox* (Nau horitzontal, 2on Boss), 
 
 #Items#
+
 *Medalles*, es troben en certs punts del mapa, sumen 500 punts a la puntuació total.
+
 *Power Ups d’arma*, si ja estan al màxim donen 5000 punts.
+
 *Power Ups de míssil*, si ja estan al màxim donen 5000 punts.
+
 *Fairy*, Dona 10.000 punts i si has perdut vida et torna forces.
+
 *Drac blau* : dona 3000 punts, es troba pel terra.
+
 *Perfect PowerUp*, color blau amb una P, puja el nivell de arma i de míssil al màxim, si ja es tenen al màxim dona 10000 punts.
+
 *1Up*, un quadrat verd, dona una vida extra (Només apareix al nivell 4 així que ens la pela).
 
 #Enemics#
@@ -117,5 +129,7 @@ Les unitats de vida estan en tir basic, que equival a 2 bales grocs (El dispar m
 
 *Naus ocell* (2n nivell): tenen un sol punt de resistència, apareixen en grups de 8, (4 per banda), van en fila, i es tiren en kamikaze seguint un camí premarcat i després et segueixen.
 
-*Tank rotador*: 
+*Tank rotador*:
+
+#Diferencies entre versions web i pc#
 En la versió de web, al pillar un powerUp de diferent color es reseteja el nivell, el enemics tenen més resistència, i els powerUps tenen menys nivells (en el web, les bales blaves es poden disparar sense cap cooldown). Apart canvia la proporció de joc (web vertical, pc horitzontal).
