@@ -19,39 +19,39 @@ Cada cop que mors, si tenies mínim un nivell de power up, en deixares anar un d
 
 *PowerUp vermell (vulcan)*: El power up vermell esta pensat per atacar enemics petits i dèbils, que apareixin en massa, per tant, fa poc mal, però te una gran dispersió. No es la millor opció pera boss’s.
 
-Nivell 1 de power Up, llença dos salves paral•leles i en direcció vertical de 2 bales cada una (4 bales en total).
+_Nivell 1 de power Up_, llença dos salves paral•leles i en direcció vertical de 2 bales cada una (4 bales en total).
 
-Nivell 2 de power Up, llença 3 salves en total, de 2 bales cada una. Una de les salves surt del morro i segueix verticalment, les altres 2 estan simètricament, una a cada banda del morro, amb un angles de uns 30º (m’ho he patillat una mica però ja cola).
+_Nivell 2 de power Up_, llença 3 salves en total, de 2 bales cada una. Una de les salves surt del morro i segueix verticalment, les altres 2 estan simètricament, una a cada banda del morro, amb un angles de uns 30º (m’ho he patillat una mica però ja cola).
 
-Nivell 3 de power Up, igual que l’anterior, però dispara 3 bales per salva.
+_Nivell 3 de power Up_, igual que l’anterior, però dispara 3 bales per salva.
 
-Nivell 4 de powerUp, 5 angles de dispar, 2 bales per salva (les 2 salves noves desviades uns 35º).
+_Nivell 4 de powerUp_, 5 angles de dispar, 2 bales per salva (les 2 salves noves desviades uns 35º).
 
-Nivell 5 de powerUp, com l’anterior però amb 3 bales per salva.
+_Nivell 5 de powerUp_, com l’anterior però amb 3 bales per salva.
 
-Nivell 6 de powerUp, 7 angles de dispar, cada salva te 4 bales, les salves 6-7, segueixen a les salves 2-3 en el nivell 2.
+_Nivell 6 de powerUp_, 7 angles de dispar, cada salva te 4 bales, les salves 6-7, segueixen a les salves 2-3 en el nivell 2.
 
-Nivell 7 de powerUp, 9 angles de dispar, 4 bales per salva, l’angle de dispar de les salves 8 i 9 segueix al de les 4-5 en el nivell 4.
+_Nivell 7 de powerUp_, 9 angles de dispar, 4 bales per salva, l’angle de dispar de les salves 8 i 9 segueix al de les 4-5 en el nivell 4.
 
 *PowerUp blau(làser)*: El power Up fa més mal que el vermell, però no te tanta dispersió, per tant, es mes útil contra bosses o enemics pesats i menys contra grans grups de enemics petits. Una bala blaba equival a 2 bales normals. Tenen mes velocitat.
 
-Nivell 1 de power Up, 2 dispars làser des de el morro de la nau.
+_Nivell 1_ de power Up, 2 dispars làser des de el morro de la nau.
 
-Nivell 2 de power Up, 2 dispars làser des de el morro, però de forma continua (es a dir, no surten en paral•lel).
+_Nivell 2_ de power Up, 2 dispars làser des de el morro, però de forma continua (es a dir, no surten en paral•lel).
 
-Nivell 3 de power Up, 2 bales làser per salva(ara si que surten en paral•lel), es pot tirar de forma continua, si es clica un cop el boto surten 5 salves.
+_Nivell 3_ de power Up, 2 bales làser per salva(ara si que surten en paral•lel), es pot tirar de forma continua, si es clica un cop el boto surten 5 salves.
 
-Nivell 4 de powerUp, foc continu, primer 2 salves amb 3 bales, després 3 salves amb 2 bales.
+_Nivell 4_ de powerUp, foc continu, primer 2 salves amb 3 bales, després 3 salves amb 2 bales.
 
-Nivell 5 de powerUp, com l’anterior però amb 3 bales per salva.
+_Nivell 5_ de powerUp, com l’anterior però amb 3 bales per salva.
 
-Nivell 6 de powerUp, primer 2 salves amb 4 bales, després 3 salves amb 3 bales.
+_Nivell 6_ de powerUp, primer 2 salves amb 4 bales, després 3 salves amb 3 bales.
 
-Nivell 7 de powerUp, totes les salves tenen 4 bales.
+_Nivell 7_ de powerUp, totes les salves tenen 4 bales.
 
-Nivell 8, “large làser beam”, continu, però curt.
+_Nivell 8_, “large làser beam”, continu, però curt.
 
-Nivell 9, “large làser beam”, continu i llarg.
+_Nivell 9_, “large làser beam”, continu i llarg.
 
 #Míssil Power Up’s#
 
@@ -60,19 +60,19 @@ Igual que amb els powerUps vermell i blau, amb aquests si t’esperes una estona
 
 *Nuclear míssil*; Representat amb una M groga, Segueix una trajectòria precalculada, verticalment, xoca i explota amb el primer objecte que toca. Fa més mal que el Homing míssil, va bé contra objectius grans com boss’s, fa 1 punt de mal, però te area de mal (explosio).
 
-Nivell 1; 2 míssils , un a cada banda del morro de la nau, desviats uns 5º.
+_Nivell 1_; 2 míssils , un a cada banda del morro de la nau, desviats uns 5º.
 
-Nivell 2; 4 míssils, 1 inicial, i 4 mes que el segueixen, verticalment.
+_Nivell 2_; 4 míssils, 1 inicial, i 4 mes que el segueixen, verticalment.
 
-Nivell 3; 4 míssils igual, però ara els 2 finals es desvien més.
+_Nivell 3_; 4 míssils igual, però ara els 2 finals es desvien més.
 
 *Homing míssil*; es troba amb una H verda. Els míssils homing segueixen als enemics automàticament. Aquests a diferencia dels nuclears no tenen area d’explosió.
 
-Nivell 1: 2 míssils amb seguiment limitat.
+_Nivell 1_: 2 míssils amb seguiment limitat.
 
-Nivell 2: 4 míssils, més ràpids i amb millor seguiment.
+_Nivell 2_: 4 míssils, més ràpids i amb millor seguiment.
 
-Nivell 3: 4 míssils, més grans, amb les mateixes capacitats de seguiment.
+_Nivell 3_: 4 míssils, més grans, amb les mateixes capacitats de seguiment.
 
 #Bombes#
 Al inici del joc es comença amb 3 bombes, i sen poden recollir més fins a un límit de 7. Dona punts extra si en reculls més (5000), però al acabar la partida, per cada bomba es donaran punts extra (1000).
