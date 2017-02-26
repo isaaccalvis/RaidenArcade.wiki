@@ -8,6 +8,7 @@ Hello and welcome to Vento Aureo, a team that will replicate Raiden to the fulle
 ## Wiki pages
 * [Audio](Audio)
 * [Art](Art)
+* [IU] (IU)
 
 
 # Game Title
