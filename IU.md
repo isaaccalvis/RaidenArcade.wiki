@@ -45,4 +45,6 @@ In case the player dies, the game will stop and the image of defeat will appear 
 
 ![](https://github.com/Soniaremacha/VentoAureo/blob/Images/IU%20Images/Defeat.PNG)
 
+* **Pantalla final del juego**
 
+No me lo he podido pasar :l
