@@ -134,3 +134,6 @@ Les unitats de vida estan en tir basic, que equival a 2 bales grocs (El dispar m
 #Diferencies entre versions web i pc#
 En la versió de web, al pillar un powerUp de diferent color es reseteja el nivell, el enemics tenen més resistència, i els powerUps tenen menys nivells (en el web, les bales blaves es poden disparar sense cap cooldown). Apart canvia la proporció de joc (web vertical, pc horitzontal).
 
+#Controls#
+Raiden can be played for to players, with 3 buttons and one eight way joystick.
+The joystick is used to move your plane around the screen but you always shoot forward. There are 3 buttons: the White one is for start the match, the red one for shoot, and the blue and the last one for using the special attack that is a bomb.
