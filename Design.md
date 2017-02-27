@@ -133,3 +133,4 @@ Les unitats de vida estan en tir basic, que equival a 2 bales grocs (El dispar m
 
 #Diferencies entre versions web i pc#
 En la versió de web, al pillar un powerUp de diferent color es reseteja el nivell, el enemics tenen més resistència, i els powerUps tenen menys nivells (en el web, les bales blaves es poden disparar sense cap cooldown). Apart canvia la proporció de joc (web vertical, pc horitzontal).
+
