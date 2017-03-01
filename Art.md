@@ -10,7 +10,7 @@ In the second stage the player flyes over what looks like a military base, in th
 And finally in the final stage the player finally faces the enemy’s final fortress wich occupes almost all the screen but this fortress appears to be build in the surface of an asteroid or something similar so the enviroment in this last part of the game is very different from the others and in it we can trully apreciatte the sci-fi theme that represents the game.
 
 Stage 1
-![](https://github.com/Soniaremacha/VentoAureo/blob/Images/image.png)
+![](https://github.com/Soniaremacha/VentoAureo/blob/Images/st1.png)
 
 
 Stage 2
