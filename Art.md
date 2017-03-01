@@ -12,6 +12,9 @@ Stage 1
 
 ![](https://github.com/Soniaremacha/VentoAureo/blob/Images/image.png)
 Stage 2
+![](https://github.com/Soniaremacha/VentoAureo/blob/Images/image.png)
+Stage 3
+![](https://github.com/Soniaremacha/VentoAureo/blob/Images/st3.png)
 
 
 #Player and Enemies
