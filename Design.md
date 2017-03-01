@@ -111,27 +111,28 @@ En teoria son 2 bessons, un marro (el 1er), i un verd. Fan el mateix, en la vers
 
 #Enemics#
 
-Exposaré els enemics de mes comuns i simples a més complexos. (Els noms són inventats).
+I’ll explain from the most common and simple foes to the hardest and complex (the names aren’t real).
+To measure the health points of the units, I’ve taken as a guide the first power up you have: 2 yellow bullets, the weakest power in game.
 
-Les unitats de vida estan en tir basic, que equival a 2 bales grocs (El dispar mes baix).
+###*LEVEL 1*
 
-*Tanc terrestre petit*: te una torreta, amb la que dispara una bala petita cap a tu. Intenta fixar la teva direcció, si no la fixa no dispara, per tant si no pares de moure no et dispararà, reps 100 punts. Quan li dones un primer cop perd la torreta, per tant no ataca, però es segueix movent, cal un segon dispar per a matar-lo del tot i rebre 100 punts més. La col•lisió amb ell no fa mal.
+* *Tiny Land Tank* (HP = 2): It has a turret that fires a little bullet at you. The tank tries to aim to you to fire the bullet, which can’t be fired without fixing the objective, so a strategy could be moving around all the time so it can’t aim at you. If you dodge the bullet, you obtain 100 points, and if you fire at it, the tank loses its turret, becoming unavailable to attack. Still, the tank is alive and moving, and you have to fire at it again to destroy the tank completely and obtain 100 more points. The collision with it does not destroy you.
 
-*Kamikaze*: es una unitat que apareix des de un dels extrems de la pantalla (superior o inferior, i es llença contra tu a gran velocitat, òbviament la col•lisió fa mal). Amb un dispar el mates .En la versió de pc no dispara, en altres, si t’estàs quiet pot arribar a disparar-te. Dona 150 punts.
+* *Kamikaze* (HP = 1): This is a unit that appears from the edge of the game screen (upper side or down side) and it goes for you very quickly, so its collision can destroy you. Despite this, he is fragile and can be defeated with one shot. Kamikaze gives you 150 points.
 
-*Nau Groga*: li has de donar 8 cops amb l’arma inicial per derrotar-lo, dispara 3 bales, la del centre va cap a tu, i les dues una a cada banda uns 30º. Cada cert temps fa uns esprints laterals per esquivar-te, preprogramats. Dona 500 punts.
+* *Yellow Airship* (HP = 8): You have to take 8 basic hits to defeat it. This airship shoots 3 bullets. One is vertical and aimed at you, and the other two are deflected to the left and right 30º aprox. From time to time, it sprints horizontally so it can dodge your bullets (these sprints are pre-programmed). It gives you 500 points.
 
-*Nau verda*: Tira una ràfega de 4 bales des de cada ala cap a tu. Quan esta molt prop teu fa kamikaze y es llença cap a tu. Si no l’has mort, tornarà per la part de darrera, i anirà pujant fins arribar a la part superior, seguirà disparant rafegues, però ara 2 rafegues de 4 bales en uns 30º des de el cul, de forma vertical, sense apuntar. Un cop arriba a dalt desapareix. Dona 500 punts. Vida 13 o 14 punts.
+* *Green Airship* (HP = 13-14) : It fires a 4 bullets burst from its wings aimed at you. When this airship is near you, it goes kamikaze mode and runs to your position. If it didn’t catch you, it will continue flying to the end of the screen, and then return to fly at you again while firing the burst. This time, 2 bursts of 4 bullets, a completely vertical shot without aiming. When he reaches the top, he disappears. This airship gives you 500 points.
 
-*Torreta fixa*: Tenen 2 punts de resistència, donen 100 punts, no es mouen, i segueixen disparant fins a morir. A diferencia de les torretes mòbils, aquestes per molt que donin voltes disparen cada x temps.
+* *Fixed Turret* (HP = 2): They give you 100 points. A fixed turret can’t move, but they fire at you until they are destroyed. The difference between the Tiny Land Tank is that these turrets have a time based shooting, instead of an aiming based shooting. They will shoot every X time regardless of where they are aiming at.
 
-*Nau disc*: aprox tenen 35 punts de vida, llencen agrupacions de 2 bales (cada una desde una banda de la nau). Aquestes bales es poden destruir si les dispares.
+* *Disk Airship* (HP = 35 aprox.): They fire 2 bullets simultaneously from the left and another 2 from the right of the airship. These bullets can be eliminated if you shoot at them.
 
-*Naus ocell* (2n nivell): tenen un sol punt de resistència, apareixen en grups de 8, (4 per banda), van en fila, i es tiren en kamikaze seguint un camí premarcat i després et segueixen.
+###*LEVEL 2*
 
-*Tank rotador*:
+* *Bird Airship* (HP = 1): They appear as a group of 8 (4 on the left side of the screen and 4 on the right). They go together and aim at you kamikaze style within a prefixed path. When the path is completed, they follow you until they die or are killed.
+Rotating Tank:
 
-#Diferencies entre versions web i pc#
 En la versió de web, al pillar un powerUp de diferent color es reseteja el nivell, el enemics tenen més resistència, i els powerUps tenen menys nivells (en el web, les bales blaves es poden disparar sense cap cooldown). Apart canvia la proporció de joc (web vertical, pc horitzontal).
 
 #Controls#
