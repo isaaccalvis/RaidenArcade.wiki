@@ -10,7 +10,7 @@ Hello and welcome to Vento Aureo, a team that will replicate Raiden to the fulle
 * [Art](Art)
 * [IU] (IU)
 * [Design](Design)
-* [General Analysis] (General Analysis]
+* [General Analysis] (General Analysis)
 
 
 
