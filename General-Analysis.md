@@ -13,3 +13,6 @@ Raiden es denominado como un juego del tipo Shoot’ them up, que significa que 
 
 * Side Scroller: Es el contrario del subgénero anterior, el personaje solo se desplaza de forma horizontal. Gradius es un buen ejemplo de este subgénero.
 
+##Technical Profile ##
+
+## History of the game ##
