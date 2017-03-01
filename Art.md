@@ -10,7 +10,7 @@ In the second stage the player flyes over what looks like a military base, in th
 And finally in the final stage the player finally faces the enemy’s final fortress wich occupes almost all the screen but this fortress appears to be build in the surface of an asteroid or something similar so the enviroment in this last part of the game is very different from the others and in it we can trully apreciatte the sci-fi theme that represents the game.
 https://github.com/Soniaremacha/VentoAureo/blob/Images/image.png
 
-Player and Enemies
+#Player and Enemies
 This is the sprite sheet of the spaceship used by the player 1 the player 2 ship is the same but in blue an important detail in this game is that the spaceship gets some variations if the player gets the full powerup.
 In the other hand the enemies in this game obviously also are base on  sci-fi from a tank that can both act in the ground or in the ocean from a high-tech antiaircraft that will constantly cause trouble to the player in stage 3. 
 It is true that they evolve in the diferent stages but we can divide the enemies in tanks,aircrafts, and turrets.but as said before these enemies change as the game progresses changing colours and maybe adding more elements to the sprite in order to make it look more advanced.
