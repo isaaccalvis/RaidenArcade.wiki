@@ -25,6 +25,12 @@ Stage 4
 ![](https://github.com/Soniaremacha/VentoAureo/blob/Images/st4.png)
 
 
+Stage 5
+![](https://github.com/Soniaremacha/VentoAureo/blob/Images/st5.png)
+
+
+
+
 #Player and Enemies
 This is the sprite sheet of the spaceship used by the player 1 the player 2 ship is the same but in blue an important detail in this game is that the spaceship gets some variations if the player gets the full powerup.
 In the other hand the enemies in this game obviously also are base on  sci-fi from a tank that can both act in the ground or in the ocean from a high-tech antiaircraft that will constantly cause trouble to the player in stage 3. 
