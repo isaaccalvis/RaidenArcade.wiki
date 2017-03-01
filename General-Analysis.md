@@ -6,13 +6,10 @@ Raiden es denominado como un juego del tipo Shoot’ them up, que significa que 
 ![](https://github.com/Soniaremacha/VentoAureo/blob/Images/General%20Analysis/Space%20invaders.jpg)
 
 * Rail shooter: La ruta del jugador esta predeterminada y tene que ir abatiendo a los enemigos mientras se desplaza. Un ejemplo mas moderno de este tipo es Time crisis.
-![](https://github.com/Soniaremacha/VentoAureo/blob/Images/General%20Analysis/Time%20crisis.png)
 
 * Tube Shooter: El desplazamiento del personaje esta limitado a recorrer una superficie de forma tubular. El título mas conocido de Tube Shooter es Torus Trooper
-![](https://github.com/Soniaremacha/VentoAureo/blob/Images/General%20Analysis/Torus-Trooper_2.png)
 
 * Top Scroller: El movimiento del personaje es únicamente vertical y la cámara esta mostrada desde una vista superior. Riaden es uno de estos videojuegos.
-![](https://github.com/Soniaremacha/VentoAureo/blob/Images/General%20Analysis/Raiden.jpg)
 
 * Side Scroller: Es el contrario del subgénero anterior, el personaje solo se desplaza de forma horizontal. Gradius es un buen ejemplo de este subgénero.
-![](https://github.com/Soniaremacha/VentoAureo/blob/Images/General%20Analysis/Gradius.jpg)
+
