@@ -30,6 +30,15 @@ Stage 5
 
 
 
+Stage 6
+![](https://github.com/Soniaremacha/VentoAureo/blob/Images/st6.png)
+
+
+Stage 7
+![](https://github.com/Soniaremacha/VentoAureo/blob/Images/st7.png)
+
+
+
 
 #Player and Enemies
 This is the sprite sheet of the spaceship used by the player 1 the player 2 ship is the same but in blue an important detail in this game is that the spaceship gets some variations if the player gets the full powerup.
