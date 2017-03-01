@@ -21,7 +21,7 @@ Cada cop que mors, si tenies mínim un nivell de power up, en deixares anar un d
 
 _Nivell 1 de power Up_, llença dos salves paral•leles i en direcció vertical de 2 bales cada una (4 bales en total).
 
-_Nivell 2 de power Up_, llença 3 salves en total, de 2 bales cada una. Una de les salves surt del morro i segueix verticalment, les altres 2 estan simètricament, una a cada banda del morro, amb un angles de uns 30º (m’ho he patillat una mica però ja cola).
+_Nivell 2 de power Up_, llença 3 salves en total, de 2 bales cada una. Una de les salves surt del morro i segueix verticalment, les altres 2 estan simètricament, una a cada banda del morro, amb un angles de uns 30º (m’ho he patillat una mica però ja cola). <-- Que grande ereh
 
 _Nivell 3 de power Up_, igual que l’anterior, però dispara 3 bales per salva.
 
