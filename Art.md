@@ -14,7 +14,7 @@ Stage 1
 
 
 Stage 2
-![](https://github.com/Soniaremacha/VentoAureo/blob/Images/image.png)
+![](https://github.com/Soniaremacha/VentoAureo/blob/Images/st2.png)
 
 
 Stage 3
