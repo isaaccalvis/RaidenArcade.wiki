@@ -5,7 +5,7 @@ Raiden es denominado como un juego del tipo Shoot’ them up, que significa que 
 * Fixed shooter:  En este subgénero el movimiento del personaje esta anclado a un solo eje y solo puede desplazarse por el. Los enemigos vienen y te atacan desde una unica dirección, un ejemplo de Fixed shooter es Space Invaders.
 ![](https://github.com/Soniaremacha/VentoAureo/blob/Images/General%20Analysis/Space.jpg)
 
-Rail shooter: La ruta del jugador esta predeterminada y tene que ir abatiendo a los enemigos mientras se desplaza. Un ejemplo mas moderno de este tipo es Time crisis.
+* Rail shooter: La ruta del jugador esta predeterminada y tene que ir abatiendo a los enemigos mientras se desplaza. Un ejemplo mas moderno de este tipo es Time crisis.
 ![](https://github.com/Soniaremacha/VentoAureo/blob/Images/General%20Analysis/Time%20crisis.png)
 
 * Tube Shooter: El desplazamiento del personaje esta limitado a recorrer una superficie de forma tubular. El título mas conocido de Tube Shooter es Torus Trooper
