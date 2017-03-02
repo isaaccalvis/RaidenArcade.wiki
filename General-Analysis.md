@@ -40,8 +40,8 @@ Raiden es denominado como un juego del tipo Shoot them up, que significa que el 
   - Microsoft Windows: May 2013
 * Modes: Single player and 2 player co-op
 * CPU: (2x) V30 (@ 10 MHz)
-* Sound	YM3812 (@ 3.579545 MHz), OKI6295 (@ 1 MHz)
-* Display	Raster, 256 x 224 pixels (Vertical), 2048 colors
+* Sound: YM3812 (@ 3.579545 MHz), OKI6295 (@ 1 MHz)
+* Display: Raster 256 x 224 pixels (Vertical) 2048 colors
 
 
 ## History of the game ##
