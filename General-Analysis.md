@@ -3,19 +3,19 @@
 * Developer: Seibu Kaihatsu.
 * Genere: Shoot them up top scroller.
 * Publishers:
-  - Arcade: Seibu Kaihatsu (Japan) Fabtek (Noth America) Liang HWA (Taiwan)
-  - Play Station: HAMASTER Corporation
-  - PC: DotEmu
+  - Arcade: Seibu Kaihatsu (Japan) Fabtek (Noth America) Liang HWA (Taiwan).
+  - Play Station: HAMASTER Corporation.
+  - PC: DotEmu.
 * Plataforms: Arcade, Atari Falcon, Atari Jaguar, Atari Lynx, MS-DOS, PC, Play Station, Mobile phone and Microsoft Windows.
-* Composer: Akira Sato
+* Composer: Akira Sato.
 * Release dates:
-  - Arcade: Setember 1990
-  - Play Station Network: November 2002
-  - Microsoft Windows: May 2013
-* Modes: Single player and 2 player co-op
-* CPU: (2x) V30 (@ 10 MHz)
-* Sound: YM3812 (@ 3.579545 MHz), OKI6295 (@ 1 MHz)
-* Display: Raster 256 x 224 pixels (Vertical) 2048 colors
+  - Arcade: Setember 1990.
+  - Play Station Network: November 2002.
+  - Microsoft Windows: May 2013.
+* Modes: Single player and 2 player co-op.
+* CPU: (2x) V30 (@ 10 MHz).
+* Sound: YM3812 (@ 3.579545 MHz), OKI6295 (@ 1 MHz).
+* Display: Raster 256 x 224 pixels (Vertical) 2048 colors.
 
 ## Genere ##
 
