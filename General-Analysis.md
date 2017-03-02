@@ -44,4 +44,4 @@ Raiden es denominado como un juego del tipo Shoot them up, que significa que el 
 
 ## History of the game ##
 
-El videojuego Raiden esta ambientado en un futuro no muy lejano, una raza extraterrestre ha invadido la tierra gracias a su tecnología avanzada. La inteligencia militar Japonesa ha fabricado una nave (Raiden Supersonic Attack Figther) para intentar expulsarlos, es la ultima esperanza de la raza humana.   
+El videojuego Raiden está ambientado en un futuro no muy lejano, una raza extraterrestre ha invadido la tierra y la humanidad está cerca de la extinción. La inteligencia militar Japonesa ha fabricado una nueva nave (Raiden Supersonic Attack Figther) para intentar expulsarlos y salvar a la raza humana.  
