@@ -1,7 +1,7 @@
 ##Technical Profile ##
 
-* Developer: Seibu Kaihatsu
-* Genere: Vertical scrolling shooter
+* Developer: Seibu Kaihatsu.
+* Genere: Shoot them up top scroller.
 * Publishers:
   - Arcade: Seibu Kaihatsu (Japan) Fabtek (Noth America) Liang HWA (Taiwan)
   - Play Station: HAMASTER Corporation
