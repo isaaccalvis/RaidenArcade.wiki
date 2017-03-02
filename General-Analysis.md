@@ -48,7 +48,7 @@ El videojuego Raiden está ambientado en un futuro no muy lejano, una raza extra
 
 La saga de videojuegos Raidn es una saga producida por la compañía Seibu Kaihatsu, su primer lazamiento fue el ya nombrado Raiden en 1990 para una multitud de plataformas. Paro la compañía decidió continuar la saga Raiden mas titulos. 
 
-- Raiden II: Fue publicado en 1993 para el Arcade, en este nuevo título habia una mejora notable de los gràficos y se incorporaban dos armas nuevas; Plasma Beam, which can lock on to a target but does damage slowly; Cluster Bomb, which does less damage than regular bombs but strike a larger area).
+* Raiden II: Fue publicado en 1993 para el Arcade, en este nuevo título habia una mejora notable de los gràficos y se incorporaban dos armas nuevas; Plasma Beam, which can lock on to a target but does damage slowly; Cluster Bomb, which does less damage than regular bombs but strike a larger area).
  
-- Raiden III: 
+* Raiden III: 
  
