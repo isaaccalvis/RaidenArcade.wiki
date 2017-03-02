@@ -1,3 +1,22 @@
+##Technical Profile ##
+
+* Developer: Seibu Kaihatsu
+* Genere: Vertical scrolling shooter
+* Publishers:
+  - Arcade: Seibu Kaihatsu (Japan) Fabtek (Noth America) Liang HWA (Taiwan)
+  - Play Station: HAMASTER Corporation
+  - PC: DotEmu
+* Plataforms: Arcade, Atari Falcon, Atari Jaguar, Atari Lynx, MS-DOS, PC, Play Station, Mobile phone and Microsoft Windows.
+* Composer: Akira Sato
+* Release dates:
+  - Arcade: Setember 1990
+  - Play Station Network: November 2002
+  - Microsoft Windows: May 2013
+* Modes: Single player and 2 player co-op
+* CPU: (2x) V30 (@ 10 MHz)
+* Sound: YM3812 (@ 3.579545 MHz), OKI6295 (@ 1 MHz)
+* Display: Raster 256 x 224 pixels (Vertical) 2048 colors
+
 ## Genere ##
 
 Raiden es denominado como un juego del tipo Shoot them up, que significa que el usuario tendrá que destruir a multitud de adversarios a la vez e intentar no ser abatido. Mas específicamente Raiden pertenece al sub género Top scroller shoot 'em up”, que son aquellos videojuegos donde se nos muestra el escenario y los personajes desde una vista superior. El género Shoot 'em up se popularizó en la década de los 80 y principios de los 90, pero el primer videojuego de este genero se publico en 1960 llamado Space Wars!. El titulo Space Invaders, publicado en 1978 es el más conocido de este genero y el que se dice que fue el impulsor de este. A partir de aquí y en adelante la complejidad y originalidad de los títulos fue en aumento,  apareciendo así subgéneros:
@@ -22,26 +41,5 @@ Raiden es denominado como un juego del tipo Shoot them up, que significa que el 
 * Side Scroller: Es el contrario del subgénero anterior, el personaje solo se desplaza de forma horizontal. Gradius es un buen ejemplo de este subgénero.
 
 ![Gradius](https://r.mprd.se/Nintendo%20Entertainment%20System/Snaps/Gradius%20(U).png)
-
-
-##Technical Profile ##
-
-* Developer: Seibu Kaihatsu
-* Genere: Vertical scrolling shooter
-* Publishers:
-  - Arcade: Seibu Kaihatsu (Japan) Fabtek (Noth America) Liang HWA (Taiwan)
-  - Play Station: HAMASTER Corporation
-  - PC: DotEmu
-* Plataforms: Arcade, Atari Falcon, Atari Jaguar, Atari Lynx, MS-DOS, PC, Play Station, Mobile phone and Microsoft Windows.
-* Composer: Akira Sato
-* Release dates:
-  - Arcade: Setember 1990
-  - Play Station Network: November 2002
-  - Microsoft Windows: May 2013
-* Modes: Single player and 2 player co-op
-* CPU: (2x) V30 (@ 10 MHz)
-* Sound: YM3812 (@ 3.579545 MHz), OKI6295 (@ 1 MHz)
-* Display: Raster 256 x 224 pixels (Vertical) 2048 colors
-
 
 ## History of the game ##
