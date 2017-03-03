@@ -7,7 +7,7 @@
 
 ## Wiki pages
 * ![](https://trello-attachments.s3.amazonaws.com/5898d36d5814b6bf69dbdd34/58b9c86532984be587b81f01/2efd4c7f6146e2b31789f31e39701b38/2a7683ba-004f-11e7-9d2e-1b9d85534f05.gif) [Audio](Audio)
-* [Art](Art)
+* ![](http://piskel-imgstore-b.appspot.com/img/87c31500-0052-11e7-849e-1b9d85534f05.gif) [Art](Art)
 * [IU] (IU)
 * [Design](Design)
 * [General Analysis] (General Analysis)
