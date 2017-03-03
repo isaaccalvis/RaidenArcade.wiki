@@ -1,6 +1,6 @@
 # Vento Aureo Project 1: Raiden
 
-Hello and welcome to Vento Aureo, a team that will replicate Raiden to the fullest!
+Hello and welcome to Vento Aureo ![](http://piskel-imgstore-b.appspot.com/img/f2ec4821-004c-11e7-ad36-1b9d85534f05.gif) , a team that will replicate Raiden to the fullest!
 
 ![Logo Vento Aureo](https://github.com/Soniaremacha/VentoAureo/blob/Images/Logo%20Vento%20Aureo.png)
 
