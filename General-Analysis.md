@@ -43,32 +43,32 @@ Raiden is a Shoot them up game, which means that the user will have to destroy a
 
 ## History of the game ##
 
-El videojuego Raiden está ambientado en un futuro no muy lejano, una raza extraterrestre ha invadido la tierra y la humanidad está cerca de la extinción. (The video game Raiden is set in the not too distant future, an alien race has invaded the earth and humanity is close to extinction.) La inteligencia militar Japonesa ha fabricado una nueva nave (Raiden Supersonic Attack Figther) para intentar expulsarlos y salvar a la raza humana. (The Japanese military intelligence has made a new ship (Raiden Supersonic Attack Figther) to try to expel them and save the human race.)
+Raiden is set in a near future. An alien race has invaded the earth and humanity is close to extinction. The Japanese military intelligence has made a new ship (Raiden Supersonic Attack Figther) to try to expel them and save the human race.
 
 ![](https://github.com/Soniaremacha/VentoAureo/blob/Images/General%20Analysis/Raiden.png) 
 
-La saga de videojuegos Raidn es una saga producida por la compañía Seibu Kaihatsu, su primer lazamiento fue el ya nombrado Raiden en 1990 para una multitud de plataformas. Paro la compañía decidió continuar la saga Raiden con mas títulos. (The video games saga Raiden is a saga produced by the company Seibu Kaihatsu, his first project was the one already named Raiden in 1990 for a multitude of platforms. But the company decided to continue the Raiden saga with more titles.)
+The  saga Raiden is produced by the company Seibu Kaihatsu. His first project, Raiden in 1990 was designed for a multitude of platforms, but the company decided to continue the Raiden saga with more titles.
 
-* Raiden II: Fue publicado en 1993 para el Arcade, en este nuevo título había una mejora notable de los gràficos y se incorporaban dos armas nuevas; Plasma Beam, which can lock on to a target but does damage slowly; Cluster Bomb, which does less damage than regular bombs but strike a larger area).
+* Raiden II: It was published in 1993 for Arcade, in this new title there was a remarkable improvement of the graphs and it was incorporated two new weapons; Plasma Beam, which can lock on to a target but does damage slowly; Cluster Bomb, which does less damage than regular bombs but strike a larger area.
 
 ![](https://github.com/Soniaremacha/VentoAureo/blob/Images/General%20Analysis/Raiden_II.jpg)
 
-* Raiden DX: Es la tercra entrega de la saga Raiden, es muy parecido en jugabilidad a su predecesor Raiden II en tema de armas, bosses y niveles. Salió para arcade en 1994.
+* Raiden DX: It is the third installment of the Raiden saga, it is very similar in gameplay to its predecessor Raiden II; in theme of arms, bosses and levels. It was published for Arcade in 1994.
 
 ![](https://github.com/Soniaremacha/VentoAureo/blob/Images/General%20Analysis/Raiden_DX.jpg)
 
-* Raiden Figthers: La compañia decidó hacer una triología aparte de la saga original de Raiden con tres nuevos juegos; Raiden Figthers(1996), Raiden Figthers 2 Operation Hell Dive (1997) and Raiden Figthers Jet (1998). A diferencia de la saga Raiden original, estos títulos no estaban ambientados en una guerra contra extraterrestres, sino que consistía en liberar a la tierra de un malvado dictador. 
+* Raiden Figthers: The company decided to do a triology apart from the original saga of Raiden with three new games; Raiden Figthers (1996), Raiden Figthers 2 Operation Hell Dive (1997) and Raiden Figthers Jet (1998). Unlike the original Raiden saga, these titles were not set in a war against aliens, the goal was liberate the land form an evil dictator. 
 
 ![](https://github.com/Soniaremacha/VentoAureo/blob/Images/General%20Analysis/Raiden_Fighters_Jet_Flyer.jpg)
 
-* Raiden III: Esta nueva entrega estuvo disponible en Japón en el año 2005, 2006 en Europa y 2007 en Estados Unidos. Pasaron once años desde el ultimo juego de la saga Raiden original, así que supuso un cambio generacional importante.
+* Raiden III: This new delivery was available in Japan in 2005, in Europe in 2006 and in the United States in 2008. Eleven years passed since the last game of the original Raiden saga, so it was an important generational change.
 
 ![](https://github.com/Soniaremacha/VentoAureo/blob/Images/General%20Analysis/Raiden%20III.jpg)
 
-* Raiden IV: A diferencia que los anteriores juegos Raiden IV fue desarrollado por la empresa MOSS, y estubo disponible para XBOX el año 2007.
+* Raiden IV: Unlike the previous games, Raiden IV was developed by the company MOSS, and it was available for XBOX in 2007.
 
 ![](https://github.com/Soniaremacha/VentoAureo/blob/Images/General%20Analysis/Raiden_IV_Better_Intro.jpg)
 
-* Raiden V: El ultimo titulo de la saga Raiden fue lanzado en el año 2016 para la plataforma Xbox One, haciendo un tributo a los 25 años de la saga. 
+* Raiden V: The last title of the saga Raiden was released in 2016 for the platform Xbox One, making a tribute to the 25 years of the saga.
 
 ![](https://github.com/Soniaremacha/VentoAureo/blob/Images/General%20Analysis/raiden%20v.jpg)
