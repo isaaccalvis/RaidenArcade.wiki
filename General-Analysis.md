@@ -52,13 +52,11 @@ La saga de videojuegos Raidn es una saga producida por la compañía Seibu Kaiha
 
 * Raiden DX: Es la tercra entrega de la saga Raiden, es muy parecido en jugabilidad a su predecesor Raiden II en tema de armas, bosses y niveles. Salió para arcade en 1994.
 
-* Raiden Fighters II Operation Hell Dive: 1997
+* Raiden Figthers: La compañia decidó hacer una triología aparte de la saga original de Raiden con tres nuevos juegos; Raiden Figthers(1996), Raiden Figthers 2 Operation Hell Dive (1997) and Raiden Figthers Jet (1998). A diferencia de la saga Raiden original, estos títulos no estaban ambientados en una guerra contra extraterrestres, sino que consistía en liberar a la tierra de un malvado dictador. 
 
-* Raiden Fighters Jet: 1998
- 
-* Raiden III: Esta nueva entrega estuvo disponible en Japón en el año 2005, 2006 en Europa y 2007 en Estados Unidos. Fue la primera versión que estuvo disponible para consola en Estados Unidos. 
+* Raiden III: Esta nueva entrega estuvo disponible en Japón en el año 2005, 2006 en Europa y 2007 en Estados Unidos. Pasaron once años desde el ultimo juego de la saga Raiden original, así que supuso un cambio generacional importante.
 
-* Raiden IV:
+* Raiden IV: A diferencia que los anteriores juegos Raiden IV fue desarrollado por la empresa MOSS, y estubo disponible para XBOX el año 2007.
 
-* Raiden V:
+* Raiden V: El ultimo titulo de la saga Raiden fue lanzado en el año 2016 para la plataforma Xbox One, haciendo un tributo a los 25 años de la saga. 
  
