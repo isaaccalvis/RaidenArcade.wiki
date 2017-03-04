@@ -1,88 +1,89 @@
 ![](https://github.com/Soniaremacha/VentoAureo/blob/Images/raiden.png)
 <iframe width="854" height="480" src="https://www.youtube.com/embed/3WmFXNXeQ4M" frameborder="0" allowfullscreen></iframe>
-#Dificultat#
+#Difficulty#
 
-Hi ha 3 rangs de dificultat; Veteran, elite i rookie, no varien ni la intel•ligència dels enemics, ni la seva resistència ni el numero de enemics, canvien el nombre de vides del jugador.
-En el mode rookie comença amb 7 vides i 3 bombes, en el mode veteran comença amb 5 vides i 3 bombes, en el mode elite comença amb 3 vides i 3 bombes.
+There are 3 types of difficulty, Rookie, Veteran and Elite.
 
-En els 3 casos el jugador comença amb 3 bombes, així que la única variança es el nombre de vides.
-La dificultat radica en que hi ha molts enemics, i hi ha saturació d’elements en la pantalla, i ha masses osties per a tant poc collider, però la dificultat no esta en ser àgil, sino en memoritzar els nivells, ja que tots els enemics estan preprogramats, i apareixen en les mateixes zones i fan les mateixes accions, la única cosa random son alguns objectes, i encara així la majoria tenen un lloc fix d’spawn.
+_Rookie_: Start with 7 lives and 3 bombs.
+
+_Veteran_: Start with 5 lives and 3 bombs.
+
+_Elite_: Start with 3 lives and 3 bombs.
+
+The difficulty only changes your lives, the bombs are the same. The enemy resistance, spawn or AI doesn’t change.
+
+The game difficult is that there are too much enemies, that shoot a lot of bullets, and you have smalls spaces to move when it happens. But the difficult is not being faster, is to memorize all the levels. Enemies always spawn on the same zones, and do the same patrons. In that game the only random things are some objects, moreover most of them have a fix place.
 
 #Shoot Power Up’s#
 
-L’atac basic consta en 2 bales grogues, que van simètriques. Encara que siguin 2 han de colisionar alhora, es a dir, nomes que una toqui l’enemic exploten les 2. En casos com el 1er nivell de powerUp vermell passa igual, són 2 grups de 2, si nomes toca un, explota aquell grup, però l’altre pot seguir avançant.
-PowerUp’s basics: hi ha 2 power ups basics, el vermell i el blau. El nivell de power up basic es conjunt, i cada cop que agafes una de les peces, independentment del color, puja un nivell, al morir es perden. El power Up s’aplica al disparar, i s’aplicarà el del últim color que hagis agafat, es a dir, si has agafat 2 vermells i un blau, se t’aplicarà el power up blau de nivell 3. En cas d’arribar al nivell màxim i agafar més items es donen punts extra.
-Quan apareix, fins a que l’agafis fa un moviment circular constant.
-Quan apareix un d’aquests power ups, si t’esperes un temps (ingame 7 pampallugues, o 4 segons, però això depèn de la velocitat de rellotge) canvia de color.
+The basic attack is one shot that move vertically. The sprite is like 2 yellow bullets, but inGame they are 1 single shoot (From now on, this will be the level 0 of shoot Power).
 
-Cada cop que mors, si tenies mínim un nivell de power up, en deixares anar un de color random, que podràs pillar després.
+Basic Power up’s: There are 2 basic power up’s, the red and the blue. Independent of the active at the moment, the player have a level of power Up, and every time you get a power Up, independent of the color, it increase by 1, and then you have the power Up power at the level you have. When you die you lose all levels. Example, if you take 2 red’s power Up, and then 1 blue, you will have the blue power Up at level 3. If you arrive at maximum level, you’ll get extra points for each power Up you take (it will be explained at “items”).
 
-*PowerUp vermell (vulcan)*: El power up vermell esta pensat per atacar enemics petits i dèbils, que apareixin en massa, per tant, fa poc mal, però te una gran dispersió. No es la millor opció pera boss’s.
+When a power Up box appear it will do a circular movement until you take it. If you wait to take it, it will change the color (inGame 7 blinks, at game original processor velocity 4 seconds).
 
-_Nivell 1 de power Up_, llença dos salves paral•leles i en direcció vertical de 2 bales cada una (4 bales en total).
+##Red Power Up (Vulcan)##: This powe Up is usefull verus small enemies in big groups, it doesn’t make too much damage, but have a great dispersion. Is not the best choice to fight with a boss.
 
-_Nivell 2 de power Up_, llença 3 salves en total, de 2 bales cada una. Una de les salves surt del morro i segueix verticalment, les altres 2 estan simètricament, una a cada banda del morro, amb un angles de uns 30º (m’ho he patillat una mica però ja cola). <-- Que grande ereh
+-_Level 1_: It shoots 2 groups of a single shoot in vertical direction, it counts as a 2 groups that means that if one not collision with an enemy will continue going up.
 
-_Nivell 3 de power Up_, igual que l’anterior, però dispara 3 bales per salva.
+-_Level 2_: It shoots 3 groups of single shoots, the principal go vertically, the others go with an angle of 30º, symmetrically of front of the plane.
 
-_Nivell 4 de powerUp_, 5 angles de dispar, 2 bales per salva (les 2 salves noves desviades uns 35º).
+-_Level 3_: Its like the level 2, but it shoots 3 bullets for group, unlike the original single shoot.
 
-_Nivell 5 de powerUp_, com l’anterior però amb 3 bales per salva.
+-_Level 4_: It shoot on 5 diferent angles, the groups have 2 bullets like the original shoot (the new group of shoots go with a 35º angle, and the other 2 with an angle of 5º, there are almost like the principal one).
 
-_Nivell 6 de powerUp_, 7 angles de dispar, cada salva te 4 bales, les salves 6-7, segueixen a les salves 2-3 en el nivell 2.
+-_Level 5_: Like the level 4 poweUp but the group contain 3 bullets.
 
-_Nivell 7 de powerUp_, 9 angles de dispar, 4 bales per salva, l’angle de dispar de les salves 8 i 9 segueix al de les 4-5 en el nivell 4.
+-_Level 6_: there are 7 angles of shoot, every group have 4 bullets (the groups 6-7, have the same angles that the group 2-3 at level 2 of powerUp).
 
-*PowerUp blau(làser)*: El power Up fa més mal que el vermell, però no te tanta dispersió, per tant, es mes útil contra bosses o enemics pesats i menys contra grans grups de enemics petits. Una bala blaba equival a 2 bales normals. Tenen mes velocitat.
+-_Level 7_: there are 9 angles of shoot, every group have 4 bullets (the group 8-9 have the same angle that the groups 4-5 at level 4 of poweUp).
 
-_Nivell 1_ de power Up, 2 dispars làser des de el morro de la nau.
+##Blue Power Up (laser)##: that power up is great versus single strong enemies, include the bosses. It don’t have dispersions, always shoot from the head of the plane. 1 blue bullet its equal a group of 2 yellow bullets (the original single shoot).
 
-_Nivell 2_ de power Up, 2 dispars làser des de el morro, però de forma continua (es a dir, no surten en paral•lel).
+_Level 1_: 2 laser shoots from the nose of the spaceship.
 
-_Nivell 3_ de power Up, 2 bales làser per salva(ara si que surten en paral•lel), es pot tirar de forma continua, si es clica un cop el boto surten 5 salves.
+_Level 2_: 2 laser shoots from the nose of the spaceship, but continuously.
 
-_Nivell 4_ de powerUp, foc continu, primer 2 salves amb 3 bales, després 3 salves amb 2 bales.
+_Level 3_: 2 las shoots (paralel), it can be shoot continuously, if you click one time, it shoots 5 bullets
 
-_Nivell 5_ de powerUp, com l’anterior però amb 3 bales per salva.
+_Level 4_: Continuously fire, first 2 shoots (with 3 bullets), then 3 shoots (with 2 bullets).
 
-_Nivell 6_ de powerUp, primer 2 salves amb 4 bales, després 3 salves amb 3 bales.
+_Level 5_: likea the lv 4, but with 3 bullets for each shoot.
 
-_Nivell 7_ de powerUp, totes les salves tenen 4 bales.
+_Level 6_: first 2 shoots with 4 bullets, after 3  shoots with 3 bullets.
 
-_Nivell 8_, “large làser beam”, continu, però curt.
+_Level 7_: all shoots have 4 bullets
 
-_Nivell 9_, “large làser beam”, continu i llarg.
+_Level 8_: “short laser beam”, continuous shoot, but short.
 
-#Míssil Power Up’s#
+_Level 9_:, "large laser beam",continuous shoot and large.
 
-Tenen fins a 3 nivells (contant que el 0 es no tenir-ho), i s’usa al disparar amb l’arma normal, però tenen un cooldown una mica més llarg (cada 4 segons aprox.).
-Igual que amb els powerUps vermell i blau, amb aquests si t’esperes una estona també van rotant entre els dos.
+#Missil Power Up’s#
+It have 3 levels (level 0 is when you dont have missils). It is used with the normal shoot, with a larger cooldown (4 seconds aprox in normal CPU speed). Like the blue and red powerUp, if you change the type of misil, you mantain the level. If you dont take the powerUp, it will be changing like the blue and red powerUp, between the 2 missil powerUps.
 
-*Nuclear míssil*; Representat amb una M groga, Segueix una trajectòria precalculada, verticalment, xoca i explota amb el primer objecte que toca. Fa més mal que el Homing míssil, va bé contra objectius grans com boss’s, fa 1 punt de mal, però te area de mal (explosio).
+*Nuclear missil*; It's represented with a yellow "M". It have a vertically shoot. When collision explote. When it explotes, it have an area of damage, (1 point of damage).
 
-_Nivell 1_; 2 míssils , un a cada banda del morro de la nau, desviats uns 5º.
+_Level 1_: 2 misils, paralel, (5º).
 
-_Nivell 2_; 4 míssils, 1 inicial, i 4 mes que el segueixen, verticalment.
+_Level 2_: 4 misils, 1 first, and then 4 misils that follow the 1st one, vertically.
 
-_Nivell 3_; 4 míssils igual, però ara els 2 finals es desvien més.
+_Level 3_: 4 misils equal, the 2 from back have a bigger angle of detour.
 
-*Homing míssil*; es troba amb una H verda. Els míssils homing segueixen als enemics automàticament. Aquests a diferencia dels nuclears no tenen area d’explosió.
+*Homing missil*; It's represented with a green "H". This missil follow automatically the enemies. That missil dont have an area of explosion.
 
-_Nivell 1_: 2 míssils amb seguiment limitat.
+_Level 1_: 2 missils that follor an enemy, the path tecnology is limited.
 
-_Nivell 2_: 4 míssils, més ràpids i amb millor seguiment.
+_Level 2_: 4 misils, faster and with better path tecnology.
 
-_Nivell 3_: 4 míssils, més grans, amb les mateixes capacitats de seguiment.
+_Level 3_: 4  misils, bigger, and with better path tecnology.
 
-#Bombes#
-Al inici del joc es comença amb 3 bombes, i sen poden recollir més fins a un límit de 7. Dona punts extra si en reculls més (5000), però al acabar la partida, per cada bomba es donaran punts extra (1000).
+#Bombs#
 
-Això en web
-Quan llences la bomba, durant  (aprox 2)segons es produeix una explosió en l’àrea de llançament, que danya per temps a les unitats enemigues en aquella zona.
+At start of the game you start with 3 bombs, and you can take more , with a limit of 7. If you take more than 7, you will receiv extra points (5000). At finish the game, for each bomb you have, you'll receive 1000 extra points.
 
-En pc funciona igual, però no es veu l’àrea de explosió, dura 4 segons l’explosió i 3 aprox el llançar-la, durant l’explosió hi ha unes pampallugues
-La següent es pot llençar a partir de que l’efecte de l’anterior (final de a explosió i animació) desapareixia. Afecta tant a totes les unitats ( no discrimina entre aeris o terrestres ).
-La explosió també destrueix les bales enemigues.
+At the pc game you cant see the bomb area explosion, in other versions you can. The explosion need 3 seconds to be shoot, and have a 4 seconds of explosion effect.
+
+You can shoot a second bomb when the effect of the first have finished (final of the explosion animtation). The bomb affects all units, flying and terreststral units. The explosion destroy the enemy bullets too.
 
 #Boss’s#
 
@@ -95,21 +96,21 @@ En teoria son 2 bessons, un marro (el 1er), i un verd. Fan el mateix, en la vers
 
 #Items#
 
-*Medalles*, es troben en certs punts del mapa, sumen 500 punts a la puntuació total.
+*Medals*, you can find it in some points of the map, it adds 500 points.
 
-*Power Ups d’arma*, si ja estan al màxim donen 5000 punts.
+*Extra weapon powerUps*, if you have the maxim level, it will add (5000 points).
 
-*Power Ups de míssil*, si ja estan al màxim donen 5000 punts.
+*Extra missil powerUp*, if you have the maxim level, it will add (5000 points).
 
-*Fairy*, Dona 10.000 punts i si has perdut vida et torna forces.
+*Fairy*, it give 10000 points, if you have lost lives, it gives you extra points.
 
-*Drac blau* : dona 3000 punts, es troba pel terra.
+*Blue Dragon": It give 3000 points, you can found it in positions on the floor.
 
-*Perfect PowerUp*, color blau amb una P, puja el nivell de arma i de míssil al màxim, si ja es tenen al màxim dona 10000 punts.
+*Perfect PowerUp*, it is blue with a "P". It increase your weapon and missil level to the maximum. If you have the maximum level when you take it, you will receiv 10000 points.
 
-*1Up*, un quadrat verd, dona una vida extra (Només apareix al nivell 4 així que ens la pela).
+*1Up*, a green square, that give an extra live (it appears at level 4, so we cant implant it).
 
-#Enemics#
+#Enemies#
 
 I’ll explain from the most common and simple foes to the hardest and complex (the names aren’t real).
 To measure the health points of the units, I’ve taken as a guide the first power up you have: 2 yellow bullets, the weakest power in game.
@@ -136,5 +137,5 @@ Rotating Tank:
 En la versió de web, al pillar un powerUp de diferent color es reseteja el nivell, el enemics tenen més resistència, i els powerUps tenen menys nivells (en el web, les bales blaves es poden disparar sense cap cooldown). Apart canvia la proporció de joc (web vertical, pc horitzontal).
 
 #Controls#
-Raiden can be played for to players, with 3 buttons and one eight way joystick.
+Raiden can be played for two players, with 3 buttons and one eight way joystick.
 The joystick is used to move your plane around the screen but you always shoot forward. There are 3 buttons: the White one is for start the match, the red one for shoot, and the blue and the last one for using the special attack that is a bomb.
