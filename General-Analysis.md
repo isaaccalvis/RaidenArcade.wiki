@@ -46,9 +46,19 @@ Raiden es denominado como un juego del tipo Shoot them up, que significa que el 
 
 El videojuego Raiden está ambientado en un futuro no muy lejano, una raza extraterrestre ha invadido la tierra y la humanidad está cerca de la extinción. La inteligencia militar Japonesa ha fabricado una nueva nave (Raiden Supersonic Attack Figther) para intentar expulsarlos y salvar a la raza humana. 
 
-La saga de videojuegos Raidn es una saga producida por la compañía Seibu Kaihatsu, su primer lazamiento fue el ya nombrado Raiden en 1990 para una multitud de plataformas. Paro la compañía decidió continuar la saga Raiden mas titulos. 
+La saga de videojuegos Raidn es una saga producida por la compañía Seibu Kaihatsu, su primer lazamiento fue el ya nombrado Raiden en 1990 para una multitud de plataformas. Paro la compañía decidió continuar la saga Raiden con mas títulos. 
 
-* Raiden II: Fue publicado en 1993 para el Arcade, en este nuevo título habia una mejora notable de los gràficos y se incorporaban dos armas nuevas; Plasma Beam, which can lock on to a target but does damage slowly; Cluster Bomb, which does less damage than regular bombs but strike a larger area).
+* Raiden II: Fue publicado en 1993 para el Arcade, en este nuevo título había una mejora notable de los gràficos y se incorporaban dos armas nuevas; Plasma Beam, which can lock on to a target but does damage slowly; Cluster Bomb, which does less damage than regular bombs but strike a larger area).
+
+* Raiden DX: Es la tercra entrega de la saga Raiden, es muy parecido en jugabilidad a su predecesor Raiden II en tema de armas, bosses y niveles. Salió para arcade en 1994.
+
+* Raiden Fighters II Operation Hell Dive: 1997
+
+* Raiden Fighters Jet: 1998
  
-* Raiden III: 
+* Raiden III: Esta nueva entrega estuvo disponible en Japón en el año 2005, 2006 en Europa y 2007 en Estados Unidos. Fue la primera versión que estuvo disponible para consola en Estados Unidos. 
+
+* Raiden IV:
+
+* Raiden V:
  
