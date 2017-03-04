@@ -87,12 +87,11 @@ You can shoot a second bomb when the effect of the first have finished (final of
 
 #Boss’s#
 
-*Desert Spider* (Mega Tanc, 1er Boss), el moviment del boss es completament lineal, a traves de unes vies pre-marcades.
-El seu atac es basa en primer, rafegues als costats, en uns 30º del morro simètricament a cada banda  , son 4 rafegues (pot llençar 2 atacs com aquest una mica junts, per tant son 2 atacs de 4 rafegues alhora), i després, atacs lineals d’unes boles vermelles una mica més grans, que apunten directament a tu, 5 rafegues. Despres de les rafagues aquestes fa uns atacs lineals desde els canons laterals frontals i els que te al mig horitzontal, on dispara 4 ragagues en aquella direcció. A mesura que avança fa els atacs més seguits.
+*Desert Spider* (Mega Tanc, 1st Boss), the movement of that boss is lineal, trough pre-made lines. First make 4 burst of normall bullets from each side (30º simetrically from the nose). After shoots 5 red bullets with a lineal atack, that are shooted at your direction (but they dont follow you). After of that it shoots 4 lineal burst from the lateral and front-lateral canons. The boss atack faster with the time.
 
-En teoria son 2 bessons, un marro (el 1er), i un verd. Fan el mateix, en la versió de pc només n’hi ha 1, el marro (crec).
+Teorically are 2 twins, the 1st brown, and the 2nd green, the do the same things. In pc, there is only the brown.
 
-*Flying Fox* (Nau horitzontal, 2on Boss), 
+*Flying Fox* (Horitzontal SpaceShip, 2on Boss), 
 
 #Items#
 
@@ -104,7 +103,7 @@ En teoria son 2 bessons, un marro (el 1er), i un verd. Fan el mateix, en la vers
 
 *Fairy*, it give 10000 points, if you have lost lives, it gives you extra points.
 
-*Blue Dragon": It give 3000 points, you can found it in positions on the floor.
+*Blue Dragon*: It give 3000 points, you can found it in positions on the floor.
 
 *Perfect PowerUp*, it is blue with a "P". It increase your weapon and missil level to the maximum. If you have the maximum level when you take it, you will receiv 10000 points.
 
