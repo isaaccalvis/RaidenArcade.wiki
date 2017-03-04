@@ -37,31 +37,31 @@ After defeating the Stage 8 boss, you return to Stage 1 with a harder version of
 
 ## Members
 
-### Sergio Gómez
+### ![](https://github.com/Soniaremacha/VentoAureo/blob/Images/Sergio.png)Sergio Gómez
 
  - Design/QA
  - Github: [Sersius](https://github.com/Sersius)
 
 
-### Eric Marco
+### ![](https://github.com/Soniaremacha/VentoAureo/blob/Images/Eric.png)Eric Marco
 
  - Art
  - Github: [IHakurei](https://github.com/IHakurei)
 
 
-### Sonia Remacha
+### ![](https://github.com/Soniaremacha/VentoAureo/blob/Images/Sonia.png)Sonia Remacha
 
  - Management
  - Github: [Soniaremacha](https://github.com/Soniaremacha)
 
 
-### Xavi Fortes
+### ![](https://github.com/Soniaremacha/VentoAureo/blob/Images/Eric.png)Xavi Fortes
 
  - Code
  - Github: [SrBraska](https://github.com/SrBraska)
 
 
-### Isaac Calvís
+### ![](https://github.com/Soniaremacha/VentoAureo/blob/Images/Isaac.png)Isaac Calvís
 
  - Code
  - Github: [Isaaccalvis](https://github.com/isaaccalvis)
