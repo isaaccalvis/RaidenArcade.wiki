@@ -21,24 +21,23 @@
 
 Raiden is a Shoot them up game, which means that the user will have to destroy a multitude of opponents and at the same time try not to be shot down. More specifically Raiden belongs to the sub gender Top scroller shoot 'em up', which are those video games where it is shown the stage and the characters from a top view. The gender Shoot 'em up was popularized in the 80's and early 90's, but the first video game of this gender was published in 1960 called Space Wars!. The title Space Invaders was published in 1978 it is the best known of this gender. From this game the complexity and originality of the titles was increasing, appearing more subgender:
 
-* Fixed shooter:  En este subgénero el movimiento del personaje esta anclado a un solo eje y solo puede desplazarse por el. Los enemigos vienen y te atacan desde una única dirección, un ejemplo de Fixed shooter es Space Invaders. (In this subgenus the movement of the character is anchored to a single axis and can only be moved by it. The enemies come and attack you from a single direction, an example of Fixed shooter is Space Invaders.)
+* Fixed shooter: In this subgender the movement of the character is anchored to a single axis and it can be only moved by it. The enemies come and attack you from a single direction, an example of Fixed shooter is Space Invaders.
 
 ![Space Invaders](https://upload.wikimedia.org/wikipedia/en/2/20/SpaceInvaders-Gameplay.gif)
 
-
-* Rail shooter: La ruta del jugador esta predeterminada y tiene que ir abatiendo a los enemigos mientras se desplaza. Un ejemplo mas moderno de este tipo es Time crisis. (The player's movement is predetermined and has to go down on enemies while moving. A more modern example of this type is Time crisis.)
+* Rail shooter: The player's movement is predetermined and it has to go down on enemies while moving. A more modern example of this type is Time crisis.
 
 ![Time Crisis](http://vignette4.wikia.nocookie.net/timecrisispedia/images/d/d1/HACS_screenshot.jpg/revision/latest?cb=20140729094205)
 
-* Tube Shooter: El desplazamiento del personaje está limitado a recorrer una superficie de forma tubular. El título más conocido de Tube Shooter es Torus Trooper. (The displacement of the character is limited to traversing a surface of tubular form. The most well-known Tube Shooter title is Torus Trooper)
+* Tube Shooter: The displacement of the character is limited to traversing a surface of tubular form. The most well-known Tube Shooter title is Torus Trooper.
 
 ![Torus Trooper](http://3.bp.blogspot.com/_f3d3llNlZKQ/RpJ7IHV6ABI/AAAAAAAAAIU/FsMTBl8vKYI/s400/tt.jpg)
 
-* Top Scroller: El movimiento del personaje es únicamente vertical y la cámara esta mostrada desde una vista superior. Raiden es uno de estos videojuegos. (The movement of the character is only vertical and the camera is shown from a top view. Raiden is one of these video games.)
+* Top Scroller: The movement of the character is only vertical and the camera is shown from a top view. Raiden is one of these video games.
 
 ![Raiden](https://r.mprd.se/MAME/snap/raiden.png)
 
-* Side Scroller: Es el contrario del subgénero anterior, el personaje solo se desplaza de forma horizontal. Gradius es un buen ejemplo de este subgénero. (It is the opposite of the previous subgenus, the character only moves horizontally. Gradius is a good example of this subgenus.)
+* Side Scroller: It is the opposite of the previous subgender, the character only moves horizontally. Gradius is a good example of this subgenus.
 
 ![Gradius](https://r.mprd.se/Nintendo%20Entertainment%20System/Snaps/Gradius%20(U).png)
 
