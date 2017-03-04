@@ -22,7 +22,7 @@ Basic Power up’s: There are 2 basic power up’s, the red and the blue. Indepe
 
 When a power Up box appear it will do a circular movement until you take it. If you wait to take it, it will change the color (inGame 7 blinks, at game original processor velocity 4 seconds).
 
-##Red Power Up (Vulcan)##: This powe Up is usefull verus small enemies in big groups, it doesn’t make too much damage, but have a great dispersion. Is not the best choice to fight with a boss.
+**Red Power Up (Vulcan)**: This powe Up is usefull verus small enemies in big groups, it doesn’t make too much damage, but have a great dispersion. Is not the best choice to fight with a boss.
 
 -_Level 1_: It shoots 2 groups of a single shoot in vertical direction, it counts as a 2 groups that means that if one not collision with an enemy will continue going up.
 
@@ -38,7 +38,7 @@ When a power Up box appear it will do a circular movement until you take it. If 
 
 -_Level 7_: there are 9 angles of shoot, every group have 4 bullets (the group 8-9 have the same angle that the groups 4-5 at level 4 of poweUp).
 
-##Blue Power Up (laser)##: that power up is great versus single strong enemies, include the bosses. It don’t have dispersions, always shoot from the head of the plane. 1 blue bullet its equal a group of 2 yellow bullets (the original single shoot).
+**Blue Power Up (laser)**: that power up is great versus single strong enemies, include the bosses. It don’t have dispersions, always shoot from the head of the plane. 1 blue bullet its equal a group of 2 yellow bullets (the original single shoot).
 
 _Level 1_: 2 laser shoots from the nose of the spaceship.
 
