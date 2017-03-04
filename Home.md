@@ -55,7 +55,7 @@ After defeating the Stage 8 boss, you return to Stage 1 with a harder version of
  - Github: [Soniaremacha](https://github.com/Soniaremacha)
 
 
-### ![](https://github.com/Soniaremacha/VentoAureo/blob/Images/Eric.png)Xavi Fortes
+### ![](https://github.com/Soniaremacha/VentoAureo/blob/Images/Xavi.png)Xavi Fortes
 
  - Code
  - Github: [SrBraska](https://github.com/SrBraska)
