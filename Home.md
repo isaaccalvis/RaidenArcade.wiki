@@ -16,7 +16,7 @@
 
 # Game Title
 
-![Raiden](https://github.com/Soniaremacha/VentoAureo/blob/Images/T%C3%ADtulo%20RAIDEN.png)
+![Raiden](https://github.com/Soniaremacha/VentoAureo/blob/Images/T%C3%ADtulo%20RAIDEN%20Nuevo.png)
 
 
 # Game Description
