@@ -116,17 +116,19 @@ To measure the health points of the units, I’ve taken as a guide the first pow
 
 ###*LEVEL 1*
 
-* *Tiny Land Tank* (HP = 2): It has a turret that fires a little bullet at you. The tank tries to aim to you to fire the bullet, which can’t be fired without fixing the objective, so a strategy could be moving around all the time so it can’t aim at you. If you dodge the bullet, you obtain 100 points, and if you fire at it, the tank loses its turret, becoming unavailable to attack. Still, the tank is alive and moving, and you have to fire at it again to destroy the tank completely and obtain 100 more points. The collision with it does not destroy you.
+* *Tiny Land Tank # 3* (HP = 2): It has a turret that fires a little bullet at you. The tank tries to aim to you to fire the bullet, which can’t be fired without fixing the objective, so a strategy could be moving around all the time so it can’t aim at you. If you dodge the bullet, you obtain 100 points, and if you fire at it, the tank loses its turret, becoming unavailable to attack. Still, the tank is alive and moving, and you have to fire at it again to destroy the tank completely and obtain 100 more points. The collision with it does not destroy you.
 
-* *Kamikaze* (HP = 1): This is a unit that appears from the edge of the game screen (upper side or down side) and it goes for you very quickly, so its collision can destroy you. Despite this, he is fragile and can be defeated with one shot. Kamikaze gives you 150 points.
+* *Light Shooter # 1* (HP = 1): This is a unit that appears from the edge of the game screen (upper side or down side) and it goes for you very quickly, so its collision can destroy you. Despite this, he is fragile and can be defeated with one shot. Kamikaze gives you 150 points.
 
-* *Yellow Airship* (HP = 8): You have to take 8 basic hits to defeat it. This airship shoots 3 bullets. One is vertical and aimed at you, and the other two are deflected to the left and right 30º aprox. From time to time, it sprints horizontally so it can dodge your bullets (these sprints are pre-programmed). It gives you 500 points.
+* *Yellow Bonus Airship # 2* (HP = 8): You have to take 8 basic hits to defeat it. This airship shoots 3 bullets. One is vertical and aimed at you, and the other two are deflected to the left and right 30º aprox. From time to time, it sprints horizontally so it can dodge your bullets (these sprints are pre-programmed). It gives you 500 points.
 
-* *Green Airship* (HP = 13-14) : It fires a 4 bullets burst from its wings aimed at you. When this airship is near you, it goes kamikaze mode and runs to your position. If it didn’t catch you, it will continue flying to the end of the screen, and then return to fly at you again while firing the burst. This time, 2 bursts of 4 bullets, a completely vertical shot without aiming. When he reaches the top, he disappears. This airship gives you 500 points.
+* * Medium Green Shooter # 4* (HP = 13-14) : It fires a 4 bullets burst from its wings aimed at you. When this airship is near you, it goes kamikaze mode and runs to your position. If it didn’t catch you, it will continue flying to the end of the screen, and then return to fly at you again while firing the burst. This time, 2 bursts of 4 bullets, a completely vertical shot without aiming. When he reaches the top, he disappears. This airship gives you 500 points.
 
-* *Fixed Turret* (HP = 2): They give you 100 points. A fixed turret can’t move, but they fire at you until they are destroyed. The difference between the Tiny Land Tank is that these turrets have a time based shooting, instead of an aiming based shooting. They will shoot every X time regardless of where they are aiming at.
+* *Fixed Turret # 6* (HP = 2): They give you 100 points. A fixed turret can’t move, but they fire at you until they are destroyed. The difference between the Tiny Land Tank is that these turrets have a time based shooting, instead of an aiming based shooting. They will shoot every X time regardless of where they are aiming at.
 
-* *Disk Airship* (HP = 35 aprox.): They fire 2 bullets simultaneously from the left and another 2 from the right of the airship. These bullets can be eliminated if you shoot at them.
+* *Disk Airshi # 7* (HP = 35 aprox.): They fire 2 bullets simultaneously from the left and another 2 from the right of the airship. These bullets can be eliminated if you shoot at them.
+
+* *Bomb # 8* * (HP = 3): When you kill it, it explotes, and makes damage if you have a collision with explosions objects.
 
 ###*LEVEL 2*
 
