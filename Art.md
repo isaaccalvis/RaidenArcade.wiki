@@ -8,32 +8,39 @@ The first stages show us what is meaned to be our planet in the future , even th
 In the second stage the player flyes over what looks like a military base, in this part machines and metal structures begin to win importance in the enviroment as we pass to the third stage. In the forth and fifth stage there isn’t anything diferent from the other,whereas in the six and the in the last stage the main character is launched outside the earth orbit in order to finally destroy the alien menace, in this stages the only enviromental elements are the enemy spaceships and bases. The next stage begins with the player being trought at space the only background in this scenario is the space wich is represented with a black screen with White points simulating stars.
 And finally in the final stage the player finally faces the enemy’s final fortress wich occupes almost all the screen but this fortress appears to be build in the surface of an asteroid or something similar so the enviroment in this last part of the game is very different from the others and in it we can trully apreciatte the sci-fi theme that represents the game.
 
-Stage 1
-![](https://github.com/Soniaremacha/VentoAureo/blob/Images/st1.png)
+### Stage 1
+
+![](https://github.com/Soniaremacha/VentoAureo/blob/Sprites/Nivel%201%20Tilemap.png)
 
 
-Stage 2
+### Stage 2
+
 ![](https://github.com/Soniaremacha/VentoAureo/blob/Images/st2.png)
 
 
-Stage 3
+### Stage 3
+
 ![](https://github.com/Soniaremacha/VentoAureo/blob/Images/st3.png)
 
 
-Stage 4
+### Stage 4
+
 ![](https://github.com/Soniaremacha/VentoAureo/blob/Images/st4.png)
 
 
-Stage 5
+### Stage 5
+
 ![](https://github.com/Soniaremacha/VentoAureo/blob/Images/st5.png)
 
 
 
-Stage 6
+### Stage 6
+
 ![](https://github.com/Soniaremacha/VentoAureo/blob/Images/st6.png)
 
 
-Stage 7
+### Stage 7
+
 ![](https://github.com/Soniaremacha/VentoAureo/blob/Images/st7.png)
 
 
