@@ -18,33 +18,33 @@ The game difficult is that there are too much enemies, that shoot a lot of bulle
 
 The basic attack is one shot that move vertically. The sprite is like 2 yellow bullets, but inGame they are 1 single shoot (From now on, this will be the level 0 of shoot Power).
 
-Basic Power up’s: There are 2 basic power up’s, the red and the blue. Independent of the active at the moment, the player have a level of power Up, and every time you get a power Up, independent of the color, it increase by 1, and then you have the power Up power at the level you have. When you die you lose all levels. Example, if you take 2 red’s power Up, and then 1 blue, you will have the blue power Up at level 3. If you arrive at maximum level, you’ll get extra points for each power Up you take (it will be explained at “items”).
+Basic Power up’s: There are 2 basic power up’s, the red and the blue. Independent of the active at the moment, the player have a level of power Up, and every time you get a power Up,if the power up is the same color, the level increase by 1, if you take the other colour poweUp, it mantain the level, but change the powerUp, and then you have the power Up power at the level you have. When you die you lose all levels. Example, if you take 2 red’s power Up, and then 1 blue, you will have the blue power Up at level 2. If you arrive at maximum level, you’ll get extra points for each power Up you take (it will be explained at “items”).
 
 When a power Up box appear it will do a circular movement until you take it. If you wait to take it, it will change the color (inGame 7 blinks, at game original processor velocity 4 seconds).
 
-**Red Power Up (Vulcan)**: This powe Up is usefull verus small enemies in big groups, it doesn’t make too much damage, but have a great dispersion. Is not the best choice to fight with a boss.
+**Red Power Up (Vulcan)**: This powe Up is usefull verus small enemies in big groups, it doesn’t make too much damage, but have a great dispersion. Is not the best choice to fight with a boss. You start the game with the level 1 Vulkan (normal shoot).
 
--_Level 1_: It shoots 2 groups of a single shoot in vertical direction, it counts as a 2 groups that means that if one not collision with an enemy will continue going up.
+-_Level 2_: It shoots 2 groups of a single shoot in vertical direction, it counts as a 2 groups that means that if one not collision with an enemy will continue going up.
 
--_Level 2_: It shoots 3 groups of single shoots, the principal go vertically, the others go with an angle of 30º, symmetrically of front of the plane.
+-_Level 3_: It shoots 3 groups of single shoots, the principal go vertically, the others go with an angle of 30º, symmetrically of front of the plane.
 
--_Level 3_: Its like the level 2, but it shoots 3 bullets for group, unlike the original single shoot.
+-_Level 4_: Its like the level 2, but it shoots 3 bullets for group, unlike the original single shoot.
 
--_Level 4_: It shoot on 5 diferent angles, the groups have 2 bullets like the original shoot (the new group of shoots go with a 35º angle, and the other 2 with an angle of 5º, there are almost like the principal one).
+-_Level 5_: It shoot on 5 diferent angles, the groups have 2 bullets like the original shoot (the new group of shoots go with a 35º angle, and the other 2 with an angle of 5º, there are almost like the principal one).
 
--_Level 5_: Like the level 4 poweUp but the group contain 3 bullets.
+-_Level 6_: Like the level 4 poweUp but the group contain 3 bullets.
 
--_Level 6_: there are 7 angles of shoot, every group have 4 bullets (the groups 6-7, have the same angles that the group 2-3 at level 2 of powerUp).
+-_Level 7_: there are 5 angles of shoot, every group have 4 bullets (the groups 4-5, have the same angles that the group 2-3 at level 2 of powerUp).
 
--_Level 7_: there are 9 angles of shoot, every group have 4 bullets (the group 8-9 have the same angle that the groups 4-5 at level 4 of poweUp).
+-_Level 8_: there are 7 angles of shoot, every group have 4 bullets (the group 6-7 have the same angle that the groups 4-5 at level 4 of poweUp).
 
 **Blue Power Up (laser)**: that power up is great versus single strong enemies, include the bosses. It don’t have dispersions, always shoot from the head of the plane. 1 blue bullet its equal a group of 2 yellow bullets (the original single shoot).
 
 _Level 1_: 2 laser shoots from the nose of the spaceship.
 
-_Level 2_: 2 laser shoots from the nose of the spaceship, but continuously.
+_Level 2_: 5 laser shoots from the nose of the spaceship, but continuously.
 
-_Level 3_: 2 las shoots (paralel), it can be shoot continuously, if you click one time, it shoots 5 bullets
+_Level 3_: 5 shoots (paralel) with 2 columns, it can be shoot continuously, if you click one time, it shoots 5 bullets
 
 _Level 4_: Continuously fire, first 2 shoots (with 3 bullets), then 3 shoots (with 2 bullets).
 
@@ -65,7 +65,7 @@ It have 3 levels (level 0 is when you dont have missils). It is used with the no
 
 _Level 1_: 2 misils, paralel, (5º).
 
-_Level 2_: 4 misils, 1 first, and then 4 misils that follow the 1st one, vertically.
+_Level 2_: 3 misils, 1 first, and then 2 misils that follow the 1st one, vertically.
 
 _Level 3_: 4 misils equal, the 2 from back have a bigger angle of detour.
 
