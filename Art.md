@@ -54,3 +54,13 @@ In the other hand the enemies in this game obviously also are base on  sci-fi fr
 It is true that they evolve in the diferent stages but we can divide the enemies in tanks,aircrafts, and turrets.but as said before these enemies change as the game progresses changing colours and maybe adding more elements to the sprite in order to make it look more advanced.
 As for the bosses the player always faces huge war machines such as a tank the antiaircraft mentioned before and in the end the core of the invader’s spaceships.
 Surely the bosses design is more complex that the normal enemies but they have a small amount of sprites because the majority of them stays static or do not make much moves which is normal considering the size of this enemies.
+
+
+## Enemy List
+
+### 05: Medium Green Shooter
+
+![](https://github.com/Soniaremacha/VentoAureo/blob/Sprites/05%20-%20Medium%20Green%20Shooter.png)
+
+
+
