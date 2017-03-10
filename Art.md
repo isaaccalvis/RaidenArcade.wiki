@@ -20,7 +20,7 @@ And finally in the final stage the player finally faces the enemy’s final fort
 
 ### Stage 3
 
-![](https://github.com/Soniaremacha/VentoAureo/blob/Images/st3.png)
+![](https://github.com/Soniaremacha/VentoAureo/blob/Sprites/Nivel%203%20Tilemap.png)
 
 
 ### Stage 4
