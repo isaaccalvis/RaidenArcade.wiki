@@ -82,8 +82,6 @@ Once the initial credits are finished, the start menu appears. In it we can see 
 
 In the first option the game will execute for one player. The second will run the version for two players. The third option allows us to change the difficulty of the game. The Veteran difficulty appears by default (We start with 5 lives) but we can change it to elite (3 lives) or Rookie (7 lives).The fourth option allows us to vary the audio options, these options are full sound, only ambient sounds or without sound. The last option is to close the game.
 
-![](https://github.com/Soniaremacha/VentoAureo/blob/Images/IU%20Images/Menu.PNG)
-
 * **Ingame**
 
 In the following images we can see the different elements that we have. On the one hand the version of 1 player and on the other hand the version for 2 players.
@@ -94,16 +92,16 @@ In the following images we can see the different elements that we have. On the o
 
 If the player manages to defeat the final boss, the victory screen will be displayed showing the medals he has obtained, the remaining bombs and the final score. After the victory screen, the next level will be executed.
 
-
+![](https://github.com/Soniaremacha/VentoAureo/blob/Images/IU%20Images/PC%20Victory.PNG)
 
 * **Defeat**
 
 In case the player dies, the game will stop and the image of defeat will appear on the screen, in which we can see the highest scores and, if it has beaten a new record, it will let us put our name to the score. Once finished, we will return to the start menu.
 
-
+![](https://github.com/Soniaremacha/VentoAureo/blob/Images/IU%20Images/PC%20Defeat.PNG)
 
 * **End Game**
 
 When the player finishes the game, the victoria's animation appears and extra points are added. Then, the game starts again.
 
-
+![](https://github.com/Soniaremacha/VentoAureo/blob/Images/IU%20Images/PC%20End.png)
