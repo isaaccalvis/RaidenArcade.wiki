@@ -91,7 +91,9 @@ Surely the bosses design is more complex that the normal enemies but they have a
 
 ![](https://github.com/Soniaremacha/VentoAureo/blob/Sprites/Arte%20sin%20numero/Bomb.png)
 
-* Boss
+* Desert Spider
+
+![](https://github.com/Soniaremacha/VentoAureo/blob/Sprites/Arte%20sin%20numero/boss1.png)
 
 
 ### Stage 2
@@ -113,7 +115,12 @@ Surely the bosses design is more complex that the normal enemies but they have a
 ![](https://github.com/Soniaremacha/VentoAureo/blob/Sprites/Arte%20sin%20numero/Moving%20Megatank.png)
 
 13. Kamikaze
-* Desert Spider
+
+![](https://github.com/Soniaremacha/VentoAureo/blob/Sprites/Arte%20sin%20numero/Kamikaze.png)
+
+* Flying Fox
+
+![](https://github.com/Soniaremacha/VentoAureo/blob/Sprites/Arte%20sin%20numero/Boss%202.png)
 
 
 ### Stage 3
@@ -121,9 +128,17 @@ Surely the bosses design is more complex that the normal enemies but they have a
 14. V Tank
 16. In-Out Turret
 17. Ship In-Out Turret
+
+![](https://github.com/Soniaremacha/VentoAureo/blob/Sprites/Arte%20sin%20numero/Long%20Ship.png)
+
 18. Heavy Turret
 20. Medium Ship
-* Flying Fox
+
+![](https://github.com/Soniaremacha/VentoAureo/blob/Sprites/Arte%20sin%20numero/Ship02.png)
+
+* Boss
+
+![](https://github.com/Soniaremacha/VentoAureo/blob/Sprites/Arte%20sin%20numero/Boss3.png)
 
 
 ### Stage 4
