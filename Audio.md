@@ -1,18 +1,35 @@
-![](http://www.avesypajaros.com/Imagenes/cresta-de-la-cacatua.jpg)
+![](http://www.avesypajaros.com/Imagenes/cresta-de-la-cacatua.jpg
 
+Here are listed the music and sound effects of Raiden. Below of each list are the links to the folder with music on ogg and the sound effects with wav. There can be one mistaken audio because there is one or more sound effect that are almost the same.
 
-
-Youtube playlist of some OST: https://www.youtube.com/playlist?list=PLCC7C1369B7A9E8B8
+Music:
 
  - Raiden - Gallantry (Round 1/4)
  - Raiden - Lightning War (Round 2/7)
  - Raiden - Rough & Tumble (Round 3/6)
  - Raiden - Fighting Thunder (Round 5/8)
- - Raiden - Go to Blazes! (Boss)     --- Doesn't match
+ - Raiden - Go to Blazes! (Boss)
  - Raiden - Intermission (Round Clear)
- - Raiden - Continue?   --- Doesn't match
- - Raiden - Name Registration    --- Doesn't match
+ - Raiden - Continue?
+ - Raiden - Game Over
 
+Sound Effects:
+
+ - Raiden - Big ship explosion
+ - Raiden - Big tank explosion
+ - Raiden - Boss death
+ - Raiden - Box and tank destroyed
+ - Raiden - Coin
+ - Raiden - Hit
+ - Raiden - Little ship explosion
+ - Raiden - Little tank head destroyed
+ - Raiden - Pick points
+ - Raiden - Player bomb (throw)
+ - Raiden - Player bomb
+ - Raiden - Player death
+ - Raiden - Pick power-up
+ - Raiden - Shot 1(bullet)
+ - Raiden - Shot 2(laser)
 
 
 Return to [Home](Home)
