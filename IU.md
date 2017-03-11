@@ -34,7 +34,7 @@ When the user inserts the coin, the loop stops and the main menu appears. In thi
 This is the HUD we see when we play Raiden, they show us the remaining lives, the bombs etc.
 
 ![](https://github.com/Soniaremacha/VentoAureo/blob/Images/IU%20Images/Arcade%20Gameplay%2001.PNG)![](https://github.com/Soniaremacha/VentoAureo/blob/Images/IU%20Images/Arcade%20Gameplay%2002.PNG)
-![](https://github.com/Soniaremacha/VentoAureo/blob/Images/IU%20Images/Arcade%20Gameplay%2003.PNG)![](https://github.com/Soniaremacha/VentoAureo/blob/Images/IU%20Images/Arcade%20Gameplay%2004.PNG)
+![](https://github.com/Soniaremacha/VentoAureo/blob/Images/IU%20Images/Arcade%20Gameplay%2003.PNG)
 
 * **Game Over**
 
