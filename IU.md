@@ -2,20 +2,20 @@
 
 There are many versions of the video game Raiden and there are serveral differences between their. In this case, We will show the UI of the Raiden version of Pc, which was commercialized in 1994.
 
-*Producer*
+**Producer**
 
 When We run the video game, the first image that appears for a short time is the logo of the company, which is Imagitec Design Inc.
 
 ![](https://github.com/Soniaremacha/VentoAureo/blob/Images/IU%20Images/Producer.PNG)
 
-#**Credits**#
+**Credits**
 
 In the game Raiden it is shown the creators of the game just run it. In these credits you can see the creators of code, producers, designers, etc.
 
 ![](https://github.com/Soniaremacha/VentoAureo/blob/Images/IU%20Images/Credits%2001.PNG)
 ![](https://github.com/Soniaremacha/VentoAureo/blob/Images/IU%20Images/Credits%2002.PNG)
 
-#**Main menu**#
+**Main menu**
 
 Once the initial credits are finished, the start menu appears. In it we can see at the top the video game title and below 5 options.
 
@@ -25,7 +25,7 @@ In the first option the game will execute for one player. The second will run th
 
 ![](https://github.com/Soniaremacha/VentoAureo/blob/Images/IU%20Images/Menu.PNG)
 
-#**Ingame**#
+**Ingame**
 
 In the following images we can see the different elements that we have. On the one hand the version of 1 player and on the other hand the version for 2 players.
 
@@ -35,19 +35,19 @@ In the following images we can see the different elements that we have. On the o
 ![](https://github.com/Soniaremacha/VentoAureo/blob/Images/IU%20Images/Ingame%2006.PNG)
 ![](https://github.com/Soniaremacha/VentoAureo/blob/Images/IU%20Images/Ingame%2007.PNG)
 
-#**Victory**#
+**Victory**
 
 If the player manages to defeat the final boss, the victory screen will be displayed showing the medals he has obtained, the remaining bombs and the final score. After the victory screen, the next level will be executed.
 
 ![](https://github.com/Soniaremacha/VentoAureo/blob/Images/IU%20Images/Victory.PNG)
 
-#**Defeat**#
+**Defeat**
 
 In case the player dies, the game will stop and the image of defeat will appear on the screen, in which we can see the highest scores and, if it has beaten a new record, it will let us put our name to the score. Once finished, we will return to the start menu.
 
 ![](https://github.com/Soniaremacha/VentoAureo/blob/Images/IU%20Images/Defeat.PNG)
 
-#**End Game**#
+**End Game**
 
 When the player finishes the game, the victoria's animation appears and extra points are added. Then, the game starts again.
 
