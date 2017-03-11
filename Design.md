@@ -81,7 +81,7 @@ _Level 3_: 4  misils, bigger, and with better path tecnology.
 
 At start of the game you start with 3 bombs, and you can take more , with a limit of 7. If you take more than 7, you will receiv extra points (5000). At finish the game, for each bomb you have, you'll receive 1000 extra points.
 
-At the pc game you cant see the bomb area explosion, in other versions you can. The explosion need 3 seconds to be shoot, and have a 4 seconds of explosion effect.
+The explosion need 3 seconds to be shoot, and have a 4 seconds of explosion effect. You can see the area of explosion. It make a total of 30 points (counting the 4 seconds of explosion).
 
 You can shoot a second bomb when the effect of the first have finished (final of the explosion animtation). The bomb affects all units, flying and terreststral units. The explosion destroy the enemy bullets too.
 
