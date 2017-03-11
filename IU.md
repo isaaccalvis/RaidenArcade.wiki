@@ -16,6 +16,8 @@ We can see the highest scores:
 
 The arcade shows us a small gameplay of Raiden:
 
+When the user inserts the coin, the loop stops and the main menu appears. In this menu we can see the title of the video game, choose between one or two players, the best scores and the available credits.
+
 
 # **PC Version** #
 
