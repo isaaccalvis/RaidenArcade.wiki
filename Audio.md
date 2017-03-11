@@ -11,7 +11,7 @@ Music:
  - Raiden - Continue?
  - Raiden - Game Over
 
-[Raiden Music](https://github.com/Soniaremacha/VentoAureo/tree/Audio/wav)
+[Raiden Music](https://github.com/Soniaremacha/VentoAureo/tree/Audio/ogg)
 
 Sound Effects:
 
@@ -31,6 +31,6 @@ Sound Effects:
  - Raiden - Shot 1(bullet)
  - Raiden - Shot 2(laser)
 
-[Raiden Sound effects](https://github.com/Soniaremacha/VentoAureo/tree/Audio/ogg)
+[Raiden Sound effects](https://github.com/Soniaremacha/VentoAureo/tree/Audio/wav)
 
 Return to [Home](Home)
