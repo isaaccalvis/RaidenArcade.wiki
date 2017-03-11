@@ -9,6 +9,7 @@ Until the user inserts a coin, the arcade shows three types of screen, a home sc
 There are five types of home screen that we can observe:
 
 ![](https://github.com/Soniaremacha/VentoAureo/blob/Images/IU%20Images/Arcade%20Home%20screen%2001.PNG)![](https://github.com/Soniaremacha/VentoAureo/blob/Images/IU%20Images/Arcade%20%20Home%20screen%2002.PNG)![](https://github.com/Soniaremacha/VentoAureo/blob/Images/IU%20Images/Arcade%20%20Home%20screen%2003.PNG)
+
 ![](https://github.com/Soniaremacha/VentoAureo/blob/Images/IU%20Images/Arcade%20Home%20screen%2004.PNG)![](https://github.com/Soniaremacha/VentoAureo/blob/Images/IU%20Images/Arcade%20Home%20screen%2005.PNG)
 
 * **Hall of aces**
