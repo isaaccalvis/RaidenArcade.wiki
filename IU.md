@@ -2,6 +2,21 @@ There are many versions of the video game Raiden and there are serveral differen
 
 # **Arcade Version** #
 
+Until the user inserts a coin, the arcade show three types of screen, a home screen with the video game title, a hall of aces with the best scores and a demo of the gameplay.
+
+* **Home screen **
+
+There are five types of home screen that we can observe:
+
+* **Hall of aces**
+
+We can see the highest scores:
+
+* **Demo **
+
+The arcade shows us a small gameplay of Raiden:
+
+
 # **PC Version** #
 
 
