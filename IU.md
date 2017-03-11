@@ -37,6 +37,11 @@ If we have exceeded one of the nine maximum scores, we will show it on screen an
 
 We can continue the game from the last check point if we introduce extra credits. If we decide to pay, the game will start from the last check point. If we do not pay or finish the countdown, it will reenter the initial loop.
 
+* **Transition**
+
+When the game changes between any of the previous screens, we can observe this transition display.
+
+
 # **PC Version** #
 
 
