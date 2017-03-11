@@ -1,6 +1,10 @@
+There are many versions of the video game Raiden and there are serveral differences between their. In this case, We will show the UI of the Raiden version of Aracde and PC. You can find the images in our IU repository.
+
+# **Arcade Version** #
+
 # **PC Version** #
 
-There are many versions of the video game Raiden and there are serveral differences between their. In this case, We will show the UI of the Raiden version of Pc, which was commercialized in 1994.
+
 
 * **Producer**
 
