@@ -58,9 +58,15 @@ Surely the bosses design is more complex that the normal enemies but they have a
 
 ## Enemy List
 
+### 01: Light Shooter
+
+![](https://github.com/Soniaremacha/VentoAureo/blob/Sprites/01%20-%20Light%20Shooter.png)
+
+
 ### 03: Tiny Land Tank
 
 ![](https://github.com/Soniaremacha/VentoAureo/blob/Sprites/03%20-%20Tiny%20Land%20Tank.png)
+
 
 ### 04: Medium Green Shooter
 
