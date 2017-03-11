@@ -14,8 +14,8 @@ There are five types of home screen that we can observe:
 * **Hall of aces**
 
 We can see the highest scores:
-![](https://github.com/Soniaremacha/VentoAureo/blob/Images/IU%20Images/Arcade%20Hall%20of%20aces%2002.PNG)
 
+![](https://github.com/Soniaremacha/VentoAureo/blob/Images/IU%20Images/Arcade%20Hall%20of%20aces%2002.PNG)
 
 * **Demo**
 
@@ -27,9 +27,14 @@ The arcade shows us a small gameplay of Raiden:
 
 When the user inserts the coin, the loop stops and the main menu appears. In this menu we can see the title of the video game, We choose between one or two players, the best scores and the available credits.
 
+![](https://github.com/Soniaremacha/VentoAureo/blob/Images/IU%20Images/Arcade%20Main%20menu.PNG)
+
 * **Gameplay**
 
 This is the HUD we see when we play Raiden, they show us the remaining lives, the bombs etc.
+
+![](https://github.com/Soniaremacha/VentoAureo/blob/Images/IU%20Images/Arcade%20Gameplay%2001.PNG)![](https://github.com/Soniaremacha/VentoAureo/blob/Images/IU%20Images/Arcade%20Gameplay%2002.PNG)
+![](https://github.com/Soniaremacha/VentoAureo/blob/Images/IU%20Images/Arcade%20Gameplay%2003.PNG)![](https://github.com/Soniaremacha/VentoAureo/blob/Images/IU%20Images/Arcade%20Gameplay%2004.PNG)
 
 * **Game Over**
 
