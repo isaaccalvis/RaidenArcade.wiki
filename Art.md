@@ -58,37 +58,67 @@ Surely the bosses design is more complex that the normal enemies but they have a
 
 ## Enemy List
 
-### 01: Light Shooter
-
-![](https://github.com/Soniaremacha/VentoAureo/blob/Sprites/01%20-%20Light%20Shooter.png)
-
-
-### 02: Bonus Airship
-
-![](https://github.com/Soniaremacha/VentoAureo/blob/Sprites/02%20-%20Bonus%20Airship.png)
-
-
-### 03: Tiny Land Tank
-
-![](https://github.com/Soniaremacha/VentoAureo/blob/Sprites/03%20-%20Tiny%20Land%20Tank.png)
+### Stage 1
+1. Light Shooter
+2. Bonus Plane
+3. Tank
+4. Medium Shooter
+5. Mega Tank
+6. Turret
+7. Heavy Shooter
+8. Mine
+* Boss
 
 
-### 04: Medium Green Shooter
+### Stage 2
 
-![](https://github.com/Soniaremacha/VentoAureo/blob/Sprites/04%20-%20Medium%20Green%20Shooter.png)
-
-
-### 05: Rotating Tank
-
-![](https://github.com/Soniaremacha/VentoAureo/blob/Sprites/05%20-%20Rotating%20Tank.png)
-
-
-### 08: Bomb
-
-![](https://github.com/Soniaremacha/VentoAureo/blob/Sprites/08%20-%20Bomb.png)
+9. Light Shooter Kamikaze
+10. Train
+11. Ship
+12. Long Megatank
+13. Kamikaze
+* Desert Spider
 
 
-### 09: Light Shooter Kamikaze
+### Stage 3
 
-![](https://github.com/Soniaremacha/VentoAureo/blob/Sprites/09%20-%20Light%20Shooter%20Kamikaze.png)
+14. V Tank
+16. In-Out Turret
+17. Ship In-Out Turret
+18. Heavy Turret
+20. Medium Ship
+* Flying Fox
 
+
+### Stage 4
+
+23. Heavy Disk Turret
+21. Long Tank
+22. Desert Kamikaze
+24. Little In-Out Turret
+25. Light Double Shooter
+26. Multiple Turret Tank
+* Gijido
+
+### Stage 5
+28. Train Tank
+29. Diamond Plane
+30. Destroyable Shot Tank
+* Boss
+
+
+### Stage 6
+31. Asteroid
+32. Light Shooter Lateral
+33. Heavy Orange Airship
+* Boss
+
+
+### Stage 7
+34. 4 Way Propelled Plane
+35. Spider Turret
+* Boss
+
+### Stage 8
+36. Large Canon
+* Boss
