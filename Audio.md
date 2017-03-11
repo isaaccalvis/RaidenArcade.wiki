@@ -11,7 +11,7 @@ Music:
  - Raiden - Continue?
  - Raiden - Game Over
 
-https://github.com/Soniaremacha/VentoAureo/tree/Audio/wav
+[Raiden Music](https://github.com/Soniaremacha/VentoAureo/tree/Audio/wav)
 
 Sound Effects:
 
