@@ -1,5 +1,4 @@
-There are many versions of the video game Raiden and there are serveral differences between their. In this case, We will show the UI of the Raiden version of Aracde and PC. You can find the images in our [IU] (Images) repository.
-
+There are many versions of the video game Raiden and there are serveral differences between their. In this case, We will show the UI of the Raiden version of Aracde and PC.
 # **Arcade Version** #
 
 Until the user inserts a coin, the arcade shows three types of screen, a home screen with the video game title, a hall of aces with the best scores and a demo of the gameplay.
