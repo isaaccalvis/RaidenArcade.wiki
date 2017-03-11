@@ -51,24 +51,12 @@ The  saga Raiden is produced by the company Seibu Kaihatsu. His first project, R
 
 * Raiden II: It was published in 1993 for Arcade, in this new title there was a remarkable improvement of the graphs and it was incorporated two new weapons; Plasma Beam, which can lock on to a target but does damage slowly; Cluster Bomb, which does less damage than regular bombs but strike a larger area.
 
-![](https://github.com/Soniaremacha/VentoAureo/blob/Images/General%20Analysis/Raiden_II.jpg)
-
 * Raiden DX: It is the third installment of the Raiden saga, it is very similar in gameplay to its predecessor Raiden II; in theme of arms, bosses and levels. It was published for Arcade in 1994.
-
-![](https://github.com/Soniaremacha/VentoAureo/blob/Images/General%20Analysis/Raiden_DX.jpg)
 
 * Raiden Figthers: The company decided to do a triology apart from the original saga of Raiden with three new games; Raiden Figthers (1996), Raiden Figthers 2 Operation Hell Dive (1997) and Raiden Figthers Jet (1998). Unlike the original Raiden saga, these titles were not set in a war against aliens, the goal was liberate the land form an evil dictator. 
 
-![](https://github.com/Soniaremacha/VentoAureo/blob/Images/General%20Analysis/Raiden_Fighters_Jet_Flyer.jpg)
-
 * Raiden III: This new delivery was available in Japan in 2005, in Europe in 2006 and in the United States in 2008. Eleven years passed since the last game of the original Raiden saga, so it was an important generational change.
-
-![](https://github.com/Soniaremacha/VentoAureo/blob/Images/General%20Analysis/Raiden%20III.jpg)
 
 * Raiden IV: Unlike the previous games, Raiden IV was developed by the company MOSS, and it was available for XBOX in 2007.
 
-![](https://github.com/Soniaremacha/VentoAureo/blob/Images/General%20Analysis/Raiden_IV_Better_Intro.jpg)
-
 * Raiden V: The last title of the saga Raiden was released in 2016 for the platform Xbox One, making a tribute to the 25 years of the saga.
-
-![](https://github.com/Soniaremacha/VentoAureo/blob/Images/General%20Analysis/raiden%20v.jpg)
