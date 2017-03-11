@@ -94,13 +94,13 @@ In the following images we can see the different elements that we have. On the o
 
 If the player manages to defeat the final boss, the victory screen will be displayed showing the medals he has obtained, the remaining bombs and the final score. After the victory screen, the next level will be executed.
 
-![](https://github.com/Soniaremacha/VentoAureo/blob/Images/IU%20Images/Victory.PNG)
+
 
 * **Defeat**
 
 In case the player dies, the game will stop and the image of defeat will appear on the screen, in which we can see the highest scores and, if it has beaten a new record, it will let us put our name to the score. Once finished, we will return to the start menu.
 
-![](https://github.com/Soniaremacha/VentoAureo/blob/Images/IU%20Images/PC%20Defeat.PNG)
+
 
 * **End Game**
 
