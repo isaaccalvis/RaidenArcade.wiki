@@ -9,8 +9,7 @@ Until the user inserts a coin, the arcade shows three types of screen, a home sc
 There are five types of home screen that we can observe:
 
 ![](https://github.com/Soniaremacha/VentoAureo/blob/Images/IU%20Images/Arcade%20Home%20screen%2001.PNG)![](https://github.com/Soniaremacha/VentoAureo/blob/Images/IU%20Images/Arcade%20%20Home%20screen%2002.PNG)![](https://github.com/Soniaremacha/VentoAureo/blob/Images/IU%20Images/Arcade%20%20Home%20screen%2003.PNG)
-
-![](https://github.com/Soniaremacha/VentoAureo/blob/Images/IU%20Images/Arcade%20Home%20screen%2004.PNG)![](https://github.com/Soniaremacha/VentoAureo/blob/Images/IU%20Images/Arcade%20Home%20screen%2005.PNG)
+![](https://github.com/Soniaremacha/VentoAureo/blob/Images/IU%20Images/Arcade%20Home%20screen%2004.PNG)
 
 * **Hall of aces**
 
@@ -41,18 +40,25 @@ This is the HUD we see when we play Raiden, they show us the remaining lives, th
 
 When the player runs out of life, it appears the Game Over message in the middle of the screen.
 
+![](https://github.com/Soniaremacha/VentoAureo/blob/Images/IU%20Images/Arcade%20Game%20over.PNG)
+
 * **Hall of aces**
 
 If we have exceeded one of the nine maximum scores,the hall of aces is shown on the screen, in this moment we can put the name in our score. 
+
+![](https://github.com/Soniaremacha/VentoAureo/blob/Images/IU%20Images/Arcade%20Hall%20of%20aces%2001.PNG)
 
 * **Continue?**
 
 We can continue the game from the last check point if we introduce extra credits. If we decide to pay, the game will start from the last check point. If we do not pay or finish the countdown, it will reenter the initial loop.
 
+![](https://github.com/Soniaremacha/VentoAureo/blob/Images/IU%20Images/Arcade%20Continue.PNG)
+
 * **Transition**
 
 When the game changes between any of the previous screens, we can observe this transition display.
 
+![](https://github.com/Soniaremacha/VentoAureo/blob/Images/IU%20Images/Arcade%20transition.PNG)
 
 # **PC Version** #
 
