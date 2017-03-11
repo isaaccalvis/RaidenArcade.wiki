@@ -63,6 +63,11 @@ Surely the bosses design is more complex that the normal enemies but they have a
 ![](https://github.com/Soniaremacha/VentoAureo/blob/Sprites/01%20-%20Light%20Shooter.png)
 
 
+### 02: Bonus Airship
+
+![](https://github.com/Soniaremacha/VentoAureo/blob/Sprites/02%20-%20Bonus%20Airship.png)
+
+
 ### 03: Tiny Land Tank
 
 ![](https://github.com/Soniaremacha/VentoAureo/blob/Sprites/03%20-%20Tiny%20Land%20Tank.png)
