@@ -23,23 +23,23 @@ Raiden is a Shoot them up game, which means that the user will have to destroy a
 
 * Fixed shooter: In this subgender the movement of the character is anchored to a single axis and it can be only moved by it. The enemies come and attack you from a single direction, an example of Fixed shooter is Space Invaders.
 
-![Space Invaders](https://upload.wikimedia.org/wikipedia/en/2/20/SpaceInvaders-Gameplay.gif)
+![](https://github.com/Soniaremacha/VentoAureo/blob/Images/General%20Analysis/GA%20Space%20invaders.jpg)
 
 * Rail shooter: The player's movement is predetermined and it has to go down on enemies while moving. A more modern example of this type is Time crisis.
 
-![Time Crisis](http://vignette4.wikia.nocookie.net/timecrisispedia/images/d/d1/HACS_screenshot.jpg/revision/latest?cb=20140729094205)
+![](https://github.com/Soniaremacha/VentoAureo/blob/Images/General%20Analysis/GA%20Time%20crisis.png)
 
 * Tube Shooter: The displacement of the character is limited to traversing a surface of tubular form. The most well-known Tube Shooter title is Torus Trooper.
 
-![Torus Trooper](http://3.bp.blogspot.com/_f3d3llNlZKQ/RpJ7IHV6ABI/AAAAAAAAAIU/FsMTBl8vKYI/s400/tt.jpg)
+![](https://github.com/Soniaremacha/VentoAureo/blob/Images/General%20Analysis/GA%20Torus%20Trooper.png)
 
 * Top Scroller: The movement of the character is only vertical and the camera is shown from a top view. Raiden is one of these video games.
 
-![Raiden](https://r.mprd.se/MAME/snap/raiden.png)
+![](https://github.com/Soniaremacha/VentoAureo/blob/Images/General%20Analysis/GA%20Raidn.png)
 
 * Side Scroller: It is the opposite of the previous subgender, the character only moves horizontally. Gradius is a good example of this subgenus.
 
-![Gradius](https://r.mprd.se/Nintendo%20Entertainment%20System/Snaps/Gradius%20(U).png)
+![](https://github.com/Soniaremacha/VentoAureo/blob/Images/General%20Analysis/GA%20Raidn.png)
 
 ## History of the game ##
 
