@@ -14,6 +14,7 @@ There are five types of home screen that we can observe:
 * **Hall of aces**
 
 We can see the highest scores:
+![](https://github.com/Soniaremacha/VentoAureo/blob/Images/IU%20Images/Arcade%20Hall%20of%20aces%2002.PNG)
 
 
 * **Demo**
