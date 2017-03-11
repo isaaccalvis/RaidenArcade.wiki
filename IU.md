@@ -1,6 +1,8 @@
+# **PC Version** #
+
 There are many versions of the video game Raiden and there are serveral differences between their. In this case, We will show the UI of the Raiden version of Pc, which was commercialized in 1994.
 
-#**Producer**#
+*Producer*
 
 When We run the video game, the first image that appears for a short time is the logo of the company, which is Imagitec Design Inc.
 
