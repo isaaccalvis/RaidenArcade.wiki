@@ -16,8 +16,26 @@ We can see the highest scores:
 
 The arcade shows us a small gameplay of Raiden:
 
+* **Main menu**
+
 When the user inserts the coin, the loop stops and the main menu appears. In this menu we can see the title of the video game, choose between one or two players, the best scores and the available credits.
 
+* **Gameplay**
+
+This is the HUD we see when we play Raiden, they show us the remaining lives, the bombs etc.
+
+* **Game Over**
+
+When the player runs out of life, the message Game Over appears in the middle of the screen.
+
+* **Hall of aces**
+
+If we have exceeded one of the nine maximum scores, we will show it on screen and we can put the name on ours.
+
+
+* **Continue?**
+
+We can continue the game from the last check point if we introduce extra credits. If we decide to pay, the game will start from the last check point. If we do not pay or finish the countdown, it will reenter the initial loop.
 
 # **PC Version** #
 
