@@ -81,3 +81,9 @@ Surely the bosses design is more complex that the normal enemies but they have a
 ### 08: Bomb
 
 ![](https://github.com/Soniaremacha/VentoAureo/blob/Sprites/08%20-%20Bomb.png)
+
+
+### 09: Light Shooter Kamikaze
+
+![](https://github.com/Soniaremacha/VentoAureo/blob/Sprites/09%20-%20Light%20Shooter%20Kamikaze.png)
+
