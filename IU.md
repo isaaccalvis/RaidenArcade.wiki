@@ -16,7 +16,7 @@ We can see the highest scores:
 
 The arcade shows us a small gameplay of Raiden:
 
-![](https://github.com/Soniaremacha/VentoAureo/blob/Images/IU%20Images/Arcade%20%20demo%2001.PNG)
+![](https://github.com/Soniaremacha/VentoAureo/blob/Images/IU%20Images/Arcade%20%20demo%2001.PNG)![](https://github.com/Soniaremacha/VentoAureo/blob/Images/IU%20Images/Arcade%20%20demo%2002.PNG)
 
 * **Main menu**
 
