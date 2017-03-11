@@ -72,14 +72,13 @@ When We run the video game, the first image that appears for a short time is the
 
 In the game Raiden it is shown the creators of the game just run it. In these credits you can see the creators of code, producers, designers, etc.
 
-![](https://github.com/Soniaremacha/VentoAureo/blob/Images/IU%20Images/Credits%2001.PNG)
-![](https://github.com/Soniaremacha/VentoAureo/blob/Images/IU%20Images/Credits%2002.PNG)
+![](https://github.com/Soniaremacha/VentoAureo/blob/Images/IU%20Images/PC%20Credits%2001.PNG)
 
 * **Main menu**
 
 Once the initial credits are finished, the start menu appears. In it we can see at the top the video game title and below 5 options.
 
-![](https://github.com/Soniaremacha/VentoAureo/blob/Images/Raiden%20Title.png)
+![](https://github.com/Soniaremacha/VentoAureo/blob/Images/IU%20Images/PC%20Menu.PNG)
 
 In the first option the game will execute for one player. The second will run the version for two players. The third option allows us to change the difficulty of the game. The Veteran difficulty appears by default (We start with 5 lives) but we can change it to elite (3 lives) or Rookie (7 lives).The fourth option allows us to vary the audio options, these options are full sound, only ambient sounds or without sound. The last option is to close the game.
 
