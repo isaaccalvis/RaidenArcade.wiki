@@ -45,8 +45,6 @@ Raiden is a Shoot them up game, which means that the user will have to destroy a
 
 Raiden is set in a near future. An alien race has invaded the earth and humanity is close to extinction. The Japanese military intelligence has made a new ship (Raiden Supersonic Attack Figther) to try to expel them and save the human race.
 
-![](https://github.com/Soniaremacha/VentoAureo/blob/Images/General%20Analysis/Raiden.png) 
-
 The  saga Raiden is produced by the company Seibu Kaihatsu. His first project, Raiden in 1990 was designed for a multitude of platforms, but the company decided to continue the Raiden saga with more titles.
 
 * Raiden II: It was published in 1993 for Arcade, in this new title there was a remarkable improvement of the graphs and it was incorporated two new weapons; Plasma Beam, which can lock on to a target but does damage slowly; Cluster Bomb, which does less damage than regular bombs but strike a larger area.
