@@ -78,6 +78,11 @@ Surely the bosses design is more complex that the normal enemies but they have a
 ![](https://github.com/Soniaremacha/VentoAureo/blob/Sprites/04%20-%20Medium%20Green%20Shooter.png)
 
 
+### 05: Rotating Tank
+
+![](https://github.com/Soniaremacha/VentoAureo/blob/Sprites/05%20-%20Rotating%20Tank.png)
+
+
 ### 08: Bomb
 
 ![](https://github.com/Soniaremacha/VentoAureo/blob/Sprites/08%20-%20Bomb.png)
