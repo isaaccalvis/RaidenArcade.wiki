@@ -1,5 +1,3 @@
-![](http://www.avesypajaros.com/Imagenes/cresta-de-la-cacatua.jpg
-
 Here are listed the music and sound effects of Raiden. Below of each list are the links to the folder with music on ogg and the sound effects with wav. There can be one mistaken audio because there is one or more sound effect that are almost the same.
 
 Music:
