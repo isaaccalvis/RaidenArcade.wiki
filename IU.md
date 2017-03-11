@@ -111,5 +111,4 @@ In case the player dies, the game will stop and the image of defeat will appear 
 
 When the player finishes the game, the victoria's animation appears and extra points are added. Then, the game starts again.
 
-![](https://github.com/Soniaremacha/VentoAureo/blob/Images/IU%20Images/End.png)
 
