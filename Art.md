@@ -60,22 +60,55 @@ Surely the bosses design is more complex that the normal enemies but they have a
 
 ### Stage 1
 1. Light Shooter
+
+![](https://github.com/Soniaremacha/VentoAureo/blob/Sprites/Arte%20sin%20numero/Light%20Shooter.png)
+
 2. Bonus Plane
+
+![](https://github.com/Soniaremacha/VentoAureo/blob/Sprites/Arte%20sin%20numero/Bonus%20Airship.png)
+
 3. Tank
+
+![](https://github.com/Soniaremacha/VentoAureo/blob/Sprites/Arte%20sin%20numero/Light%20Tank.png)
+
 4. Medium Shooter
+
+![](https://github.com/Soniaremacha/VentoAureo/blob/Sprites/Arte%20sin%20numero/Medium%20Green%20Shooter.png)
+
 5. Mega Tank
+
+![](https://github.com/Soniaremacha/VentoAureo/blob/Sprites/Arte%20sin%20numero/Rotating%20Tank.png)
+
 6. Turret
 7. Heavy Shooter
+
+![](https://github.com/Soniaremacha/VentoAureo/blob/Sprites/Arte%20sin%20numero/Disk%20Airship.png)
+
 8. Mine
+
+![](https://github.com/Soniaremacha/VentoAureo/blob/Sprites/Arte%20sin%20numero/Bomb.png)
+
 * Boss
 
 
 ### Stage 2
 
 9. Light Shooter Kamikaze
+
+![](https://github.com/Soniaremacha/VentoAureo/blob/Sprites/Arte%20sin%20numero/Kamikaze.png)
+
 10. Train
+
+![](https://github.com/Soniaremacha/VentoAureo/blob/Sprites/Arte%20sin%20numero/Train.png)
+
 11. Ship
+
+![](https://github.com/Soniaremacha/VentoAureo/blob/Sprites/Arte%20sin%20numero/Ship.png)
+
 12. Long Megatank
+
+![](https://github.com/Soniaremacha/VentoAureo/blob/Sprites/Arte%20sin%20numero/Moving%20Megatank.png)
+
 13. Kamikaze
 * Desert Spider
 
@@ -102,7 +135,13 @@ Surely the bosses design is more complex that the normal enemies but they have a
 
 ### Stage 5
 28. Train Tank
+
+![](https://github.com/Soniaremacha/VentoAureo/blob/Sprites/Arte%20sin%20numero/spritesheet_Shiptrain.png)
+
 29. Diamond Plane
+
+![](https://github.com/Soniaremacha/VentoAureo/blob/Sprites/Arte%20sin%20numero/spritelongship.png)
+
 30. Destroyable Shot Tank
 * Boss
 
