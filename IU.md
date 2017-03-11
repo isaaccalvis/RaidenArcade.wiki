@@ -15,6 +15,7 @@ There are five types of home screen that we can observe:
 
 We can see the highest scores:
 
+
 * **Demo**
 
 The arcade shows us a small gameplay of Raiden:
