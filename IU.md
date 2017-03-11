@@ -2,7 +2,7 @@ There are many versions of the video game Raiden and there are serveral differen
 
 # **Arcade Version** #
 
-Until the user inserts a coin, the arcade show three types of screen, a home screen with the video game title, a hall of aces with the best scores and a demo of the gameplay.
+Until the user inserts a coin, the arcade shows three types of screen, a home screen with the video game title, a hall of aces with the best scores and a demo of the gameplay.
 
 * **Home screen**
 
@@ -18,7 +18,7 @@ The arcade shows us a small gameplay of Raiden:
 
 * **Main menu**
 
-When the user inserts the coin, the loop stops and the main menu appears. In this menu we can see the title of the video game, choose between one or two players, the best scores and the available credits.
+When the user inserts the coin, the loop stops and the main menu appears. In this menu we can see the title of the video game, We choose between one or two players, the best scores and the available credits.
 
 * **Gameplay**
 
@@ -26,12 +26,11 @@ This is the HUD we see when we play Raiden, they show us the remaining lives, th
 
 * **Game Over**
 
-When the player runs out of life, the message Game Over appears in the middle of the screen.
+When the player runs out of life, it appears the Game Over message in the middle of the screen.
 
 * **Hall of aces**
 
-If we have exceeded one of the nine maximum scores, we will show it on screen and we can put the name on ours.
-
+If we have exceeded one of the nine maximum scores,the hall of aces is shown on the screen, in this moment we can put the name in our score. 
 
 * **Continue?**
 
@@ -43,8 +42,6 @@ When the game changes between any of the previous screens, we can observe this t
 
 
 # **PC Version** #
-
-
 
 * **Producer**
 
