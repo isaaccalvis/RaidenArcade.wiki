@@ -18,7 +18,7 @@ Sound Effects:
  - Raiden - Big ship explosion
  - Raiden - Big tank explosion
  - Raiden - Boss death
- - Raiden - Box and tank destroyed
+ - Raiden - Box and tank destroyed (missile hit)
  - Raiden - Coin
  - Raiden - Hit
  - Raiden - Little ship explosion
