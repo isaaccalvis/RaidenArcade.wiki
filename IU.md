@@ -45,6 +45,9 @@ In case the player dies, the game will stop and the image of defeat will appear 
 
 ![](https://github.com/Soniaremacha/VentoAureo/blob/Images/IU%20Images/Defeat.PNG)
 
-#**Pantalla final del juego**#
+#**End Game**#
 
-No me lo he podido pasar :l
+When the player finishes the game, the victoria's animation appears and extra points are added. Then, the game starts again.
+
+![](https://github.com/Soniaremacha/VentoAureo/blob/Images/IU%20Images/End.png)
+
