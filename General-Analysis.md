@@ -39,7 +39,7 @@ Raiden is a Shoot them up game, which means that the user will have to destroy a
 
 * Side Scroller: It is the opposite of the previous subgender, the character only moves horizontally. Gradius is a good example of this subgenus.
 
-![](https://github.com/Soniaremacha/VentoAureo/blob/Images/General%20Analysis/GA%20Raidn.png)
+![](https://github.com/Soniaremacha/VentoAureo/blob/Images/General%20Analysis/GA%20Gradius.jpg)
 
 ## History of the game ##
 
