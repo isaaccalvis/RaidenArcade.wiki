@@ -1,4 +1,4 @@
-Here are listed the music and sound effects of Raiden. Below of each list are the links to the folder with music on ogg and the sound effects with wav. There can be one mistaken audio because there is one or more sound effect that are almost the same.
+Here are listed the music and sound effects of Raiden. Below of each list are the links to the folder with music on ogg and the sound effects with wav. There can be one mistaken audio because there is one or more sound effects that are almost the same.
 
 Music:
 
@@ -31,5 +31,6 @@ Sound Effects:
  - Raiden - Shot 1(bullet)
  - Raiden - Shot 2(laser)
 
+[Raiden Sound effects](https://github.com/Soniaremacha/VentoAureo/tree/Audio/ogg)
 
 Return to [Home](Home)
