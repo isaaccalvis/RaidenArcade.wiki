@@ -66,7 +66,7 @@ When the game changes between any of the previous screens, we can observe this t
 
 When We run the video game, the first image that appears for a short time is the logo of the company, which is Imagitec Design Inc.
 
-![](https://github.com/Soniaremacha/VentoAureo/blob/Images/IU%20Images/Producer.PNG)
+![](https://github.com/Soniaremacha/VentoAureo/blob/Images/IU%20Images/PC%20Producer.PNG)
 
 * **Credits**
 
