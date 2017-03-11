@@ -89,11 +89,7 @@ In the first option the game will execute for one player. The second will run th
 
 In the following images we can see the different elements that we have. On the one hand the version of 1 player and on the other hand the version for 2 players.
 
-![](https://github.com/Soniaremacha/VentoAureo/blob/Images/IU%20Images/Ingame%2001.PNG)
-![](https://github.com/Soniaremacha/VentoAureo/blob/Images/IU%20Images/Ingame%2002.PNG)
-![](https://github.com/Soniaremacha/VentoAureo/blob/Images/IU%20Images/Ingame%2005.PNG)
-![](https://github.com/Soniaremacha/VentoAureo/blob/Images/IU%20Images/Ingame%2006.PNG)
-![](https://github.com/Soniaremacha/VentoAureo/blob/Images/IU%20Images/Ingame%2007.PNG)
+![](https://github.com/Soniaremacha/VentoAureo/blob/Images/IU%20Images/PC%20Ingame%2001.PNG)![](https://github.com/Soniaremacha/VentoAureo/blob/Images/IU%20Images/PC%20Ingame%2002.PNG)![](https://github.com/Soniaremacha/VentoAureo/blob/Images/IU%20Images/PC%20Ingame%2003.PNG)![](https://github.com/Soniaremacha/VentoAureo/blob/Images/IU%20Images/PC%20Ingame%2004.PNG)![](https://github.com/Soniaremacha/VentoAureo/blob/Images/IU%20Images/PC%20Ingame%2005.PNG)![](https://github.com/Soniaremacha/VentoAureo/blob/Images/IU%20Images/PC%20Ingame%2006.PNG)
 
 * **Victory**
 
