@@ -1,4 +1,4 @@
-There are many versions of the video game Raiden and there are serveral differences between their. In this case, We will show the UI of the Raiden version of Aracde and PC. You can find the images in our [IU] (IU) repository.
+There are many versions of the video game Raiden and there are serveral differences between their. In this case, We will show the UI of the Raiden version of Aracde and PC. You can find the images in our [Repository] (IU) repository.
 
 # **Arcade Version** #
 
