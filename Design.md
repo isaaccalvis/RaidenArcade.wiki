@@ -229,7 +229,6 @@ Hard Light Shooters: they have 1 point of live and give 150 points when destroye
  
 Large Canon (36): It shoots every 3 seconds, 5 bullets, with a fixed direction It has 25 points of live, and give 1200 points. Once it stops it doesn’t move again until destroyed.
 
-////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
 #BOSS#
 
 **Boss 1 “Desert Spider”**: The First boss battle consists of two big tanks that shoot bullets from their left, right, down-left and down-right positions. The first one appears from a platform underground while the other one is already in the field waiting for the player although their color is diferent they both have the same attacks and life and both give the same punctuation like the other ground enemies they do not kill the player when they collide They are killed with 155 hits and give 9660
@@ -261,10 +260,7 @@ The 2nd attack; repeats the 1st attack of the 1st group of attacks, and has a ne
 The forth part has 675 of live; and doesn’t  give extra points for killing him.
 Once The Doreinji Core is destroyed, Congratulations you beated Raiden!.
 
-////////////////////////////////////////////////////////////////////////////////////////////////////////
-En la versió de web, al pillar un powerUp de diferent color es reseteja el nivell, el enemics tenen més resistència, i els powerUps tenen menys nivells (en el web, les bales blaves es poden disparar sense cap cooldown). Apart canvia la proporció de joc (web vertical, pc horitzontal).
 You can repeat the game if you want more points.
-
 
 #Controls#
 Raiden can be played for two players, with 3 buttons and one eight way joystick.
