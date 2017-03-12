@@ -132,7 +132,8 @@ You start in the space, and go to the enemy base, that is like a mechanical plan
 
 I’ll explain enemies in level order. (the names aren’t real).
 To measure the health points of the units we use basic shot or the extra points to get it.
-////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+
+**Level 1**:
 
 Light shooters (1): They appear flying fast to situate close to the player, then shoot a single bullet and go away. One bullet is enough to finish them off and they give 130 points to the player
  
@@ -150,7 +151,7 @@ Heavy shooters (7): They are as big as medium shooters, but deliver a way bigger
  
 Mines (8): They remain in the middle of the screen, and if they are killed or explode by themselves, they will deliver a circular bullet attack. They are killed with 4 bullets and give 180 points.
 
-Level 2:
+**Level 2**:
 
 Tanks(3, but have different colour), Bonus Plane(2), Mega Tank(5), Medium Shooters(4).
 Light shooters kamikazes (9): This enemies do not attack the player with bullets as the other do, instead they will go against the player directly destroying themselves in the act.
@@ -165,7 +166,7 @@ Long megatank (12):One of the toughest normal enemies in the game due to their a
 
 Kamikazes (13): Is a light plane, which simply goes straight to the player and kills him upon contact. If the player ignores them, they disappear from behind. They are killed with 1 hit and give 130 points.
  
-Level 3:
+**Level 3**:
 
 Tanks(3), Light shooters(1), Bonus plane(2).
 
@@ -181,7 +182,7 @@ Medium shotgun shooters (19): They are similar in size and form  to medium shoot
  
 Medium ship (20): They are rectangular shaped ships with a turret in the middle that goes in and out. The turret shoots 8 individual bullets that go towards the player with a very fast cadence every time they go out. Then goes in again and repeats. The time between going in and out is 2 seconds. It only moves vertically. The player is not killed by collision with them, as they are not in the air. They die with 45 hits and give 600 points.
 
-Level 4:
+**Level 4**:
 
 Bonus plane(2), mines(8)
 
@@ -197,7 +198,7 @@ Light double shooter (25): Small sized planes that throw V sized rows of bullets
  
 Multiple turret tank (26): They have one static turret in each corner another one that moves up and down in the middle that shoots V shaped rows of bullets.  Static turrets are normally covered, but every 3 seconds they are uncovered and two of them shoot rows of bullets towards the player. They move vertically through rails. The player is not killed by collision with them, as they are not in the air. They die with 200 bullets and give 3000 points. 
  
-Level 5:
+**Level 5**:
 
 Bonus Plane(2), V tanks(14),Long Megatank(12)
 
@@ -211,7 +212,7 @@ Diamond plane (29): They are diamond shaped planes that drop a bonus when killed
  
 Destroyable shot tanks (30): They act like tanks and have the same life but shoot bullets that can be destroyed. The player is not killed by collision with them, as they are not in the air. They give 180 points.
  
-Level 6:
+**Level 6**:
 
 Heavy Turret(18), Bonus Plane(2), Tank(3), V tanks (14), Diamond Plane (28).
 
@@ -221,7 +222,7 @@ Light Shooter Lateral (32):This ships always appear from the sides of the screen
  
 Heavy Orange Airship (33): It comes from the bottom of the screen. Its big and slow. It has 2 attacks, the 1st one, that deploy 4 bombs (first 2 and 0,5 seconds after 2 more), and a second attack, that shoots bullets horizontally, the middle one has the player direction, but it’s the last to be shoot. Every 2,5 seconds it uses another bomb attack, and after 4 bombs atacs scape from the top of the screen. After the bomb attack comes the normal bullet attack. It has 140 points of live, and give 4000 points when destroyed.
 
-Level 7:
+**Level 7**:
 
 Bonus plane(2), Tanks (3), Heavy turret (18), Long Tanks (21), Mega Tanks (5), Diamond Plane (28), V tanks(14).
 
@@ -232,7 +233,7 @@ Spider turrets (35):  They are “In-out turrets” that follow a segment going 
  
 Silver Heavy Shooters:  
 
-Level 8:
+**Level 8**:
 
 Hard Light Shooters: they have 1 point of live and give 150 points when destroyed. Shot a bullet to you every  second. When it enters , they start shooting  after a delay of 3 seconds. Every 4-5 bullets it stop shooting one second.
  
