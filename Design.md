@@ -2,16 +2,6 @@
 <iframe width="854" height="480" src="https://www.youtube.com/embed/3WmFXNXeQ4M" frameborder="0" allowfullscreen></iframe>
 #Difficulty#
 
-There are 3 types of difficulty, Rookie, Veteran and Elite.
-
-_Rookie_: Start with 7 lives and 3 bombs.
-
-_Veteran_: Start with 5 lives and 3 bombs.
-
-_Elite_: Start with 3 lives and 3 bombs.
-
-The difficulty only changes your lives, the bombs are the same. The enemy resistance, spawn or AI doesn’t change.
-
 The game difficult is that there are too much enemies, that shoot a lot of bullets, and you have smalls spaces to move when it happens. But the difficult is not being faster, is to memorize all the levels. Enemies always spawn on the same zones, and do the same patrons. In that game the only random things are some objects, moreover most of them have a fix place.
 
 #Shoot Power Up’s#
