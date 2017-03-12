@@ -133,7 +133,13 @@ Surely the bosses design is more complex that the normal enemies but they have a
 ### Stage 3
 
 14. V Tank
+
+![](https://github.com/Soniaremacha/VentoAureo/blob/Sprites/tank.png)
+
 16. In-Out Turret
+
+![](https://github.com/Soniaremacha/VentoAureo/blob/Sprites/torreta_lvl3.png)
+
 17. Ship In-Out Turret
 
 ![](https://github.com/Soniaremacha/VentoAureo/blob/Sprites/Arte%20sin%20rosa/Long%20Ship.png)
