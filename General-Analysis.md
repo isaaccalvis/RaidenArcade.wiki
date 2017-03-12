@@ -58,3 +58,6 @@ The  saga Raiden is produced by the company Seibu Kaihatsu. His first project, R
 * Raiden IV: Unlike the previous games, Raiden IV was developed by the company MOSS, and it was available for XBOX in 2007.
 
 * Raiden V: The last title of the saga Raiden was released in 2016 for the platform Xbox One, making a tribute to the 25 years of the saga.
+
+
+Return to [Home](Home)
