@@ -175,9 +175,6 @@ Surely the bosses design is more complex that the normal enemies but they have a
 
 ![](https://github.com/Soniaremacha/VentoAureo/blob/Sprites/Arte%20sin%20rosa/nave.png)
 
-* Multiple Turret Tank
-
-
 * Gijido
 
 ![](https://github.com/Soniaremacha/VentoAureo/blob/Sprites/Arte%20sin%20rosa/spritesheet_boss.png)
