@@ -68,7 +68,7 @@ Surely the bosses design is more complex that the normal enemies but they have a
 ![](https://github.com/Soniaremacha/VentoAureo/blob/Sprites/Arte%20sin%20rosa/Bonus%20Airship.png)
 3. Tank
 
-![](https://github.com/Soniaremacha/VentoAureo/blob/Sprites/Arte%20sin%20numero/Light%20Tank.png)
+![](https://github.com/Soniaremacha/VentoAureo/blob/Sprites/Arte%20sin%20rosa/Light%20Tank.png)
 
 4. Medium Shooter
 
