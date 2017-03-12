@@ -72,7 +72,7 @@ Surely the bosses design is more complex that the normal enemies but they have a
 
 4. Medium Shooter
 
-![](https://github.com/Soniaremacha/VentoAureo/blob/Sprites/Arte%20sin%20numero/Medium%20Green%20Shooter.png)
+![](https://github.com/Soniaremacha/VentoAureo/blob/Sprites/Arte%20sin%20rosa/Medium%20Green%20Shooter.png)
 
 5. Mega Tank
 
