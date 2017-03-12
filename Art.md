@@ -229,3 +229,6 @@ Surely the bosses design is more complex that the normal enemies but they have a
 * Doreineji Core
 
 ![](https://github.com/Soniaremacha/VentoAureo/blob/Sprites/Boss_stage8.png)
+
+
+Return to [Home](Home)
