@@ -152,9 +152,10 @@ Surely the bosses design is more complex that the normal enemies but they have a
 
 23. Heavy Disk Turret
 21. Long Tank
-22. Desert Kamikaze
 
 ![](https://github.com/Soniaremacha/VentoAureo/blob/Sprites/Arte%20sin%20rosa/desert%20kamikaze.png)
+
+22. Desert Kamikaze
 
 
 24. Little In-Out Turret
