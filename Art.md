@@ -63,10 +63,11 @@ Surely the bosses design is more complex that the normal enemies but they have a
 
 ![](https://github.com/Soniaremacha/VentoAureo/blob/Sprites/Arte%20sin%20rosa/Light%20Shooter.png)
 
-2. Bonus Airship
+2. Bonus Airship (This object uses these palettes: #F #C #B)
 
 ![](https://github.com/Soniaremacha/VentoAureo/blob/Sprites/Arte%20sin%20rosa/Bonus%20Airship.png)
-3. Tank
+
+3. Tank (These object uses these palettes: #7 #A #F)
 
 ![](https://github.com/Soniaremacha/VentoAureo/blob/Sprites/Arte%20sin%20rosa/Light%20Tank.png)
 
