@@ -59,6 +59,12 @@ We can continue the game from the last check point if we introduce extra credits
 
 ![](https://github.com/Soniaremacha/VentoAureo/blob/Images/IU%20Images/Arcade%20Continue.PNG)
 
+* **Mission Completed**
+
+If the player defeats the final boss, it appears a mission message next to an animation. After seeing the score obtained, the game will start again.
+
+![](https://github.com/Soniaremacha/VentoAureo/blob/Images/IU%20Images/Arcade%20Mission%20Completed.PNG)
+
 * **Transition**
 
 When the game changes between any of the previous screens, we can observe this transition display.
