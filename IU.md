@@ -35,6 +35,12 @@ This is the HUD we see when we play Raiden, they show us the remaining lives, th
 ![](https://github.com/Soniaremacha/VentoAureo/blob/Images/IU%20Images/Arcade%20Gameplay%2001.PNG)![](https://github.com/Soniaremacha/VentoAureo/blob/Images/IU%20Images/Arcade%20Gameplay%2002.PNG)
 ![](https://github.com/Soniaremacha/VentoAureo/blob/Images/IU%20Images/Arcade%20Gameplay%2003.PNG)
 
+* **Stage Clear**
+
+If the player manages to defeat the boss, a victory message appears on the screen. We can also see the bombs that we have not used and the score obtained.
+
+![](https://github.com/Soniaremacha/VentoAureo/blob/Images/IU%20Images/Arcade%20Stage%20Clear.PNG)
+
 * **Game Over**
 
 When the player runs out of life, it appears the Game Over message in the middle of the screen.
