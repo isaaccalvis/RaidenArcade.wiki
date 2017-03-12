@@ -359,6 +359,3 @@ You can repeat the game if you want more points.
 #Controls#
 Raiden can be played for two players, with 3 buttons and one eight way joystick.
 The joystick is used to move your plane around the screen but you always shoot forward. There are 3 buttons: the White one is for start the match, the red one for shoot, and the blue and the last one for using the special attack that is a bomb.
-
-![](https://github.com/Soniaremacha/VentoAureo/blob/Images/IU%20Images/Captura.PNG)
-![](https://github.com/Soniaremacha/VentoAureo/blob/Images/IU%20Images/Captura02.PNG)
