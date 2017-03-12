@@ -133,7 +133,7 @@ Surely the bosses design is more complex that the normal enemies but they have a
 
 ![](https://github.com/Soniaremacha/VentoAureo/blob/Sprites/Arte%20sin%20rosa/Ship02.png)
 
-* Boss
+* Phalanx MK-III
 
 ![](https://github.com/Soniaremacha/VentoAureo/blob/Sprites/Arte%20sin%20rosa/Boss3.png)
 
