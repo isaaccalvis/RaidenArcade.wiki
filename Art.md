@@ -126,16 +126,16 @@ Surely the bosses design is more complex that the normal enemies but they have a
 16. In-Out Turret
 17. Ship In-Out Turret
 
-![](https://github.com/Soniaremacha/VentoAureo/blob/Sprites/Arte%20sin%20numero/Long%20Ship.png)
+![](https://github.com/Soniaremacha/VentoAureo/blob/Sprites/Arte%20sin%20rosa/Long%20Ship.png)
 
 18. Heavy Turret
 20. Medium Ship
 
-![](https://github.com/Soniaremacha/VentoAureo/blob/Sprites/Arte%20sin%20numero/Ship02.png)
+![](https://github.com/Soniaremacha/VentoAureo/blob/Sprites/Arte%20sin%20rosa/Ship02.png)
 
 * Boss
 
-![](https://github.com/Soniaremacha/VentoAureo/blob/Sprites/Arte%20sin%20numero/Boss3.png)
+https://github.com/Soniaremacha/VentoAureo/blob/Sprites/Arte%20sin%20rosa/Boss3.png
 
 
 ### Stage 4
