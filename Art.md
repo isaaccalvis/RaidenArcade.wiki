@@ -92,8 +92,7 @@ Surely the bosses design is more complex that the normal enemies but they have a
 
 * Desert Spider
 
-![](https://github.com/Soniaremacha/VentoAureo/blob/Sprites/Arte%20sin%20numero/boss1.png)
-
+![](https://github.com/Soniaremacha/VentoAureo/blob/Sprites/Arte%20sin%20rosa/boss1.png)
 
 ### Stage 2
 
