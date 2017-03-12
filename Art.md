@@ -76,11 +76,11 @@ Surely the bosses design is more complex that the normal enemies but they have a
 
 5. Mega Tank
 
-![](https://github.com/Soniaremacha/VentoAureo/blob/Sprites/Arte%20sin%20numero/Rotating%20Tank.png)
+![](https://github.com/Soniaremacha/VentoAureo/blob/Sprites/Arte%20sin%20rosa/Rotating%20Tank.png)
 
 6. Turret
 
-![](https://github.com/Soniaremacha/VentoAureo/blob/Sprites/Arte%20sin%20numero/Turret.png)
+![](https://github.com/Soniaremacha/VentoAureo/blob/Sprites/Arte%20sin%20rosa/Turret.png)
 
 7. Heavy Shooter
 
