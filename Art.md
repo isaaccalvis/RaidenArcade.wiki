@@ -110,16 +110,15 @@ Surely the bosses design is more complex that the normal enemies but they have a
 
 12. Long Megatank
 
-
+![](https://github.com/Soniaremacha/VentoAureo/blob/Sprites/Arte%20sin%20rosa/Moving%20Megatank.png)
 
 13. Kamikaze
 
-![](https://github.com/Soniaremacha/VentoAureo/blob/Sprites/Arte%20sin%20numero/Kamikaze.png)
+![](https://github.com/Soniaremacha/VentoAureo/blob/Sprites/Arte%20sin%20rosa/Kamikaze.png)
 
 * Flying Fox
 
-![](https://github.com/Soniaremacha/VentoAureo/blob/Sprites/Arte%20sin%20numero/Boss%202.png)
-
+![](https://github.com/Soniaremacha/VentoAureo/blob/Sprites/Arte%20sin%20rosa/Boss%202.png)
 
 ### Stage 3
 
