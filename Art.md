@@ -59,35 +59,35 @@ Surely the bosses design is more complex that the normal enemies but they have a
 ## Enemy List
 
 ### Stage 1
-1. Light Shooter (This object uses these palettes: #4 #B #A)
+* Light Shooter (This object uses these palettes: #4 #B #A)
 
 ![](https://github.com/Soniaremacha/VentoAureo/blob/Sprites/Arte%20sin%20rosa/Light%20Shooter.png)
 
-2. Bonus Airship (This object uses these palettes: #F #C #B)
+* Bonus Airship (This object uses these palettes: #F #C #B)
 
 ![](https://github.com/Soniaremacha/VentoAureo/blob/Sprites/Arte%20sin%20rosa/Bonus%20Airship.png)
 
-3. Tank (These object uses these palettes: #7 #A #F)
+* Tank (These object uses these palettes: #7 #A #F)
 
 ![](https://github.com/Soniaremacha/VentoAureo/blob/Sprites/Arte%20sin%20rosa/Light%20Tank.png)
 
-4. Medium Shooter
+* Medium Shooter (This object uses these palettes: #7 #C #8)
 
 ![](https://github.com/Soniaremacha/VentoAureo/blob/Sprites/Arte%20sin%20rosa/Medium%20Green%20Shooter.png)
 
-5. Mega Tank
+* Mega Tank (This object uses these palettes: #F #C #O)
 
 ![](https://github.com/Soniaremacha/VentoAureo/blob/Sprites/Arte%20sin%20rosa/Rotating%20Tank.png)
 
-6. Turret
+* Turret (This objesct uses these palettes: #F #C #O)
 
 ![](https://github.com/Soniaremacha/VentoAureo/blob/Sprites/Arte%20sin%20rosa/Turret.png)
 
-7. Heavy Shooter
+* Heavy Shooter (This objesct uses these palettes: #F #C #O)
 
 ![](https://github.com/Soniaremacha/VentoAureo/blob/Sprites/Arte%20sin%20rosa/Disk%20Airship.png)
 
-8. Mine
+* Mine (This objesct uses these palettes: #A #C #F)
 
 ![](https://github.com/Soniaremacha/VentoAureo/blob/Sprites/Arte%20sin%20numero/Bomb.png)
 
@@ -97,23 +97,23 @@ Surely the bosses design is more complex that the normal enemies but they have a
 
 ### Stage 2
 
-9. Light Shooter Kamikaze
+* Light Shooter Kamikaze (This objesct uses these palettes: #3)
 
 ![](https://github.com/Soniaremacha/VentoAureo/blob/Sprites/Arte%20sin%20rosa/Light%20Shooter%20Kamikaze.png)
 
-10. Train
+* Train (This objesct uses these palettes: #F #C #O)
 
 ![](https://github.com/Soniaremacha/VentoAureo/blob/Sprites/Arte%20sin%20rosa/Train.png)
 
-11. Ship
+* Ship (This objesct uses these palettes: #6 #C #F)
 
 ![](https://github.com/Soniaremacha/VentoAureo/blob/Sprites/Arte%20sin%20rosa/Ship.png)
 
-12. Long Megatank
+* Long Megatank (This objesct uses these palettes: #B #C #F)
 
 ![](https://github.com/Soniaremacha/VentoAureo/blob/Sprites/Arte%20sin%20rosa/Moving%20Megatank.png)
 
-13. Kamikaze
+* Kamikaze (This objesct uses these palettes: #0 #4 #C)
 
 ![](https://github.com/Soniaremacha/VentoAureo/blob/Sprites/Arte%20sin%20rosa/Kamikaze.png)
 
@@ -154,11 +154,11 @@ Surely the bosses design is more complex that the normal enemies but they have a
 * Gijido
 
 ### Stage 5
-28. Train Tank
+* Train Tank (This objesct uses these palettes: #F #C #1)
 
 ![](https://github.com/Soniaremacha/VentoAureo/blob/Sprites/Arte%20sin%20rosa/spritesheet_Shiptrain.png)
 
-29. Diamond Plane
+29. Diamond Plane (This objesct uses these palettes: #F #C #O)
 
 ![](https://github.com/Soniaremacha/VentoAureo/blob/Sprites/Arte%20sin%20rosa/spritelongship.png)
 
