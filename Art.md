@@ -135,7 +135,7 @@ Surely the bosses design is more complex that the normal enemies but they have a
 
 * Boss
 
-https://github.com/Soniaremacha/VentoAureo/blob/Sprites/Arte%20sin%20rosa/Boss3.png
+![](https://github.com/Soniaremacha/VentoAureo/blob/Sprites/Arte%20sin%20rosa/Boss3.png)
 
 
 ### Stage 4
