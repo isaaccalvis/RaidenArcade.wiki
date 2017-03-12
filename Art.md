@@ -159,6 +159,9 @@ Surely the bosses design is more complex that the normal enemies but they have a
 ![](https://github.com/Soniaremacha/VentoAureo/blob/Sprites/Arte%20sin%20rosa/nave.png)
 
 26. Multiple Turret Tank
+
+![](https://github.com/Soniaremacha/VentoAureo/blob/Sprites/piston_tank%2Bturret.PNG)
+
 * Gijido
 
 ### Stage 5
