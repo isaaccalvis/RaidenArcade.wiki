@@ -68,35 +68,35 @@ Surely the bosses design is more complex that the normal enemies but they have a
 
 ### Stage 1
 
-1. Light Shooter (This object uses these palettes: #4 #B #A)
+* Light Shooter (This object uses these palettes: #4 #B #A)
 
 ![](https://github.com/Soniaremacha/VentoAureo/blob/Sprites/Arte%20sin%20rosa/Light%20Shooter.png)
 
-2. Bonus Airship (This object uses these palettes: #F #C #B)
+* Bonus Airship (This object uses these palettes: #F #C #B)
 
 ![](https://github.com/Soniaremacha/VentoAureo/blob/Sprites/Arte%20sin%20rosa/Bonus%20Airship.png)
 
-3. Tank (These object uses these palettes: #7 #A #F)
+* Tank (These object uses these palettes: #7 #A #F)
 
 ![](https://github.com/Soniaremacha/VentoAureo/blob/Sprites/Arte%20sin%20rosa/Light%20Tank.png)
 
-4. Medium Shooter (This object uses these palettes: #7 #C #8)
+* Medium Shooter (This object uses these palettes: #7 #C #8)
 
 ![](https://github.com/Soniaremacha/VentoAureo/blob/Sprites/Arte%20sin%20rosa/Medium%20Green%20Shooter.png)
 
-5. Mega Tank (This object uses these palettes: #F #C #O)
+* Mega Tank (This object uses these palettes: #F #C #O)
 
 ![](https://github.com/Soniaremacha/VentoAureo/blob/Sprites/Arte%20sin%20rosa/Rotating%20Tank.png)
 
-6. Turret (This objesct uses these palettes: #F #C #O)
+* Turret (This objesct uses these palettes: #F #C #O)
 
 ![](https://github.com/Soniaremacha/VentoAureo/blob/Sprites/Arte%20sin%20rosa/Turret.png)
 
-7. Heavy Shooter (This objesct uses these palettes: #F #C #O)
+* Heavy Shooter (This objesct uses these palettes: #F #C #O)
 
 ![](https://github.com/Soniaremacha/VentoAureo/blob/Sprites/Arte%20sin%20rosa/Disk%20Airship.png)
 
-8. Mine (This objesct uses these palettes: #A #C #F)
+* Mine (This objesct uses these palettes: #A #C #F)
 
 ![](https://github.com/Soniaremacha/VentoAureo/blob/Sprites/Arte%20sin%20numero/Bomb.png)
 
@@ -132,23 +132,23 @@ Surely the bosses design is more complex that the normal enemies but they have a
 
 ### Stage 3
 
-14. V Tank
+* V Tank
 
 ![](https://github.com/Soniaremacha/VentoAureo/blob/Sprites/tank.png)
 
-16. In-Out Turret
+* In-Out Turret
 
 ![](https://github.com/Soniaremacha/VentoAureo/blob/Sprites/torreta_lvl3.png)
 
-17. Ship In-Out Turret
+* Ship In-Out Turret
 
 ![](https://github.com/Soniaremacha/VentoAureo/blob/Sprites/Arte%20sin%20rosa/Long%20Ship.png)
 
-18. Heavy Turret
+* Heavy Turret
 
 ![](https://github.com/Soniaremacha/VentoAureo/blob/Sprites/Arte%20sin%20rosa/Turret%202.png)
 
-20. Medium Ship
+* Medium Ship
 
 ![](https://github.com/Soniaremacha/VentoAureo/blob/Sprites/Arte%20sin%20rosa/Ship02.png)
 
@@ -159,24 +159,23 @@ Surely the bosses design is more complex that the normal enemies but they have a
 
 ### Stage 4
 
-23. Heavy Disk Turret
-21. Long Tank
+* Long Tank
 
 ![](https://github.com/Soniaremacha/VentoAureo/blob/Sprites/piston_tank%2Bturret%20(1).PNG)
 
-22. Desert Kamikaze
+* Desert Kamikaze
 
 ![](https://github.com/Soniaremacha/VentoAureo/blob/Sprites/Arte%20sin%20rosa/desert%20kamikaze.png)
 
-24. Little In-Out Turret
+* Little In-Out Turret
 
 ![](https://github.com/Soniaremacha/VentoAureo/blob/Sprites/Arte%20sin%20rosa/Little%20in-out%20turret.png)
 
-25. Light Double Shooter
+* Light Double Shooter
 
 ![](https://github.com/Soniaremacha/VentoAureo/blob/Sprites/Arte%20sin%20rosa/nave.png)
 
-26. Multiple Turret Tank
+* Multiple Turret Tank
 
 
 * Gijido
@@ -188,21 +187,21 @@ Surely the bosses design is more complex that the normal enemies but they have a
 
 ![](https://github.com/Soniaremacha/VentoAureo/blob/Sprites/Arte%20sin%20rosa/spritesheet_Shiptrain.png)
 
-29. Diamond Plane (This objesct uses these palettes: #F #C #O)
+* Diamond Plane (This objesct uses these palettes: #F #C #O)
 
 ![](https://github.com/Soniaremacha/VentoAureo/blob/Sprites/Arte%20sin%20rosa/spritelongship.png)
 
-30. Destroyable Shot Tank
+
 * Land Crown 
 
 ![](https://github.com/Soniaremacha/VentoAureo/blob/Sprites/Boss%205..png)
 
 ### Stage 6
-31. Asteroid
+* Asteroid
 
 ![](https://github.com/Soniaremacha/VentoAureo/blob/Sprites/Asteroid..png)
 
-32. Light Shooter Lateral
+* Light Shooter Lateral
 
 ![](https://github.com/Soniaremacha/VentoAureo/blob/Sprites/Arte%20sin%20rosa/Light%20Shooter%20Lateral.png)
 
