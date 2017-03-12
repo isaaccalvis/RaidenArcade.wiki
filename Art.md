@@ -165,6 +165,9 @@ Surely the bosses design is more complex that the normal enemies but they have a
 
 
 24. Little In-Out Turret
+
+![](https://github.com/Soniaremacha/VentoAureo/blob/Sprites/Arte%20sin%20rosa/Little%20in-out%20turret.png)
+
 25. Light Double Shooter
 
 ![](https://github.com/Soniaremacha/VentoAureo/blob/Sprites/Arte%20sin%20rosa/nave.png)
