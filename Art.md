@@ -84,7 +84,7 @@ Surely the bosses design is more complex that the normal enemies but they have a
 
 7. Heavy Shooter
 
-![](https://github.com/Soniaremacha/VentoAureo/blob/Sprites/Arte%20sin%20numero/Disk%20Airship.png)
+![](https://github.com/Soniaremacha/VentoAureo/blob/Sprites/Arte%20sin%20rosa/Disk%20Airship.png)
 
 8. Mine
 
