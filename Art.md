@@ -102,15 +102,15 @@ Surely the bosses design is more complex that the normal enemies but they have a
 
 10. Train
 
-![](https://github.com/Soniaremacha/VentoAureo/blob/Sprites/Arte%20sin%20numero/Train.png)
+![](https://github.com/Soniaremacha/VentoAureo/blob/Sprites/Arte%20sin%20rosa/Train.png)
 
 11. Ship
 
-![](https://github.com/Soniaremacha/VentoAureo/blob/Sprites/Arte%20sin%20numero/Ship.png)
+![](https://github.com/Soniaremacha/VentoAureo/blob/Sprites/Arte%20sin%20rosa/Ship.png)
 
 12. Long Megatank
 
-![](https://github.com/Soniaremacha/VentoAureo/blob/Sprites/Arte%20sin%20numero/Moving%20Megatank.png)
+
 
 13. Kamikaze
 
