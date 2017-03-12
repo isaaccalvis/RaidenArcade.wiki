@@ -145,6 +145,9 @@ Surely the bosses design is more complex that the normal enemies but they have a
 ![](https://github.com/Soniaremacha/VentoAureo/blob/Sprites/Arte%20sin%20rosa/Long%20Ship.png)
 
 18. Heavy Turret
+
+![](https://github.com/Soniaremacha/VentoAureo/blob/Sprites/Arte%20sin%20rosa/Turret%202.png)
+
 20. Medium Ship
 
 ![](https://github.com/Soniaremacha/VentoAureo/blob/Sprites/Arte%20sin%20rosa/Ship02.png)
