@@ -64,35 +64,35 @@ Surely the bosses design is more complex that the normal enemies but they have a
 
 ### Stage 1
 
-* Light Shooter (This object uses these palettes: #4 #B #A)
+1. Light Shooter (This object uses these palettes: #4 #B #A)
 
 ![](https://github.com/Soniaremacha/VentoAureo/blob/Sprites/Arte%20sin%20rosa/Light%20Shooter.png)
 
-* Bonus Airship (This object uses these palettes: #F #C #B)
+2. Bonus Airship (This object uses these palettes: #F #C #B)
 
 ![](https://github.com/Soniaremacha/VentoAureo/blob/Sprites/Arte%20sin%20rosa/Bonus%20Airship.png)
 
-* Tank (These object uses these palettes: #7 #A #F)
+3. Tank (These object uses these palettes: #7 #A #F)
 
 ![](https://github.com/Soniaremacha/VentoAureo/blob/Sprites/Arte%20sin%20rosa/Light%20Tank.png)
 
-* Medium Shooter (This object uses these palettes: #7 #C #8)
+4. Medium Shooter (This object uses these palettes: #7 #C #8)
 
 ![](https://github.com/Soniaremacha/VentoAureo/blob/Sprites/Arte%20sin%20rosa/Medium%20Green%20Shooter.png)
 
-* Mega Tank (This object uses these palettes: #F #C #O)
+5. Mega Tank (This object uses these palettes: #F #C #O)
 
 ![](https://github.com/Soniaremacha/VentoAureo/blob/Sprites/Arte%20sin%20rosa/Rotating%20Tank.png)
 
-* Turret (This objesct uses these palettes: #F #C #O)
+6. Turret (This objesct uses these palettes: #F #C #O)
 
 ![](https://github.com/Soniaremacha/VentoAureo/blob/Sprites/Arte%20sin%20rosa/Turret.png)
 
-* Heavy Shooter (This objesct uses these palettes: #F #C #O)
+7. Heavy Shooter (This objesct uses these palettes: #F #C #O)
 
 ![](https://github.com/Soniaremacha/VentoAureo/blob/Sprites/Arte%20sin%20rosa/Disk%20Airship.png)
 
-* Mine (This objesct uses these palettes: #A #C #F)
+8. Mine (This objesct uses these palettes: #A #C #F)
 
 ![](https://github.com/Soniaremacha/VentoAureo/blob/Sprites/Arte%20sin%20numero/Bomb.png)
 
