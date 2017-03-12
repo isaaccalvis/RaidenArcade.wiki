@@ -181,6 +181,9 @@ Surely the bosses design is more complex that the normal enemies but they have a
 ![](https://github.com/Soniaremacha/VentoAureo/blob/Sprites/Asteroid..png)
 
 32. Light Shooter Lateral
+
+![](https://github.com/Soniaremacha/VentoAureo/blob/Sprites/Arte%20sin%20rosa/Light%20Shooter%20Lateral.png)
+
 33. Heavy Orange Airship
 
 ![](https://github.com/Soniaremacha/VentoAureo/blob/Sprites/Big%20orange%20plane.png)
