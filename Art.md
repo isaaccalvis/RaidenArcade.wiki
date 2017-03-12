@@ -164,6 +164,8 @@ Surely the bosses design is more complex that the normal enemies but they have a
 
 * Gijido
 
+![](https://github.com/Soniaremacha/VentoAureo/blob/Sprites/Arte%20sin%20rosa/spritesheet_boss.png)
+
 ### Stage 5
 * Train Tank (This objesct uses these palettes: #F #C #1)
 
