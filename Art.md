@@ -206,7 +206,7 @@ Surely the bosses design is more complex that the normal enemies but they have a
 
 ![](https://github.com/Soniaremacha/VentoAureo/blob/Sprites/Arte%20sin%20rosa/Light%20Shooter%20Lateral.png)
 
-33. Heavy Orange Airship
+* Heavy Orange Airship
 
 ![](https://github.com/Soniaremacha/VentoAureo/blob/Sprites/Big%20orange%20plane.png)
 
@@ -228,7 +228,7 @@ Surely the bosses design is more complex that the normal enemies but they have a
 ![](https://github.com/Soniaremacha/VentoAureo/blob/Sprites/Boss_stage7.png)
 
 ### Stage 8
-36. Large Canon
+* Large Canon
 
 ![](https://github.com/Soniaremacha/VentoAureo/blob/Sprites/Arte%20sin%20rosa/cannon-stage_8.png)
 
