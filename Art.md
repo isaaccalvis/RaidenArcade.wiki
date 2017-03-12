@@ -44,9 +44,14 @@ And finally in the final stage the player finally faces the enemy’s final fort
 ![](https://github.com/Soniaremacha/VentoAureo/blob/Sprites/Nivel%207%20Tilemap.png)
 
 
+### Stage 8
+
+![](https://github.com/Soniaremacha/VentoAureo/blob/Sprites/Nivel%208%20Tilemap.png)
+
 
 
 #Player and Enemies
+
 ![](https://github.com/Soniaremacha/VentoAureo/blob/Images/lOYePKP.png)
 
 This is the sprite sheet of the spaceship used by the player 1 the player 2 ship is the same but in blue an important detail in this game is that the spaceship gets some variations if the player gets the full powerup.
@@ -59,6 +64,7 @@ Surely the bosses design is more complex that the normal enemies but they have a
 ## Enemy List
 
 ### Stage 1
+
 * Light Shooter (This object uses these palettes: #4 #B #A)
 
 ![](https://github.com/Soniaremacha/VentoAureo/blob/Sprites/Arte%20sin%20rosa/Light%20Shooter.png)
