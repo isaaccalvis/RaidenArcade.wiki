@@ -98,7 +98,7 @@ Surely the bosses design is more complex that the normal enemies but they have a
 
 9. Light Shooter Kamikaze
 
-![](https://github.com/Soniaremacha/VentoAureo/blob/Sprites/Arte%20sin%20numero/Kamikaze.png)
+![](https://github.com/Soniaremacha/VentoAureo/blob/Sprites/Arte%20sin%20rosa/Light%20Shooter%20Kamikaze.png)
 
 10. Train
 
