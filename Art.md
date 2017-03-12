@@ -160,7 +160,7 @@ Surely the bosses design is more complex that the normal enemies but they have a
 
 26. Multiple Turret Tank
 
-![](https://github.com/Soniaremacha/VentoAureo/blob/Sprites/piston_tank%2Bturret.PNG)
+![](https://github.com/Soniaremacha/VentoAureo/blob/Sprites/piston_tank%2Bturret.png)
 
 * Gijido
 
