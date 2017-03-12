@@ -25,7 +25,7 @@ And finally in the final stage the player finally faces the enemy’s final fort
 
 ### Stage 4
 
-![](VentoAureo/mapa4.png)
+![](https://github.com/Soniaremacha/VentoAureo/blob/Sprites/mapa4.png)
 
 
 ### Stage 5
