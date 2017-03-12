@@ -194,6 +194,9 @@ Surely the bosses design is more complex that the normal enemies but they have a
 
 ### Stage 7
 * 4 Way Propelled Plane
+
+![](https://github.com/Soniaremacha/VentoAureo/blob/Sprites/4%20way%20propelled%20planes.png)
+
 * Spider Turret
 
 ![](https://github.com/Soniaremacha/VentoAureo/blob/Sprites/spider-stage_7.png)
