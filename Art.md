@@ -171,21 +171,29 @@ Surely the bosses design is more complex that the normal enemies but they have a
 ![](https://github.com/Soniaremacha/VentoAureo/blob/Sprites/Arte%20sin%20rosa/spritelongship.png)
 
 30. Destroyable Shot Tank
-* Boss
+* Land Crown 
 
+![](https://github.com/Soniaremacha/VentoAureo/blob/Sprites/Boss%205..png)
 
 ### Stage 6
 31. Asteroid
 32. Light Shooter Lateral
 33. Heavy Orange Airship
-* Boss
 
+*  Guardian 
+
+![](https://github.com/Soniaremacha/VentoAureo/blob/Sprites/Boss%206.png)
 
 ### Stage 7
 34. 4 Way Propelled Plane
 35. Spider Turret
-* Boss
+
+* Antonov Ma-27 
+
+![](https://github.com/Soniaremacha/VentoAureo/blob/Sprites/Boss_stage7.png)
 
 ### Stage 8
 36. Large Canon
-* Boss
+* Doreineji Core
+
+![](https://github.com/Soniaremacha/VentoAureo/blob/Sprites/Boss_stage8.png)
