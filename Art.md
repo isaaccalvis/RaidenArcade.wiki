@@ -159,7 +159,7 @@ Surely the bosses design is more complex that the normal enemies but they have a
 
 29. Diamond Plane
 
-
+![](https://github.com/Soniaremacha/VentoAureo/blob/Sprites/Arte%20sin%20rosa/spritelongship.png)
 
 30. Destroyable Shot Tank
 * Boss
