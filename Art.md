@@ -177,6 +177,9 @@ Surely the bosses design is more complex that the normal enemies but they have a
 
 ### Stage 6
 31. Asteroid
+
+![](https://github.com/Soniaremacha/VentoAureo/blob/Sprites/Asteroid..png)
+
 32. Light Shooter Lateral
 33. Heavy Orange Airship
 
