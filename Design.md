@@ -1,4 +1,5 @@
 ![](https://github.com/Soniaremacha/VentoAureo/blob/Images/raiden.png)
+![](https://raw.githubusercontent.com/Soniaremacha/VentoAureo/Images/ImatgesEnemics/1.png)
 #Difficulty#
 
 The game difficult is that there are too much enemies, that shoot a lot of bullets, and you have smalls spaces to move when it happens. But the difficult is not being faster, is to memorize all the levels. Enemies always spawn on the same zones, and do the same patrons. In that game the only random things are some objects, moreover most of them have a fix place.
