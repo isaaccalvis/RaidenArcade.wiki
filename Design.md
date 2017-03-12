@@ -336,10 +336,15 @@ The lateral towers give 5000 points. The core of the boss give 55000 points.
 
 **Boss 8 “Doreineji Core”**: When you start, you find the main part, which is represents with the number 4 on the image . It starts moving forward , equipping the parts (start only with the head and equip the other parts as the fight progresses), after 15 sec The Doreineji core obtains all the gear necessary to shot at full power.
 When it arrives, it has 4 lateral parts, that are symmetrically equal at the other side (8 in total), and a middle piece, that is the central part of the boss (n4).
+
 Every part is going to be explained next:
-Part 3: It shoots normal bullets every 2 seconds. It has 42 points of live and the player gets 250 points once it’s destroyed. It shoots 3 bullets, the middle one goes to the player, and the other 2 go with the first one.
-Part 2: This part spawns the part 1 and 1.2. When a part 1 is destroyed, it deploys another. If part 2 isn’t destroyed,  it will continue deploying parts 1 and 1.2. It has 54 points of life, and gives 2500 points. When both parts 2 are destroyed, the part 4 starts moving.
+
 Part 1: This part shoots every  second a bullet directly to the player. It has 48 life points.and gives 400 points. When one is deployed, the part 1.2, moves to the part of the first (2 seconds of movement, before that do the same), then, other part 1.2 is deployed by the part 2.
+
+Part 2: This part spawns the part 1 and 1.2. When a part 1 is destroyed, it deploys another. If part 2 isn’t destroyed,  it will continue deploying parts 1 and 1.2. It has 54 points of life, and gives 2500 points. When both parts 2 are destroyed, the part 4 starts moving.
+
+Part 3: It shoots normal bullets every 2 seconds. It has 42 points of live and the player gets 250 points once it’s destroyed. It shoots 3 bullets, the middle one goes to the player, and the other 2 go with the first one.
+
 Part 4: This is the principal part of the boss. You can destroy it, if you don’t destroy the parts 2. It will have the full points and only do the 1st type of attack, if you destroy the parts 2, in 8 seconds,you will  enter on the 2nd part of attack, and move forward and back, but nothing more.
 The 1st attack consist in a first attack, of pre-made lineal shoots; Consist in groups of 4 bullets, that have this lineal movement (left-right, up-down, sup.Left-dow.Right, sup.Left-dow.Right, up-down, sup.Left-dow.Right, sup.Left-dow.Right, sup.Left-dow.Right, sup.Left-dow.Right).
 And a seconds attack, that shoots 5 bullets in an angle of 30 degrees  in 2 lines, that pass between the player, is focused on the player, but if it doesn’t move, the player don’t receive damage.
