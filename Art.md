@@ -188,8 +188,10 @@ Surely the bosses design is more complex that the normal enemies but they have a
 ![](https://github.com/Soniaremacha/VentoAureo/blob/Sprites/Boss%206.png)
 
 ### Stage 7
-34. 4 Way Propelled Plane
-35. Spider Turret
+* 4 Way Propelled Plane
+* Spider Turret
+
+![](https://github.com/Soniaremacha/VentoAureo/blob/Sprites/spider-stage_7.png)
 
 * Antonov Ma-27 
 
