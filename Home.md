@@ -10,7 +10,7 @@
 * ![](http://piskel-imgstore-b.appspot.com/img/a70ca426-012c-11e7-b1fb-6b62ffcff70f.gif) [Art](Art)
 * ![](http://piskel-imgstore-b.appspot.com/img/c196d5b0-05ec-11e7-b96a-7ff42260f60b.gif) [IU] (IU)
 * ![](http://piskel-imgstore-b.appspot.com/img/891c0400-0752-11e7-9393-d780abf5d39a.gif) [Design](Design)
-* [General Analysis] (General Analysis)
+* ![](http://piskel-imgstore-b.appspot.com/img/385fb105-0754-11e7-9e5e-d780abf5d39a.gif) [General Analysis] (General Analysis)
 
 
 
