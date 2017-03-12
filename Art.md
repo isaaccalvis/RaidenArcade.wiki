@@ -183,6 +183,8 @@ Surely the bosses design is more complex that the normal enemies but they have a
 32. Light Shooter Lateral
 33. Heavy Orange Airship
 
+![](https://github.com/Soniaremacha/VentoAureo/blob/Sprites/Big%20orange%20plane.png)
+
 *  Guardian 
 
 ![](https://github.com/Soniaremacha/VentoAureo/blob/Sprites/Boss%206.png)
