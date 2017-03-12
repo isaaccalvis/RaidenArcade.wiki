@@ -63,10 +63,9 @@ Surely the bosses design is more complex that the normal enemies but they have a
 
 ![](https://github.com/Soniaremacha/VentoAureo/blob/Sprites/Arte%20sin%20rosa/Light%20Shooter.png)
 
-2. Bonus Plane
+2. Bonus Airship
 
-![](https://github.com/Soniaremacha/VentoAureo/blob/Sprites/Arte%20sin%20numero/Bonus%20Airship.png)
-
+![](https://github.com/Soniaremacha/VentoAureo/blob/Sprites/Arte%20sin%20rosa/Bonus%20Airship.png)
 3. Tank
 
 ![](https://github.com/Soniaremacha/VentoAureo/blob/Sprites/Arte%20sin%20numero/Light%20Tank.png)
