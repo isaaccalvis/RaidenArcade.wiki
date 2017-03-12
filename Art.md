@@ -197,6 +197,9 @@ Surely the bosses design is more complex that the normal enemies but they have a
 
 ### Stage 8
 36. Large Canon
+
+![](https://github.com/Soniaremacha/VentoAureo/blob/Sprites/Arte%20sin%20rosa/cannon-stage_8.png)
+
 * Doreineji Core
 
 ![](https://github.com/Soniaremacha/VentoAureo/blob/Sprites/Boss_stage8.png)
