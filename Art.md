@@ -59,9 +59,9 @@ Surely the bosses design is more complex that the normal enemies but they have a
 ## Enemy List
 
 ### Stage 1
-1. Light Shooter
+1. Light Shooter (This object uses these palettes: #4 #B #A)
 
-![](https://github.com/Soniaremacha/VentoAureo/blob/Sprites/Arte%20sin%20numero/Light%20Shooter.png)
+![](https://github.com/Soniaremacha/VentoAureo/blob/Sprites/Arte%20sin%20rosa/Light%20Shooter.png)
 
 2. Bonus Plane
 
