@@ -155,11 +155,11 @@ Surely the bosses design is more complex that the normal enemies but they have a
 ### Stage 5
 28. Train Tank
 
-![](https://github.com/Soniaremacha/VentoAureo/blob/Sprites/Arte%20sin%20numero/spritesheet_Shiptrain.png)
+![](https://github.com/Soniaremacha/VentoAureo/blob/Sprites/Arte%20sin%20rosa/spritesheet_Shiptrain.png)
 
 29. Diamond Plane
 
-![](https://github.com/Soniaremacha/VentoAureo/blob/Sprites/Arte%20sin%20numero/spritelongship.png)
+
 
 30. Destroyable Shot Tank
 * Boss
