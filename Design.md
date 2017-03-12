@@ -125,27 +125,35 @@ To measure the health points of the units we use basic shot or the extra points 
 **Level 1**:
 
 Light shooters (1): They appear flying fast to situate close to the player, then shoot a single bullet and go away. One bullet is enough to finish them off and they give 130 points to the player
+
 ![](https://raw.githubusercontent.com/Soniaremacha/VentoAureo/Images/ImatgesEnemics/1.png)
 
 Bonus plane (2): It’s an arrow shaped plane which shoots three bullets at once with an arc shape. If the player manages to destroy it, the plane will drop a powerup. They are killed with approximately 17 hits and give 480 points.
+
 ![](https://raw.githubusercontent.com/Soniaremacha/VentoAureo/Images/ImatgesEnemics/2.png)
 
-Tank (3): The tanks are obviously ground enemies but this does not  have any particular effect they can be wiped out the same way as the other enemies. They move with a defined route in the ground which makes sense with the physical layout. They shoot sporadically and with not much cadence, but won’t stop shooting until they are killed or the player advances in the level. Tanks won’t kill the player upon contact, as they are supposed to be on the ground while the player is flying. You can destroy the tank’s turret with 2 hits and the tank will still move, but you can kill the enemy by shooting it one more time. They give 130 points
+Tank (3): The tanks are obviously ground enemies but this does not  have any particular effect they can be wiped out the same way as the other enemies. They move with a defined route in the ground which makes sense with the physical layout. They shoot sporadically and with not much cadence, but won’t stop shooting until they are killed or the player advances in the level. Tanks won’t kill the player upon contact, as they are supposed to be on the ground while the player is flying. You can destroy the tank’s turret with 2 hits and the tank will still move, but you can kill the enemy by shooting it one more time. They give 130 points.
+
 ![](https://raw.githubusercontent.com/Soniaremacha/VentoAureo/Images/ImatgesEnemics/3.png)
 
-Medium shooters (4): They are way bigger than the light shooters, and shoot two rows of bullets every few seconds. If the player ignores them, they will disappear and appear from behind. If they are ignored once again they won’t appear anymore. It takes 21 hits to take them down and give 480 points. 
+Medium shooters (4): They are way bigger than the light shooters, and shoot two rows of bullets every few seconds. If the player ignores them, they will disappear and appear from behind. If they are ignored once again they won’t appear anymore. It takes 21 hits to take them down and give 480 points.
+
 ![](https://raw.githubusercontent.com/Soniaremacha/VentoAureo/Images/ImatgesEnemics/4.png)
 
 Mega Tanks (5): They move just in one direction, and perform circular bursts of bullets every 2 seconds. If the player ignores them, they will disappear from behind. If the player collides with them, nothing will happen, as they are supposed to be in the ground. They are killed with 30 bullets and they give 1120 points.
+
 ![](https://raw.githubusercontent.com/Soniaremacha/VentoAureo/Images/ImatgesEnemics/5.png)
 
 Turrets (6): They act like tanks but don’t move at any time. This turrets have an animation to aim in almost all the directions possible in the game They are killed with 4 bullets and give 180 points.
+
 ![](https://raw.githubusercontent.com/Soniaremacha/VentoAureo/Images/ImatgesEnemics/6.png)
 
 Heavy shooters (7): They are as big as medium shooters, but deliver a way bigger burst. They shoot double rows of bullets which can be destroyed by the player ones. If the player ignores them, they will remain in the screen until the final boss is killed. They are killed with 30 bullets and give 480 points.
+
 ![](https://raw.githubusercontent.com/Soniaremacha/VentoAureo/Images/ImatgesEnemics/7.png)
 
 Mines (8): They remain in the middle of the screen, and if they are killed or explode by themselves, they will deliver a circular bullet attack. They are killed with 4 bullets and give 180 points.
+
 ![](https://raw.githubusercontent.com/Soniaremacha/VentoAureo/Images/ImatgesEnemics/8.png)
 
 **Level 2**:
@@ -153,34 +161,56 @@ Mines (8): They remain in the middle of the screen, and if they are killed or ex
 Tanks(3, but have different colour), Bonus Plane(2), Mega Tank(5), Medium Shooters(4).
 
 Light shooters kamikazes (9): This enemies do not attack the player with bullets as the other do, instead they will go against the player directly destroying themselves in the act.
+
 ![](https://raw.githubusercontent.com/Soniaremacha/VentoAureo/Images/ImatgesEnemics/9.png)
 
 Trains (10): Althought it’s not an enemy this little train can be destroyed as part of the environment. We can see it passing in some parts during stage 2 for example.
+
 ![](https://raw.githubusercontent.com/Soniaremacha/VentoAureo/Images/ImatgesEnemics/10.png)
 
 Ships (11):This ships have basic movement and shoot simple bullets as the tanks and other ground enemies  collision with the player does not exist. They drop a atack bonus when they die. They are killed with 13 hits and give 340 points.
- 
+
+![](https://raw.githubusercontent.com/Soniaremacha/VentoAureo/Images/ImatgesEnemics/11.png)
+
 Ship tanks (15): They are like normal tanks but travel by water. They are in the ground so won’t kill the enemy upon contact. They give 150 points when killed.
- 
+
+![](https://raw.githubusercontent.com/Soniaremacha/VentoAureo/Images/ImatgesEnemics/15.png)
+
 Long megatank (12):One of the toughest normal enemies in the game due to their aggressive shooting pattern . They are killed with 120 hits and give 880 points.
 
+![](https://raw.githubusercontent.com/Soniaremacha/VentoAureo/Images/ImatgesEnemics/12.png)
+
 Kamikazes (13): Is a light plane, which simply goes straight to the player and kills him upon contact. If the player ignores them, they disappear from behind. They are killed with 1 hit and give 130 points.
- 
+
+![](https://raw.githubusercontent.com/Soniaremacha/VentoAureo/Images/ImatgesEnemics/13.png)
+
 **Level 3**:
 
 Tanks(3), Light shooters(1), Bonus plane(2).
 
 V Tanks (14):As a ground enemy they do not kill the player on contact. They shoot a v like pattern almost every second  and they can only move in one direction . They die with 6 hits and give 600 points.
 
+![](https://raw.githubusercontent.com/Soniaremacha/VentoAureo/Images/ImatgesEnemics/14.png)
+
 In-Out turrets (16):This turrets appear from a gate and shoot one single bullet and then they hide again, the player can shoot this kind of towers no matter they are outside or hidden. They die with 16 hits and give 300 points.
-   
+
+![](https://raw.githubusercontent.com/Soniaremacha/VentoAureo/Images/ImatgesEnemics/16.png)
+
 Ships In-Out turrets (17): This ships contain several turrets like the ones described before and move very slowly a quick way of destroying the enemy is hitting the “box” in the middle of it that can be destroyed with 24 bullets and sinks the ship killing both In-Out-Turrets. The whole enemy gives 700 points.
+
+![](https://raw.githubusercontent.com/Soniaremacha/VentoAureo/Images/ImatgesEnemics/17.png)
  
 Heavy turrets (18): Althought they are similar to the other turrets the bullets this turret shoots are way bigger than the ones in the first levels they are also considered as ground enemies so the player will receive no harm. They die with 4 hits and give 200 points
 
+![](https://raw.githubusercontent.com/Soniaremacha/VentoAureo/Images/ImatgesEnemics/18.png)
+
 Medium shotgun shooters (19): They are similar in size and form  to medium shooters the same sprite is used for both of them but resist more and shoot triple bullets by both wings every second. They die with 50 hits and give 600 points.
- 
+
+![](https://raw.githubusercontent.com/Soniaremacha/VentoAureo/Images/ImatgesEnemics/19.png)
+
 Medium ship (20): They are rectangular shaped ships with a turret in the middle that goes in and out. The turret shoots 8 individual bullets that go towards the player with a very fast cadence every time they go out. Then goes in again and repeats. The time between going in and out is 2 seconds. It only moves vertically. The player is not killed by collision with them, as they are not in the air. They die with 45 hits and give 600 points.
+
+![](https://raw.githubusercontent.com/Soniaremacha/VentoAureo/Images/ImatgesEnemics/20.png)
 
 **Level 4**:
 
