@@ -23,23 +23,23 @@ Raiden is a Shoot them up game, which means that the user will have to destroy a
 
 * Fixed shooter: In this subgender the movement of the character is anchored to a single axis and it can be only moved by it. The enemies come and attack you from a single direction, an example of Fixed shooter is Space Invaders.
 
-![](https://github.com/Soniaremacha/VentoAureo/blob/Images/General%20Analysis/GA%20Space%20invaders.jpg)
+![](https://github.com/Soniaremacha/VentoAureo/blob/Raiden/Wiki%20Images/Images/General%20Analysis%20Images/GA%20Space%20invaders.jpg)
 
 * Rail shooter: The player's movement is predetermined and it has to go down on enemies while moving. A more modern example of this type is Time crisis.
 
-![](https://github.com/Soniaremacha/VentoAureo/blob/Images/General%20Analysis/GA%20Time%20crisis.png)
+![](https://github.com/Soniaremacha/VentoAureo/blob/Raiden/Wiki%20Images/Images/General%20Analysis%20Images/GA%20Time%20crisis.png)
 
 * Tube Shooter: The displacement of the character is limited to traversing a surface of tubular form. The most well-known Tube Shooter title is Torus Trooper.
 
-![](https://github.com/Soniaremacha/VentoAureo/blob/Images/General%20Analysis/GA%20Torus%20Trooper.png)
+![](https://github.com/Soniaremacha/VentoAureo/blob/Raiden/Wiki%20Images/Images/General%20Analysis%20Images/GA%20Torus%20Trooper.png)
 
 * Top Scroller: The movement of the character is only vertical and the camera is shown from a top view. Raiden is one of these video games.
 
-![](https://github.com/Soniaremacha/VentoAureo/blob/Images/General%20Analysis/GA%20Raidn.png)
+![](https://github.com/Soniaremacha/VentoAureo/blob/Raiden/Wiki%20Images/Images/General%20Analysis%20Images/GA%20Raidn.png)
 
 * Side Scroller: It is the opposite of the previous subgender, the character only moves horizontally. Gradius is a good example of this subgenus.
 
-![](https://github.com/Soniaremacha/VentoAureo/blob/Images/General%20Analysis/GA%20Gradius.jpg)
+![](https://github.com/Soniaremacha/VentoAureo/blob/Raiden/Wiki%20Images/Images/General%20Analysis%20Images/GA%20Gradius.jpg)
 
 ## History of the game ##
 
