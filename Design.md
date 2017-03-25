@@ -1,9 +1,9 @@
-![](https://github.com/Soniaremacha/VentoAureo/blob/Images/raiden.png)
-#Difficulty#
+
+# Difficulty
 
 The game difficult is that there are too much enemies, that shoot a lot of bullets, and you have smalls spaces to move when it happens. But the difficult is not being faster, is to memorize all the levels. Enemies always spawn on the same zones, and do the same patrons. In that game the only random things are some objects, moreover most of them have a fix place.
 
-#Shoot Power Up’s#
+# Shoot Power Up’s
 
 The basic attack is one shot that move vertically. The sprite is like 2 yellow bullets, but inGame they are 1 single shoot (From now on, this will be the level 0 of shoot Power).
 
@@ -11,41 +11,32 @@ Basic Power up’s: There are 2 basic power up’s, the red and the blue. Indepe
 
 When a power Up box appear it will do a circular movement until you take it. If you wait to take it, it will change the color (inGame 7 blinks, at game original processor velocity 4 seconds).
 
-**Red Power Up (Vulcan)**: This powe Up is usefull verus small enemies in big groups, it doesn’t make too much damage, but have a great dispersion. Is not the best choice to fight with a boss. You start the game with the level 1 Vulkan (normal shoot).
+## Vulkan Power-Up
 
--_Level 2_: It shoots 2 groups of a single shoot in vertical direction, it counts as a 2 groups that means that if one not collision with an enemy will continue going up.
+|  ![](http://piskel-imgstore-b.appspot.com/img/d2ddb891-119d-11e7-ade0-f13d9560dd58.gif)   | This powe Up is usefull verus small enemies in big groups, it doesn’t make too much damage, but have a great dispersion. Is not the best choice to fight with a boss. You start the game with the level 1 Vulkan (normal shoot). |
+|-----------|-----------|
+| Vulkan 1 | It shoots 1 group of bullets in vertical direction. |
+|  Vulkan 2  | It shoots 2 groups of a single shoot in vertical direction, it counts as a 2 groups that means that if one not collision with an enemy will continue going up.  |
+|  Vulkan 3  | It shoots 3 groups of single shoots, the principal go vertically, the others go with an angle of 30º, symmetrically of front of the plane.  |
+|  Vulkan 4  | It's like the level 2, but it shoots 3 bullets for group, unlike the original single shoot. |
+|  Vulkan 5  | It shoots on 5 diferent angles, the groups have 2 bullets like the original shoot (the new group of shoots go with a 35º angle, and the other 2 with an angle of 5º, there are almost like the principal one). |
+|  Vulkan 6  | Like the level 4 poweUp but the group contain 3 bullets. |
+|  Vulkan 7  | There are 5 angles of shoot, every group have 4 bullets (the groups 4-5, have the same angles that the group 2-3 at level 2 of powerUp). |
+|  Vulkan 8  | There are 7 angles of shoot, every group have 4 bullets (the group 6-7 have the same angle that the groups 4-5 at level 4 of poweUp). |
 
--_Level 3_: It shoots 3 groups of single shoots, the principal go vertically, the others go with an angle of 30º, symmetrically of front of the plane.
 
--_Level 4_: Its like the level 2, but it shoots 3 bullets for group, unlike the original single shoot.
+| ![](http://piskel-imgstore-b.appspot.com/img/847264fa-119e-11e7-92d1-f13d9560dd58.gif) | This power up is great versus single strong enemies, include the bosses. It don’t have dispersions, always shoot from the head of the plane. 1 blue bullet its equal a group of 2 yellow bullets (the original single shoot).|
+|---------|---------|
+| Laser 1 | 2 laser shoots from the nose of the spaceship.  |
+| Laser 2 | 5 laser shoots from the nose of the spaceship, but continuously.  |
+| Laser 3 | 5 shoots (paralel) with 2 columns, it can be shoot continuously, if you click one time, it shoots 5 bullets  |
+| Laser 4 | Continuously fire, first 2 shoots (with 3 bullets), then 3 shoots (with 2 bullets).  |
+| Laser 5 | like the laser 4, but with 3 bullets for each shoot. |
+| Laser 6 | first 2 shoots with 4 bullets, after 3  shoots with 3 bullets.  |
+| Laser 7 | all shoots have 4 bullets  |
+| Laser 8 | “short laser beam”, continuous shoot, but short.  |
+| Laser 9 | "large laser beam",continuous shoot and large. |
 
--_Level 5_: It shoot on 5 diferent angles, the groups have 2 bullets like the original shoot (the new group of shoots go with a 35º angle, and the other 2 with an angle of 5º, there are almost like the principal one).
-
--_Level 6_: Like the level 4 poweUp but the group contain 3 bullets.
-
--_Level 7_: there are 5 angles of shoot, every group have 4 bullets (the groups 4-5, have the same angles that the group 2-3 at level 2 of powerUp).
-
--_Level 8_: there are 7 angles of shoot, every group have 4 bullets (the group 6-7 have the same angle that the groups 4-5 at level 4 of poweUp).
-
-**Blue Power Up (laser)**: that power up is great versus single strong enemies, include the bosses. It don’t have dispersions, always shoot from the head of the plane. 1 blue bullet its equal a group of 2 yellow bullets (the original single shoot).
-
-_Level 1_: 2 laser shoots from the nose of the spaceship.
-
-_Level 2_: 5 laser shoots from the nose of the spaceship, but continuously.
-
-_Level 3_: 5 shoots (paralel) with 2 columns, it can be shoot continuously, if you click one time, it shoots 5 bullets
-
-_Level 4_: Continuously fire, first 2 shoots (with 3 bullets), then 3 shoots (with 2 bullets).
-
-_Level 5_: likea the lv 4, but with 3 bullets for each shoot.
-
-_Level 6_: first 2 shoots with 4 bullets, after 3  shoots with 3 bullets.
-
-_Level 7_: all shoots have 4 bullets
-
-_Level 8_: “short laser beam”, continuous shoot, but short.
-
-_Level 9_:, "large laser beam",continuous shoot and large.
 
 #Missil Power Up’s#
 It have 3 levels (level 0 is when you dont have missils). It is used with the normal shoot, with a larger cooldown (4 seconds aprox in normal CPU speed). Like the blue and red powerUp, if you change the type of misil, you mantain the level. If you dont take the powerUp, it will be changing like the blue and red powerUp, between the 2 missil powerUps.
