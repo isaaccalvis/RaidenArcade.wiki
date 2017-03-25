@@ -8,6 +8,7 @@ Until the user inserts a coin, the arcade shows three types of screen, a home sc
 There are five types of home screen that we can observe:
 
 ![](https://github.com/Soniaremacha/VentoAureo/blob/Raiden/Wiki%20Images/Images/IU%20Images/IU%20Arcade/Home%20Screen%201.PNG)
+![](https://github.com/Soniaremacha/VentoAureo/blob/Raiden/Wiki%20Images/Images/IU%20Images/IU%20Arcade/Home%20Screen%202.PNG)![](https://github.com/Soniaremacha/VentoAureo/blob/Raiden/Wiki%20Images/Images/IU%20Images/IU%20Arcade/Home%20Screen%203.PNG)![](https://github.com/Soniaremacha/VentoAureo/blob/Raiden/Wiki%20Images/Images/IU%20Images/IU%20Arcade/Home%20Screen%204.PNG)![](https://github.com/Soniaremacha/VentoAureo/blob/Raiden/Wiki%20Images/Images/IU%20Images/IU%20Arcade/Home%20Screen%205.PNG)
 
 * **Hall of aces**
 
