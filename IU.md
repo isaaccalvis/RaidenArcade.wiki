@@ -96,7 +96,7 @@ In the first option the game will execute for one player. The second will run th
 
 In the following images we can see the different elements that we have. On the one hand the version of 1 player and on the other hand the version for 2 players.
 
-![](https://github.com/Soniaremacha/VentoAureo/blob/Raiden/Wiki%20Images/Images/IU%20Images/IU%20PC/Ingame%201.PNG)![](https://github.com/Soniaremacha/VentoAureo/blob/Raiden/Wiki%20Images/Images/IU%20Images/IU%20PC/Ingame%202.PNG)![](https://github.com/Soniaremacha/VentoAureo/blob/Raiden/Wiki%20Images/Images/IU%20Images/IU%20PC/Ingame%203.PNG)![](https://github.com/Soniaremacha/VentoAureo/blob/Raiden/Wiki%20Images/Images/IU%20Images/IU%20PC/Ingame%204.PNG)
+![](https://github.com/Soniaremacha/VentoAureo/blob/Raiden/Wiki%20Images/Images/IU%20Images/IU%20PC/Ingame%201.PNG)![](https://github.com/Soniaremacha/VentoAureo/blob/Raiden/Wiki%20Images/Images/IU%20Images/IU%20PC/Ingame%202.PNG)![](https://github.com/Soniaremacha/VentoAureo/blob/Raiden/Wiki%20Images/Images/IU%20Images/IU%20PC/Ingame%204.PNG)
 
 * **Victory**
 
