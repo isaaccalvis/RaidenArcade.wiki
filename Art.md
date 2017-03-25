@@ -70,167 +70,167 @@ Surely the bosses design is more complex that the normal enemies but they have a
 
 * Light Shooter (This object uses these palettes: #4 #B #A)
 
-![](https://github.com/Soniaremacha/VentoAureo/blob/Sprites/Arte%20sin%20rosa/Light%20Shooter.png)
+![](https://github.com/Soniaremacha/VentoAureo/blob/Arte/Arte/Enemies/Common%20enemies/Stage%201/Light%20Shooter.png)
 
 * Bonus Airship (This object uses these palettes: #F #C #B)
 
-![](https://github.com/Soniaremacha/VentoAureo/blob/Sprites/Arte%20sin%20rosa/Bonus%20Airship.png)
+![](https://github.com/Soniaremacha/VentoAureo/blob/Arte/Arte/Enemies/Common%20enemies/Stage%201/Bonus%20Airship.png)
 
 * Tank (These object uses these palettes: #7 #A #F)
 
-![](https://github.com/Soniaremacha/VentoAureo/blob/Sprites/Arte%20sin%20rosa/Light%20Tank.png)
+![](https://github.com/Soniaremacha/VentoAureo/blob/Arte/Arte/Enemies/Common%20enemies/Stage%201/Tank.png)
 
 * Medium Shooter (This object uses these palettes: #7 #C #8)
 
-![](https://github.com/Soniaremacha/VentoAureo/blob/Sprites/Arte%20sin%20rosa/Medium%20Green%20Shooter.png)
+![](https://github.com/Soniaremacha/VentoAureo/blob/Arte/Arte/Enemies/Common%20enemies/Stage%201/Medium%20Shooter.png)
 
 * Mega Tank (This object uses these palettes: #F #C #O)
 
-![](https://github.com/Soniaremacha/VentoAureo/blob/Sprites/Arte%20sin%20rosa/Rotating%20Tank.png)
+![](https://github.com/Soniaremacha/VentoAureo/blob/Arte/Arte/Enemies/Common%20enemies/Stage%201/Mega%20Tank.png)
 
 * Turret (This objesct uses these palettes: #F #C #O)
 
-![](https://github.com/Soniaremacha/VentoAureo/blob/Sprites/Arte%20sin%20rosa/Turret.png)
+![](https://github.com/Soniaremacha/VentoAureo/blob/Arte/Arte/Enemies/Common%20enemies/Stage%201/Turret.png)
 
 * Heavy Shooter (This objesct uses these palettes: #F #C #O)
 
-![](https://github.com/Soniaremacha/VentoAureo/blob/Sprites/Arte%20sin%20rosa/Disk%20Airship.png)
+![](https://github.com/Soniaremacha/VentoAureo/blob/Arte/Arte/Enemies/Common%20enemies/Stage%201/Heavy%20Shooter.png)
 
 * Mine (This objesct uses these palettes: #A #C #F)
 
-![](https://github.com/Soniaremacha/VentoAureo/blob/Sprites/Arte%20sin%20numero/Bomb.png)
+![](https://github.com/Soniaremacha/VentoAureo/blob/Arte/Arte/Enemies/Common%20enemies/Stage%201/Mine.png)
 
 * Desert Spider
 
-![](https://github.com/Soniaremacha/VentoAureo/blob/Sprites/Arte%20sin%20rosa/boss1.png)
+![](https://github.com/Soniaremacha/VentoAureo/blob/Arte/Arte/Enemies/Bosses/Boss%201.png)
 
 ### Stage 2
 
 * Light Shooter Kamikaze (This objesct uses these palettes: #3)
 
-![](https://github.com/Soniaremacha/VentoAureo/blob/Sprites/Arte%20sin%20rosa/Light%20Shooter%20Kamikaze.png)
+![](https://github.com/Soniaremacha/VentoAureo/blob/Arte/Arte/Enemies/Common%20enemies/Stage%202/Light%20Shooter%20Kamikaze.png)
 
 * Train (This objesct uses these palettes: #F #C #O)
 
-![](https://github.com/Soniaremacha/VentoAureo/blob/Sprites/Arte%20sin%20rosa/Train.png)
+![](https://github.com/Soniaremacha/VentoAureo/blob/Arte/Arte/Enemies/Common%20enemies/Stage%202/Train.png)
 
 * Ship (This objesct uses these palettes: #6 #C #F)
 
-![](https://github.com/Soniaremacha/VentoAureo/blob/Sprites/Arte%20sin%20rosa/Ship.png)
+![](https://github.com/Soniaremacha/VentoAureo/blob/Arte/Arte/Enemies/Common%20enemies/Stage%202/Ship.png)
 
 * Long Megatank (This objesct uses these palettes: #B #C #F)
 
-![](https://github.com/Soniaremacha/VentoAureo/blob/Sprites/Arte%20sin%20rosa/Moving%20Megatank.png)
+![](https://github.com/Soniaremacha/VentoAureo/blob/Arte/Arte/Enemies/Common%20enemies/Stage%202/Long%20Megatank.png)
 
 * Kamikaze (This objesct uses these palettes: #0 #4 #C)
 
-![](https://github.com/Soniaremacha/VentoAureo/blob/Sprites/Arte%20sin%20rosa/Kamikaze.png)
+![](https://github.com/Soniaremacha/VentoAureo/blob/Arte/Arte/Enemies/Common%20enemies/Stage%202/Kamikaze.png)
 
 * Flying Fox
 
-![](https://github.com/Soniaremacha/VentoAureo/blob/Sprites/Arte%20sin%20rosa/Boss%202.png)
+![](https://github.com/Soniaremacha/VentoAureo/blob/Arte/Arte/Enemies/Bosses/Boss%202.png)
 
 ### Stage 3
 
 * V Tank
 
-![](https://github.com/Soniaremacha/VentoAureo/blob/Sprites/tank.png)
+![](https://github.com/Soniaremacha/VentoAureo/blob/Arte/Arte/Enemies/Common%20enemies/Stage%203/V-Tank.png)
 
 * In-Out Turret
 
-![](https://github.com/Soniaremacha/VentoAureo/blob/Sprites/torreta_lvl3.png)
+![](https://github.com/Soniaremacha/VentoAureo/blob/Arte/Arte/Enemies/Common%20enemies/Stage%203/In-Out%20Turret.png)
 
 * Ship In-Out Turret
 
-![](https://github.com/Soniaremacha/VentoAureo/blob/Sprites/Arte%20sin%20rosa/Long%20Ship.png)
+![](https://github.com/Soniaremacha/VentoAureo/blob/Arte/Arte/Enemies/Common%20enemies/Stage%203/Ship%20In-Out%20Turret.png)
 
 * Heavy Turret
 
-![](https://github.com/Soniaremacha/VentoAureo/blob/Sprites/Arte%20sin%20rosa/Turret%202.png)
+![](https://github.com/Soniaremacha/VentoAureo/blob/Arte/Arte/Enemies/Common%20enemies/Stage%203/Heavy%20Turret.png)
 
 * Medium Ship
 
-![](https://github.com/Soniaremacha/VentoAureo/blob/Sprites/Arte%20sin%20rosa/Ship02.png)
+![](https://github.com/Soniaremacha/VentoAureo/blob/Arte/Arte/Enemies/Common%20enemies/Stage%203/Medium%20Ship.png)
 
 * Phalanx MK-III
 
-![](https://github.com/Soniaremacha/VentoAureo/blob/Sprites/Arte%20sin%20rosa/Boss3.png)
+![](https://github.com/Soniaremacha/VentoAureo/blob/Arte/Arte/Enemies/Bosses/Boss%203.png)
 
 
 ### Stage 4
 
 * Long Tank
 
-![](https://github.com/Soniaremacha/VentoAureo/blob/Sprites/piston_tank%2Bturret%20(1).PNG)
+![]()
 
 * Desert Kamikaze
 
-![](https://github.com/Soniaremacha/VentoAureo/blob/Sprites/Arte%20sin%20rosa/desert%20kamikaze.png)
+![]()
 
 * Little In-Out Turret
 
-![](https://github.com/Soniaremacha/VentoAureo/blob/Sprites/Arte%20sin%20rosa/Little%20in-out%20turret.png)
+![](https://github.com/Soniaremacha/VentoAureo/blob/Arte/Arte/Enemies/Common%20enemies/Stage%204/Little%20in-out%20turret.png)
 
 * Light Double Shooter
 
-![](https://github.com/Soniaremacha/VentoAureo/blob/Sprites/Arte%20sin%20rosa/nave.png)
+![]()
 
 * Gijido
 
-![](https://github.com/Soniaremacha/VentoAureo/blob/Sprites/Arte%20sin%20rosa/spritesheet_boss.png)
+![](https://github.com/Soniaremacha/VentoAureo/blob/Arte/Arte/Enemies/Bosses/Boss%204.png)
 
 ### Stage 5
 * Train Tank (This objesct uses these palettes: #F #C #1)
 
-![](https://github.com/Soniaremacha/VentoAureo/blob/Sprites/Arte%20sin%20rosa/spritesheet_Shiptrain.png)
+![](https://github.com/Soniaremacha/VentoAureo/blob/Arte/Arte/Enemies/Common%20enemies/Stage%205/Train%20Tank.png)
 
 * Diamond Plane (This objesct uses these palettes: #F #C #O)
 
-![](https://github.com/Soniaremacha/VentoAureo/blob/Sprites/Arte%20sin%20rosa/spritelongship.png)
+![](https://github.com/Soniaremacha/VentoAureo/blob/Arte/Arte/Enemies/Common%20enemies/Stage%205/Diamond%20Plane.png)
 
 
 * Land Crown 
 
-![](https://github.com/Soniaremacha/VentoAureo/blob/Sprites/Boss%205..png)
+![](https://github.com/Soniaremacha/VentoAureo/blob/Arte/Arte/Enemies/Bosses/Boss%205.png)
 
 ### Stage 6
 * Asteroid
 
-![](https://github.com/Soniaremacha/VentoAureo/blob/Sprites/Asteroid..png)
+![]()
 
 * Light Shooter Lateral
 
-![](https://github.com/Soniaremacha/VentoAureo/blob/Sprites/Arte%20sin%20rosa/Light%20Shooter%20Lateral.png)
+![]()
 
 * Heavy Orange Airship
 
-![](https://github.com/Soniaremacha/VentoAureo/blob/Sprites/Big%20orange%20plane.png)
+![]()
 
 *  Guardian 
 
-![](https://github.com/Soniaremacha/VentoAureo/blob/Sprites/Boss%206.png)
+![](https://github.com/Soniaremacha/VentoAureo/blob/Arte/Arte/Enemies/Bosses/Boss%206.png)
 
 ### Stage 7
 * 4 Way Propelled Plane
 
-![](https://github.com/Soniaremacha/VentoAureo/blob/Sprites/4%20way%20propelled%20planes.png)
+![]()
 
 * Spider Turret
 
-![](https://github.com/Soniaremacha/VentoAureo/blob/Sprites/spider-stage_7.png)
+![]()
 
 * Antonov Ma-27 
 
-![](https://github.com/Soniaremacha/VentoAureo/blob/Sprites/Boss_stage7.png)
+![](https://github.com/Soniaremacha/VentoAureo/blob/Arte/Arte/Enemies/Bosses/Boss%207.png)
 
 ### Stage 8
 * Large Canon
 
-![](https://github.com/Soniaremacha/VentoAureo/blob/Sprites/Arte%20sin%20rosa/cannon-stage_8.png)
+![]()
 
 * Doreineji Core
 
-![](https://github.com/Soniaremacha/VentoAureo/blob/Sprites/Boss_stage8.png)
+![](https://github.com/Soniaremacha/VentoAureo/blob/Arte/Arte/Enemies/Bosses/Boss%208.png)
 
 
 Return to [Home](Home)
