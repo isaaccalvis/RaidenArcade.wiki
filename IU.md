@@ -14,62 +14,61 @@ There are five types of home screen that we can observe:
 
 We can see the highest scores:
 
-![](https://github.com/Soniaremacha/VentoAureo/blob/Images/IU%20Images/Arcade%20Hall%20of%20aces%2002.PNG)
+![](https://github.com/Soniaremacha/VentoAureo/blob/Raiden/Wiki%20Images/Images/IU%20Images/IU%20Arcade/Hall%20of%20aces%201.PNG)
 
 * **Demo**
 
 The arcade shows us a small gameplay of Raiden:
 
-![](https://github.com/Soniaremacha/VentoAureo/blob/Images/IU%20Images/Arcade%20%20demo%2001.PNG)![](https://github.com/Soniaremacha/VentoAureo/blob/Images/IU%20Images/Arcade%20%20demo%2002.PNG)
+![](https://github.com/Soniaremacha/VentoAureo/blob/Raiden/Wiki%20Images/Images/IU%20Images/IU%20Arcade/Demo%201.PNG)![](https://github.com/Soniaremacha/VentoAureo/blob/Raiden/Wiki%20Images/Images/IU%20Images/IU%20Arcade/Demo%202.png)
 
 * **Main menu**
 
 When the user inserts the coin, the loop stops and the main menu appears. In this menu we can see the title of the video game, We choose between one or two players, the best scores and the available credits.
 
-![](https://github.com/Soniaremacha/VentoAureo/blob/Images/IU%20Images/Arcade%20Main%20menu.PNG)
+![](https://github.com/Soniaremacha/VentoAureo/blob/Raiden/Wiki%20Images/Images/IU%20Images/IU%20Arcade/Main%20menu.PNG)
 
 * **Gameplay**
 
 This is the HUD we see when we play Raiden, they show us the remaining lives, the bombs etc.
 
-![](https://github.com/Soniaremacha/VentoAureo/blob/Images/IU%20Images/Arcade%20Gameplay%2001.PNG)![](https://github.com/Soniaremacha/VentoAureo/blob/Images/IU%20Images/Arcade%20Gameplay%2002.PNG)
-![](https://github.com/Soniaremacha/VentoAureo/blob/Images/IU%20Images/Arcade%20Gameplay%2003.PNG)
+![](https://github.com/Soniaremacha/VentoAureo/blob/Raiden/Wiki%20Images/Images/IU%20Images/IU%20Arcade/Gameplay%201.PNG)![](https://github.com/Soniaremacha/VentoAureo/blob/Raiden/Wiki%20Images/Images/IU%20Images/IU%20Arcade/Gameplay%202.PNG)![](https://github.com/Soniaremacha/VentoAureo/blob/Raiden/Wiki%20Images/Images/IU%20Images/IU%20Arcade/Gameplay%203.PNG)
 
 * **Stage Clear**
 
 If the player manages to defeat the boss, a victory message appears on the screen. We can also see the bombs that we have not used and the score obtained.
 
-![](https://github.com/Soniaremacha/VentoAureo/blob/Images/IU%20Images/Arcade%20Stage%20Clear.PNG)
+![](https://github.com/Soniaremacha/VentoAureo/blob/Raiden/Wiki%20Images/Images/IU%20Images/IU%20Arcade/Stage%20Clear.PNG)
 
 * **Game Over**
 
 When the player runs out of life, it appears the Game Over message in the middle of the screen.
 
-![](https://github.com/Soniaremacha/VentoAureo/blob/Images/IU%20Images/Arcade%20Game%20over.PNG)
+![](https://github.com/Soniaremacha/VentoAureo/blob/Raiden/Wiki%20Images/Images/IU%20Images/IU%20Arcade/Game%20over.PNG)
 
 * **Hall of aces**
 
 If we have exceeded one of the nine maximum scores,the hall of aces is shown on the screen, in this moment we can put the name in our score. 
 
-![](https://github.com/Soniaremacha/VentoAureo/blob/Images/IU%20Images/Arcade%20Hall%20of%20aces%2001.PNG)
+![](https://github.com/Soniaremacha/VentoAureo/blob/Raiden/Wiki%20Images/Images/IU%20Images/IU%20Arcade/Hall%20of%20aces%201.PNG)
 
 * **Continue?**
 
 We can continue the game from the last check point if we introduce extra credits. If we decide to pay, the game will start from the last check point. If we do not pay or finish the countdown, it will reenter the initial loop.
 
-![](https://github.com/Soniaremacha/VentoAureo/blob/Images/IU%20Images/Arcade%20Continue.PNG)
+https://github.com/Soniaremacha/VentoAureo/blob/Raiden/Wiki%20Images/Images/IU%20Images/IU%20Arcade/Continue.PNG
 
 * **Mission Completed**
 
 If the player defeats the final boss, it appears a mission message next to an animation. After seeing the score obtained, the game will start again.
 
-![](https://github.com/Soniaremacha/VentoAureo/blob/Images/IU%20Images/Arcade%20Mission%20Completed.PNG)
+![](https://github.com/Soniaremacha/VentoAureo/blob/Raiden/Wiki%20Images/Images/IU%20Images/IU%20Arcade/Mission%20completed.PNG)
 
 * **Transition**
 
 When the game changes between any of the previous screens, we can observe this transition display.
 
-![](https://github.com/Soniaremacha/VentoAureo/blob/Images/IU%20Images/Arcade%20transition.PNG)
+![](https://github.com/Soniaremacha/VentoAureo/blob/Raiden/Wiki%20Images/Images/IU%20Images/IU%20Arcade/Transition.PNG)
 
 # **PC Version** #
 
