@@ -56,7 +56,7 @@ If we have exceeded one of the nine maximum scores,the hall of aces is shown on 
 
 We can continue the game from the last check point if we introduce extra credits. If we decide to pay, the game will start from the last check point. If we do not pay or finish the countdown, it will reenter the initial loop.
 
-https://github.com/Soniaremacha/VentoAureo/blob/Raiden/Wiki%20Images/Images/IU%20Images/IU%20Arcade/Continue.PNG
+![](https://github.com/Soniaremacha/VentoAureo/blob/Raiden/Wiki%20Images/Images/IU%20Images/IU%20Arcade/Continue.PNG)
 
 * **Mission Completed**
 
