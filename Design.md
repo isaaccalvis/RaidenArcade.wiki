@@ -11,18 +11,18 @@ Basic Power up’s: There are 2 basic power up’s, the red and the blue. Indepe
 
 When a power Up box appear it will do a circular movement until you take it. If you wait to take it, it will change the color (inGame 7 blinks, at game original processor velocity 4 seconds).
 
-## Vulkan Power-Up
+## Vulcan Power-Up
 
-|  ![](http://piskel-imgstore-b.appspot.com/img/d2ddb891-119d-11e7-ade0-f13d9560dd58.gif)   | This powe Up is usefull verus small enemies in big groups, it doesn’t make too much damage, but have a great dispersion. Is not the best choice to fight with a boss. You start the game with the level 1 Vulkan (normal shoot). |
+|  ![](http://piskel-imgstore-b.appspot.com/img/d2ddb891-119d-11e7-ade0-f13d9560dd58.gif)   | This powe Up is usefull verus small enemies in big groups, it doesn’t make too much damage, but have a great dispersion. Is not the best choice to fight with a boss. You start the game with the level 1 Vulcan (normal shoot). |
 |-----------|-----------|
-| Vulkan 1 | It shoots 1 group of bullets in vertical direction. |
-|  Vulkan 2  | It shoots 2 groups of a single shoot in vertical direction, it counts as a 2 groups that means that if one not collision with an enemy will continue going up.  |
-|  Vulkan 3  | It shoots 3 groups of single shoots, the principal go vertically, the others go with an angle of 30º, symmetrically of front of the plane.  |
-|  Vulkan 4  | It's like the level 2, but it shoots 3 bullets for group, unlike the original single shoot. |
-|  Vulkan 5  | It shoots on 5 diferent angles, the groups have 2 bullets like the original shoot (the new group of shoots go with a 35º angle, and the other 2 with an angle of 5º, there are almost like the principal one). |
-|  Vulkan 6  | Like the level 4 poweUp but the group contain 3 bullets. |
-|  Vulkan 7  | There are 5 angles of shoot, every group have 4 bullets (the groups 4-5, have the same angles that the group 2-3 at level 2 of powerUp). |
-|  Vulkan 8  | There are 7 angles of shoot, every group have 4 bullets (the group 6-7 have the same angle that the groups 4-5 at level 4 of poweUp). |
+| Vulcan 1 | It shoots 1 group of bullets in vertical direction. |
+|  Vulcan 2  | It shoots 2 groups of a single shoot in vertical direction, it counts as a 2 groups that means that if one not collision with an enemy will continue going up.  |
+|  Vulcan 3  | It shoots 3 groups of single shoots, the principal go vertically, the others go with an angle of 30º, symmetrically of front of the plane.  |
+|  Vulcan 4  | It's like the level 2, but it shoots 3 bullets for group, unlike the original single shoot. |
+|  Vulcan 5  | It shoots on 5 diferent angles, the groups have 2 bullets like the original shoot (the new group of shoots go with a 35º angle, and the other 2 with an angle of 5º, there are almost like the principal one). |
+|  Vulcan 6  | Like the level 4 poweUp but the group contain 3 bullets. |
+|  Vulcan 7  | There are 5 angles of shoot, every group have 4 bullets (the groups 4-5, have the same angles that the group 2-3 at level 2 of powerUp). |
+|  Vulcan 8  | There are 7 angles of shoot, every group have 4 bullets (the group 6-7 have the same angle that the groups 4-5 at level 4 of poweUp). |
 
 
 | ![](http://piskel-imgstore-b.appspot.com/img/847264fa-119e-11e7-92d1-f13d9560dd58.gif) | This power up is great versus single strong enemies, include the bosses. It don’t have dispersions, always shoot from the head of the plane. 1 blue bullet its equal a group of 2 yellow bullets (the original single shoot).|
