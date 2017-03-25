@@ -13,16 +13,16 @@ When a power Up box appear it will do a circular movement until you take it. If 
 
 ## Vulcan Power-Up
 
-|  ![](http://piskel-imgstore-b.appspot.com/img/d2ddb891-119d-11e7-ade0-f13d9560dd58.gif)   | This powe Up is usefull verus small enemies in big groups, it doesn’t make too much damage, but have a great dispersion. Is not the best choice to fight with a boss. You start the game with the level 1 Vulcan (normal shoot). |
-|-----------|-----------|
-| Vulcan 1 | It shoots 1 group of bullets in vertical direction. |
-|  Vulcan 2  | It shoots 2 groups of a single shoot in vertical direction, it counts as a 2 groups that means that if one not collision with an enemy will continue going up.  |
-|  Vulcan 3  | It shoots 3 groups of single shoots, the principal go vertically, the others go with an angle of 30º, symmetrically of front of the plane.  |
-|  Vulcan 4  | It's like the level 2, but it shoots 3 bullets for group, unlike the original single shoot. |
-|  Vulcan 5  | It shoots on 5 diferent angles, the groups have 2 bullets like the original shoot (the new group of shoots go with a 35º angle, and the other 2 with an angle of 5º, there are almost like the principal one). |
-|  Vulcan 6  | Like the level 4 poweUp but the group contain 3 bullets. |
-|  Vulcan 7  | There are 5 angles of shoot, every group have 4 bullets (the groups 4-5, have the same angles that the group 2-3 at level 2 of powerUp). |
-|  Vulcan 8  | There are 7 angles of shoot, every group have 4 bullets (the group 6-7 have the same angle that the groups 4-5 at level 4 of poweUp). |
+|  ![](http://piskel-imgstore-b.appspot.com/img/d2ddb891-119d-11e7-ade0-f13d9560dd58.gif)   | This power Up is useful versus small enemies in big groups, it doesn’t make too much damage, but it has a great dispersion. It's not the best choice to encounter a boss. You start the game with the level 1 Vulcan (normal shoot). |  |
+|-----------|-----------|----------|
+|  Vulcan 1  | It shoots 1 group of bullets in vertical direction. | ![](http://piskel-imgstore-b.appspot.com/img/3ccee5e1-11ac-11e7-9ed0-f13d9560dd58.gif)  |
+|  Vulcan 2  | It shoots 2 groups of a single shoot in vertical direction, it counts as a 2 groups that means that if one not collision with an enemy will continue going up.  | ![](http://piskel-imgstore-b.appspot.com/img/2815c178-11ac-11e7-a6d3-f13d9560dd58.gif)  |
+|  Vulcan 3  | It shoots 3 groups of single shoots, the principal go vertically, the others go with an angle of 30º, symmetrically of front of the plane.  | ![](http://piskel-imgstore-b.appspot.com/img/0c6a6668-11ac-11e7-b0c2-f13d9560dd58.gif)  |
+|  Vulcan 4  | It's like the level 2, but it shoots 3 bullets for group, unlike the original single shoot. | ![](http://piskel-imgstore-b.appspot.com/img/f4178a3a-11ab-11e7-8f56-f13d9560dd58.gif)  |
+|  Vulcan 5  | It shoots on 5 diferent angles, the groups have 2 bullets like the original shoot (the new group of shoots go with a 35º angle, and the other 2 with an angle of 5º, there are almost like the principal one). | ![](http://piskel-imgstore-b.appspot.com/img/d62ac854-11ab-11e7-9546-f13d9560dd58.gif)  |
+|  Vulcan 6  | Like the level 4 poweUp but the group contain 3 bullets. | ![](http://piskel-imgstore-b.appspot.com/img/ae842317-11ab-11e7-89bb-f13d9560dd58.gif)  |
+|  Vulcan 7  | There are 5 angles of shoot, every group have 4 bullets (the groups 4-5, have the same angles that the group 2-3 at level 2 of powerUp). | ![](http://piskel-imgstore-b.appspot.com/img/56673e40-11ab-11e7-b7e3-f13d9560dd58.gif) |
+|  Vulcan 8  | There are 7 angles of shoot, every group have 4 bullets (the group 6-7 have the same angle that the groups 4-5 at level 4 of poweUp). |![](http://piskel-imgstore-b.appspot.com/img/35886ce3-11ab-11e7-9111-f13d9560dd58.gif) |
 
 
 | ![](http://piskel-imgstore-b.appspot.com/img/847264fa-119e-11e7-92d1-f13d9560dd58.gif) | This power up is great versus single strong enemies, include the bosses. It don’t have dispersions, always shoot from the head of the plane. 1 blue bullet its equal a group of 2 yellow bullets (the original single shoot).|
