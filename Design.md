@@ -130,7 +130,7 @@ Light shooters (1): They appear flying fast to situate close to the player, then
 
 Bonus plane (2): It’s an arrow shaped plane which shoots three bullets at once with an arc shape. If the player manages to destroy it, the plane will drop a powerup. They are killed with approximately 17 hits and give 480 points.
 
-![](https://github.com/Soniaremacha/VentoAureo/blob/Raiden/ImatgesEnemics/2.png)
+![](https://github.com/Soniaremacha/VentoAureo/blob/Raiden/ImatgesEnemics/2.jpg)
 
 Tank (3): The tanks are obviously ground enemies but this does not  have any particular effect they can be wiped out the same way as the other enemies. They move with a defined route in the ground which makes sense with the physical layout. They shoot sporadically and with not much cadence, but won’t stop shooting until they are killed or the player advances in the level. Tanks won’t kill the player upon contact, as they are supposed to be on the ground while the player is flying. You can destroy the tank’s turret with 2 hits and the tank will still move, but you can kill the enemy by shooting it one more time. They give 130 points.
 
