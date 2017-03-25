@@ -20,7 +20,7 @@
 
 
 # Game Description
-![](https://www.arcade-museum.com/images/118/1181242155260.png) 
+
 ![](https://www.arcade-museum.com/images/118/1181242155261.png)
 ![](https://www.arcade-museum.com/images/118/1181242155263.png)
 ![](https://www.arcade-museum.com/images/118/1181242155262.png)
