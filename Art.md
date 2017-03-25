@@ -10,42 +10,42 @@ And finally in the final stage the player finally faces the enemy’s final fort
 
 ### Stage 1
 
-![](https://github.com/Soniaremacha/VentoAureo/blob/Sprites/Nivel%201%20Tilemap.png)
+![](https://github.com/Soniaremacha/VentoAureo/blob/Arte/Arte/Enemies/Tilemaps/Nivel%201%20Tilemap.png)
 
 
 ### Stage 2
 
-![](https://github.com/Soniaremacha/VentoAureo/blob/Sprites/mapa2%20def.png)
+![](https://github.com/Soniaremacha/VentoAureo/blob/Arte/Arte/Enemies/Tilemaps/Nivel%202%20Tilemap.png)
 
 
 ### Stage 3
 
-![](https://github.com/Soniaremacha/VentoAureo/blob/Sprites/Nivel%203%20Tilemap.png)
+![](https://github.com/Soniaremacha/VentoAureo/blob/Arte/Arte/Enemies/Tilemaps/Nivel%203%20Tilemap.png)
 
 
 ### Stage 4
 
-![](https://github.com/Soniaremacha/VentoAureo/blob/Sprites/mapa4.png)
+![](https://github.com/Soniaremacha/VentoAureo/blob/Arte/Arte/Enemies/Tilemaps/Nivel%204%20Tilemap.png)
 
 
 ### Stage 5
 
-![](https://github.com/Soniaremacha/VentoAureo/blob/Sprites/Nivel%205%20Tilemap.png)
-
+![](https://github.com/Soniaremacha/VentoAureo/blob/Arte/Arte/Enemies/Tilemaps/Nivel%205%20Tilemap.png)
 
 
 ### Stage 6
 
-![](https://github.com/Soniaremacha/VentoAureo/blob/Sprites/mapa6.png)
+![](https://github.com/Soniaremacha/VentoAureo/blob/Arte/Arte/Enemies/Tilemaps/Nivel%206%20Tilemap.png)
+
 
 ### Stage 7
 
-![](https://github.com/Soniaremacha/VentoAureo/blob/Sprites/Nivel%207%20Tilemap.png)
+![](https://github.com/Soniaremacha/VentoAureo/blob/Arte/Arte/Enemies/Tilemaps/Nivel%207%20Tilemap.png)
 
 
 ### Stage 8
 
-![](https://github.com/Soniaremacha/VentoAureo/blob/Sprites/Nivel%208%20Tilemap.png)
+![](https://github.com/Soniaremacha/VentoAureo/blob/Arte/Arte/Enemies/Tilemaps/Nivel%208%20Tilemap.png)
 
 
 # Power ups and bonuses
