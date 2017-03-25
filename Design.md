@@ -17,7 +17,7 @@ When a power Up box appear it will do a circular movement until you take it. If 
 
 Being the starting Power-Up, Vulcan bullets are great against large groups of enemies, but they have a disadvantage in accuracy.
 
-|  |  |  |  |
+| Level | Direction | Bullets | Image |
 |-----------|-----------|----------|-----------|
 |  Vulcan 1  | Vertical direction     | 1 group of 2 bullets   | ![](http://piskel-imgstore-b.appspot.com/img/3ccee5e1-11ac-11e7-9ed0-f13d9560dd58.gif)  |
 |  Vulcan 2  | Vertical direction     | 2 groups of 2 bullets  | ![](http://piskel-imgstore-b.appspot.com/img/2815c178-11ac-11e7-a6d3-f13d9560dd58.gif)  |
@@ -37,17 +37,17 @@ The Laser Power-Up is strong against solo enemies, like bosses. Because they alw
 
  * 1 Laser bullet = 2 Vulcan bullets
 
-|  |  |  |  |
+| Level | Direction | Lasers | Image |
 |-----------|-----------|----------|-----------|
-| Laser 1 | Vertical direction | 2 Shots of 1 Thin Laser |   |
-| Laser 2 | Vertical direction | 5 Shots of 1 Thin Laser |   |
-| Laser 3 | Vertical direction | 5 Shots of 2 Medium Lasers |   |
-| Laser 4 | Vertical direction | 2 Shots of 3 Medium Lasers, then 3 shots of 2 Medium Lasers |   |
-| Laser 5 | Vertical direction | 5 Shots of 3 Medium Lasers |   |
-| Laser 6 | Vertical direction | 2 Shots of 4 Medium Lasers, then 3 Shots of 3 Medium Lasers |   |
-| Laser 7 | Vertical direction | 5 Shots of 4 Medium Lasers |   |
-| Laser 8 | Vertical direction | 5 Shots of Short Laser Beam |   |
-| Laser 9 | Vertical direction | 5 Shots of Large Laser Beam |   |
+| Laser 1 | Vertical direction | 2 Shots of 1 Thin Laser | ![](http://piskel-imgstore-b.appspot.com/img/f963bdcf-11b0-11e7-959f-711655962e72.gif)  |
+| Laser 2 | Vertical direction | 5 Shots of 1 Thin Laser | ![](http://piskel-imgstore-b.appspot.com/img/f963bdcf-11b0-11e7-959f-711655962e72.gif)   |
+| Laser 3 | Vertical direction | 5 Shots of 2 Medium Lasers | ![](http://piskel-imgstore-b.appspot.com/img/1dad22f8-11b1-11e7-a09b-711655962e72.gif)  |
+| Laser 4 | Vertical direction | 2 Shots of 3 Medium Lasers, then 3 shots of 2 Medium Lasers | ![](http://piskel-imgstore-b.appspot.com/img/3a723b6e-11b1-11e7-83f3-711655962e72.gif)  |
+| Laser 5 | Vertical direction | 5 Shots of 3 Medium Lasers | ![](http://piskel-imgstore-b.appspot.com/img/50618323-11b1-11e7-bda6-711655962e72.gif)  |
+| Laser 6 | Vertical direction | 2 Shots of 4 Wide Lasers, then 3 Shots of 3 Medium Lasers | ![](http://piskel-imgstore-b.appspot.com/img/88b3ad23-11b1-11e7-9e52-711655962e72.gif)  |
+| Laser 7 | Vertical direction | 5 Shots of 4 Wide Lasers | ![](http://piskel-imgstore-b.appspot.com/img/9f634994-11b1-11e7-bbc0-711655962e72.gif)  |
+| Laser 8 | Vertical direction | 5 Shots of Short Laser Beam | ![](http://piskel-imgstore-b.appspot.com/img/b470d75c-11b1-11e7-b218-711655962e72.gif)  |
+| Laser 9 | Vertical direction | 5 Shots of Large Laser Beam | ![](http://piskel-imgstore-b.appspot.com/img/c7df6482-11b1-11e7-8fb4-711655962e72.gif)  |
 
 
 #Missil Power Up’s#
