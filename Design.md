@@ -13,9 +13,11 @@ When a power Up box appear it will do a circular movement until you take it. If 
 
 ## Vulcan Power-Up
 
+![](http://piskel-imgstore-b.appspot.com/img/d2ddb891-119d-11e7-ade0-f13d9560dd58.gif)
+
 Being the starting Power-Up, Vulcan bullets are great against large groups of enemies, but they have a disadvantage in accuracy.
 
-|  ![](http://piskel-imgstore-b.appspot.com/img/d2ddb891-119d-11e7-ade0-f13d9560dd58.gif)   |  |  |  |
+|  |  |  |  |
 |-----------|-----------|----------|-----------|
 |  Vulcan 1  | Vertical direction     | 1 group of 2 bullets   | ![](http://piskel-imgstore-b.appspot.com/img/3ccee5e1-11ac-11e7-9ed0-f13d9560dd58.gif)  |
 |  Vulcan 2  | Vertical direction     | 2 groups of 2 bullets  | ![](http://piskel-imgstore-b.appspot.com/img/2815c178-11ac-11e7-a6d3-f13d9560dd58.gif)  |
