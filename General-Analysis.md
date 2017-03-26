@@ -1,4 +1,4 @@
-##Technical Profile ##
+## Technical Profile ##
 
 * Developer: Seibu Kaihatsu.
 * Genere: Shoot them up top scroller.
