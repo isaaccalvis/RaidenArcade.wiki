@@ -147,11 +147,11 @@ You start in the space, and go to the enemy base, that is like a mechanical plan
 
 | Item | Image | Information | Points Given |
 |-----------|-----------|----------|-----------|
-| **Medals** | ![](http://piskel-imgstore-b.appspot.com/img/35a2c723-124b-11e7-b9d2-eb75370319df.gif) | Inside Boxes or on the floor | 500 |
+| **Medals** | ![](http://piskel-imgstore-b.appspot.com/img/5d986c97-124b-11e7-8b61-eb75370319df.gif) | Inside Boxes or on the floor | 500 |
 | **Extra Shoot Power-Up** | ![](http://piskel-imgstore-b.appspot.com/img/847264fa-119e-11e7-92d1-f13d9560dd58.gif) | _Only on Maximum Level_ | 5000 |
 | **Extra Missil Power-Up** | ![](http://piskel-imgstore-b.appspot.com/img/422faba3-1239-11e7-9995-eb75370319df.gif) | _Only on Maximum Level_ | 5000 |
 | **Fairy** | ![](http://piskel-imgstore-b.appspot.com/img/57b6aa5c-124a-11e7-816f-eb75370319df.gif) | _Only if you have lost lives_ | 10000 |
-| **Blue Dragon** | ![](http://piskel-imgstore-b.appspot.com/img/cfabdb7d-124a-11e7-b2a3-eb75370319df.gif) | Inside Boxes or on the floor | 3000 |
+| **Blue Dragon** | ![](http://piskel-imgstore-b.appspot.com/img/9c88f20f-124b-11e7-89a4-eb75370319df.gif) | Inside Boxes or on the floor | 3000 |
 | **Perfect Power-Up** | ![](http://piskel-imgstore-b.appspot.com/img/31bf218f-1249-11e7-84af-eb75370319df.gif) | Increase to Maximum Shoot Power-Up (_Only on Maximum Level_) | 10000 |
 | **1Up** | ![](http://piskel-imgstore-b.appspot.com/img/98609c7d-1248-11e7-ad61-eb75370319df.gif) | Gives an extra life | 0 |
 
