@@ -86,9 +86,9 @@ It's represented with a green "H". This missil follow automatically the enemies.
 
 | Level | Direction | Missil | Image |
 |-----------|-----------|----------|-----------|
-| Homing 1 | Always aimed at foe | 2 Little Missils | ![](https://github.com/Soniaremacha/VentoAureo/blob/Raiden/Wiki%20Images/Images/Design%20Images/PowerUps/Screenshot_67.png)  |
-| Homing 2 | Always aimed at foe | 3 Medium Missils | ![](https://github.com/Soniaremacha/VentoAureo/blob/Raiden/Wiki%20Images/Images/Design%20Images/PowerUps/Screenshot_66.png)   |
-| Homing 3 | Always aimed at foe | 4 Large Missils | ![](https://github.com/Soniaremacha/VentoAureo/blob/Raiden/Wiki%20Images/Images/Design%20Images/PowerUps/Screenshot_65.png)  |
+| Homing 1 | Always aimed at foe (Limited aiming path) | 2 Little Missils | ![](https://github.com/Soniaremacha/VentoAureo/blob/Raiden/Wiki%20Images/Images/Design%20Images/PowerUps/Screenshot_67.png)  |
+| Homing 2 | Always aimed at foe (Better aiming path) | 3 Fast Medium Missils | ![](https://github.com/Soniaremacha/VentoAureo/blob/Raiden/Wiki%20Images/Images/Design%20Images/PowerUps/Screenshot_66.png)   |
+| Homing 3 | Always aimed at foe (Great aiming path) | 4 Fast Large Missils | ![](https://github.com/Soniaremacha/VentoAureo/blob/Raiden/Wiki%20Images/Images/Design%20Images/PowerUps/Screenshot_65.png)  |
 
 
 _Level 1_: 2 missils that follor an enemy, the path tecnology is limited.
