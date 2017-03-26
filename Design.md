@@ -103,48 +103,57 @@ The explosion needs 3 seconds to be shot, and it has a 4 second explosion effect
 
 You can shoot a second bomb when the effect of the first has finished (final of the explosion animation). The bomb affects all units, flying and terreststral units, and can destroy the enemy bullets too.
 
-# Narrative Layout
+# Narrative and Physical Layout
 
-Level 1:
-We start the game seeing the player aircraft taking off from an aircraft then the first stage begins fighting the first enemies in a forest and finally it ends by fighting the first boss in a deserted field.
+## Stage 1
 
-Level 2
+We start the game watching the player aircraft taking off from an aircraft then the first stage begins fighting the first enemies in a forest and finally it ends by fighting the first boss in a deserted field.
+
+
+## Stage 2
+
 In this stage you fly above a city which appears to be occupied by the enemy forces in this level the player fights trough the city and the devastated roads of it. Only to encounter as a second boss an airplane that slowly transforms its wings into the enemy known as kamikaze which is described later.
 
-Level 3
-Physical layout:
-It this stage we begin in a military camp and next the player is moved to a battle in the middle of the sea.
+## Stage 3
 
-Level 4
+This stage we begin in a military camp and next the player is moved to a battle in the middle of the sea.
+
+
+## Stage 4
+
 The stage begins in a dessert (also the OST changes) and in the an ancient temple appears.
 
-Level 5
+
+## Stage 5
+
 The level basically consists in a military base with no important changes.
 
-Level 6
+
+## Stage 6
 In level six the player goes to the same airship that appears in stage one(but this time the ship is seriously damaged) the the player is launched to space in order to get closer to the enemy main base.
 
-Level 7
+
+## Stage 7
+
 Level seven begins with the player in the middle of the space and only one stage remains to face the final enemy
 
-Level 8
+
+## Stage 8
+
 You start in the space, and go to the enemy base, that is like a mechanical planet. With the final boss, being part of the machine.
 
-#Items#
 
-*Medals*, you can find it in some points of the map, it adds 500 points.
+# Items
 
-*Extra weapon powerUps*, if you have the maxim level, it will add (5000 points).
-
-*Extra missil powerUp*, if you have the maxim level, it will add (5000 points).
-
-*Fairy*, it give 10000 points, if you have lost lives, it gives you extra points.
-
-*Blue Dragon*: It give 3000 points, you can found it in positions on the floor.
-
-*Perfect PowerUp*, it is blue with a "P". It increase your weapon and missil level to the maximum. If you have the maximum level when you take it, you will receiv 10000 points.
-
-*1Up*, a green square, that give an extra live (it appears at level 4, so we cant implant it).
+| Item | Image | Information | Points Given |
+|-----------|-----------|----------|-----------|
+| **Medals** | ![]() | Inside Boxes or on the floor | 500 |
+| **Extra Shoot Power-Up** | ![]() | _Only on Maximum Level_ | 5000 |
+| **Extra Missil Power-Up** | ![]() | _Only on Maximum Level_ | 5000 |
+| **Fairy** | ![]() | _Only if you have lost lives_ | 10000 |
+| **Blue Dragon** | ![]() | Inside Boxes or on the floor | 3000 |
+| **Perfect Power-Up** | ![]() | Increase to Maximum Shoot Power-Up (_Only on Maximum Level_) | 10000 |
+| **1Up** | ![]() | Gives an extra life | 0 |
 
 #Enemies#
 
