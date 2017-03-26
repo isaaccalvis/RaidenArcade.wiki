@@ -31,6 +31,6 @@ Sound Effects:
  - Raiden - Shot 1(bullet)
  - Raiden - Shot 2(laser)
 
-[Raiden Sound effects](https://github.com/Soniaremacha/VentoAureo/tree/Audio/wav)
+[Raiden Sound effects](https://github.com/Soniaremacha/VentoAureo/tree/Raiden/Audio/Sound%20Effects)
 
 Return to [Home](Home)
