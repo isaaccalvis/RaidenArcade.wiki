@@ -82,7 +82,8 @@ You can shoot 2 times before the cooldown restarts.
 
 ![](http://piskel-imgstore-b.appspot.com/img/422faba3-1239-11e7-9995-eb75370319df.gif)
 
-It's represented with a green "H". This missil follow automatically the enemies. That missil dont have an area of explosion.
+The Homing Missil is represented with a green "H". This missil follows automatically the enemies.
+You can shoot 2 times before the cooldown restarts.
 
 | Level | Direction | Missil | Image |
 |-----------|-----------|----------|-----------|
@@ -91,19 +92,16 @@ It's represented with a green "H". This missil follow automatically the enemies.
 | Homing 3 | Always aimed at foe (Great aiming path) | 4 Fast Large Missils | ![](https://github.com/Soniaremacha/VentoAureo/blob/Raiden/Wiki%20Images/Images/Design%20Images/PowerUps/Screenshot_65.png)  |
 
 
-_Level 1_: 2 missils that follor an enemy, the path tecnology is limited.
-
-_Level 2_: 4 misils, faster and with better path tecnology.
-
-_Level 3_: 4  misils, bigger, and with better path tecnology.
-
 # Bombs
 
-At start of the game you start with 3 bombs, and you can take more , with a limit of 7. If you take more than 7, you will receiv extra points (5000). At finish the game, for each bomb you have, you'll receive 1000 extra points.
 
-The explosion need 3 seconds to be shoot, and have a 4 seconds of explosion effect. You can see the area of explosion. It make a total of 30 points (counting the 4 seconds of explosion).
+![](http://piskel-imgstore-b.appspot.com/img/19920291-123f-11e7-bfbb-eb75370319df.gif)
 
-You can shoot a second bomb when the effect of the first have finished (final of the explosion animtation). The bomb affects all units, flying and terreststral units. The explosion destroy the enemy bullets too.
+At the start of the game you have 3 Bombs, but you can take up to 7 bombs. If you take more than 7, you will receive extra points (5000). Finishing the game, for each bomb you have, you'll receive 1000 extra points.
+
+The explosion needs 3 seconds to be shot, and it has a 4 second explosion effect. You can see the area of explosion.The bombs makes a total of 30 points (counting the 4 seconds of explosion).
+
+You can shoot a second bomb when the effect of the first has finished (final of the explosion animation). The bomb affects all units, flying and terreststral units, and can destroy the enemy bullets too.
 
 # Narrative Layout
 
