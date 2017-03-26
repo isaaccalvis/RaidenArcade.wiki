@@ -1,4 +1,4 @@
-#RAIDEN ART 
+# Art
 
 ![](https://github.com/Soniaremacha/VentoAureo/blob/Images/Raiden_arcadeflyer.png)
 
@@ -48,12 +48,12 @@ And finally in the final stage the player finally faces the enemy’s final fort
 ![](https://github.com/Soniaremacha/VentoAureo/blob/Arte/Arte/Enemies/Tilemaps/Nivel%208%20Tilemap.png)
 
 
-# Power ups and bonuses
+## Power ups and bonuses
 
 ![](https://github.com/Soniaremacha/VentoAureo/blob/Sprites/Powerups%20and%20bonusues%20(bueno).png)
 
 
-#Player and Enemies
+## Player and Enemies
 
 ![](https://github.com/Soniaremacha/VentoAureo/blob/Images/lOYePKP.png)
 
