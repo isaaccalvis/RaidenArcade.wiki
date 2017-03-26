@@ -50,10 +50,13 @@ The Laser Power-Up is strong against solo enemies, like bosses. Because they alw
 | Laser 9 | Vertical direction | 5 Shots of Large Laser Beam | ![](http://piskel-imgstore-b.appspot.com/img/c7df6482-11b1-11e7-8fb4-711655962e72.gif)  |
 
 
-#Missil Power Up’s#
+# Missil Power Up's
+
 It have 3 levels (level 0 is when you dont have missils). It is used with the normal shoot, with a larger cooldown (4 seconds aprox in normal CPU speed). Like the blue and red powerUp, if you change the type of misil, you mantain the level. If you dont take the powerUp, it will be changing like the blue and red powerUp, between the 2 missil powerUps.
 
-*Nuclear missil*; It's represented with a yellow "M". It have a vertically shoot. When collision explote. When it explotes, it have an area of damage, (1 point of damage).
+## Nuclear Missil
+
+ It's represented with a yellow "M". It have a vertically shoot. When collision explote. When it explotes, it have an area of damage, (1 point of damage).
 
 _Level 1_: 2 misils, paralel, (5º).
 
@@ -61,7 +64,7 @@ _Level 2_: 3 misils, 1 first, and then 2 misils that follow the 1st one, vertica
 
 _Level 3_: 4 misils equal, the 2 from back have a bigger angle of detour.
 
-*Homing missil*; It's represented with a green "H". This missil follow automatically the enemies. That missil dont have an area of explosion.
+## Homing Missil It's represented with a green "H". This missil follow automatically the enemies. That missil dont have an area of explosion.
 
 _Level 1_: 2 missils that follor an enemy, the path tecnology is limited.
 
@@ -69,7 +72,7 @@ _Level 2_: 4 misils, faster and with better path tecnology.
 
 _Level 3_: 4  misils, bigger, and with better path tecnology.
 
-#Bombs#
+# Bombs
 
 At start of the game you start with 3 bombs, and you can take more , with a limit of 7. If you take more than 7, you will receiv extra points (5000). At finish the game, for each bomb you have, you'll receive 1000 extra points.
 
@@ -77,7 +80,7 @@ The explosion need 3 seconds to be shoot, and have a 4 seconds of explosion effe
 
 You can shoot a second bomb when the effect of the first have finished (final of the explosion animtation). The bomb affects all units, flying and terreststral units. The explosion destroy the enemy bullets too.
 
-#Narrative Layout##
+# Narrative Layout
 
 Level 1:
 We start the game seeing the player aircraft taking off from an aircraft then the first stage begins fighting the first enemies in a forest and finally it ends by fighting the first boss in a deserted field.
