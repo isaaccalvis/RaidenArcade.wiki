@@ -56,7 +56,7 @@ It have 3 levels (level 0 is when you dont have missils). It is used with the no
 
 ## Nuclear Missil
 
- It's represented with a yellow "M". It have a vertically shoot. When collision explote. When it explotes, it have an area of damage, (1 point of damage).
+ It's represented with a yellow "M". It has a vertically shoot. When collision explote. When it explotes, it have an area of damage, (1 point of damage).
 
 _Level 1_: 2 misils, paralel, (5º).
 
@@ -64,7 +64,9 @@ _Level 2_: 3 misils, 1 first, and then 2 misils that follow the 1st one, vertica
 
 _Level 3_: 4 misils equal, the 2 from back have a bigger angle of detour.
 
-## Homing Missil It's represented with a green "H". This missil follow automatically the enemies. That missil dont have an area of explosion.
+## Homing Missil
+
+It's represented with a green "H". This missil follow automatically the enemies. That missil dont have an area of explosion.
 
 _Level 1_: 2 missils that follor an enemy, the path tecnology is limited.
 
