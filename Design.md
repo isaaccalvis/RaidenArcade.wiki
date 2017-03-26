@@ -1,7 +1,15 @@
 
 # Difficulty
 
-The game difficult is that there are too much enemies, that shoot a lot of bullets, and you have smalls spaces to move when it happens. But the difficult is not being faster, is to memorize all the levels. Enemies always spawn on the same zones, and do the same patrons. In that game the only random things are some objects, moreover most of them have a fix place.
+The game difficulty is that there are too much enemies, that shoot a lot of bullets, and you have smalls spaces to move when it happens. But the difficult is not being faster, is to memorize all the levels. Enemies always spawn on the same zones, and do the same patrons. In that game the only random things are some objects, moreover most of them have a fix place.
+
+# Weapon List
+
+* [Shoot Power Ups](https://github.com/Soniaremacha/VentoAureo/wiki/Design#shoot-power-ups)
+* [Missil Power Ups](https://github.com/Soniaremacha/VentoAureo/wiki/Design#missil-power-ups)
+* [Bombs](https://github.com/Soniaremacha/VentoAureo/wiki/Design#bombs)
+
+------------------------------
 
 # Shoot Power Up’s
 
@@ -52,21 +60,36 @@ The Laser Power-Up is strong against solo enemies, like bosses. Because they alw
 
 # Missil Power Up's
 
-It have 3 levels (level 0 is when you dont have missils). It is used with the normal shoot, with a larger cooldown (4 seconds aprox in normal CPU speed). Like the blue and red powerUp, if you change the type of misil, you mantain the level. If you dont take the powerUp, it will be changing like the blue and red powerUp, between the 2 missil powerUps.
+It has 3 levels of power (level 0 is when you dont have missils). It is used along the normal shoot, with a larger cooldown (4 seconds aprox in normal CPU speed). Like Vulcan and Laser Power-Ups, if you change the type of missil, you mantain the level of it, and if you obtain the same Missil Power-Up you had, its level of power increases.
 
 ## Nuclear Missil
 
- It's represented with a yellow "M". It has a vertically shoot. When collision explote. When it explotes, it have an area of damage, (1 point of damage).
+![](http://piskel-imgstore-b.appspot.com/img/dc28cd2e-1238-11e7-9a07-eb75370319df.gif)
 
-_Level 1_: 2 misils, paralel, (5º).
 
-_Level 2_: 3 misils, 1 first, and then 2 misils that follow the 1st one, vertically.
+The Nuclear Missil is represented with a yellow "M". These missils explode at impact with an enemy, making area damage.
+You can shoot 2 times before the cooldown restarts.
 
-_Level 3_: 4 misils equal, the 2 from back have a bigger angle of detour.
+
+| Level | Direction | Missil | Image |
+|-----------|-----------|----------|-----------|
+| Nuclear 1 | Vertical, then 5º | 2 Little Missils | ![](https://github.com/Soniaremacha/VentoAureo/blob/Raiden/Wiki%20Images/Images/Design%20Images/PowerUps/Screenshot_70.png)  |
+| Nuclear 2 | 1 Vertical, 2 Cross in 5º | 1 Medium Missil, then 2 Medium Missils crossed | ![](https://github.com/Soniaremacha/VentoAureo/blob/Raiden/Wiki%20Images/Images/Design%20Images/PowerUps/Screenshot_71.png)   |
+| Nuclear 3 | 2 Cross in 5º, 2 Cross in 10º | 2 Medium Missils crossed (5º), then 2 Medium Missils (10º) crossed | ![](https://github.com/Soniaremacha/VentoAureo/blob/Raiden/Wiki%20Images/Images/Design%20Images/PowerUps/Screenshot_71.png)  |
+
 
 ## Homing Missil
 
+![](http://piskel-imgstore-b.appspot.com/img/422faba3-1239-11e7-9995-eb75370319df.gif)
+
 It's represented with a green "H". This missil follow automatically the enemies. That missil dont have an area of explosion.
+
+| Level | Direction | Missil | Image |
+|-----------|-----------|----------|-----------|
+| Homing 1 | Always aimed at foe | 2 Little Missils | ![](https://github.com/Soniaremacha/VentoAureo/blob/Raiden/Wiki%20Images/Images/Design%20Images/PowerUps/Screenshot_67.png)  |
+| Homing 2 | Always aimed at foe | 3 Medium Missils | ![](https://github.com/Soniaremacha/VentoAureo/blob/Raiden/Wiki%20Images/Images/Design%20Images/PowerUps/Screenshot_66.png)   |
+| Homing 3 | Always aimed at foe | 4 Large Missils | ![](https://github.com/Soniaremacha/VentoAureo/blob/Raiden/Wiki%20Images/Images/Design%20Images/PowerUps/Screenshot_65.png)  |
+
 
 _Level 1_: 2 missils that follor an enemy, the path tecnology is limited.
 
