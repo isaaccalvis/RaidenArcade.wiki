@@ -2,7 +2,7 @@
 
 ![](http://piskel-imgstore-b.appspot.com/img/f2ec4821-004c-11e7-ad36-1b9d85534f05.gif)Hello and welcome to Vento Aureo  , a team that will replicate Raiden to the fullest!![](http://piskel-imgstore-b.appspot.com/img/f2ec4821-004c-11e7-ad36-1b9d85534f05.gif)
 
-![Logo Vento Aureo](https://github.com/Soniaremacha/VentoAureo/blob/Images/Logo%20Vento%20Aureo.png)
+![Logo Vento Aureo](https://github.com/Soniaremacha/VentoAureo/blob/Raiden/Wiki%20Images/Images/Logo%20Vento%20Aureo.png)
 
 
 ## Wiki pages
@@ -16,7 +16,7 @@
 
 # Game Title
 
-![Raiden](https://github.com/Soniaremacha/VentoAureo/blob/Images/T%C3%ADtulo%20RAIDEN%20Nuevo.png)
+![Raiden](https://github.com/Soniaremacha/VentoAureo/blob/Raiden/Wiki%20Images/Images/Raiden%20Title.png)
 
 
 # Game Description
