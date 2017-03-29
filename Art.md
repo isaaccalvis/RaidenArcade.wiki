@@ -10,52 +10,52 @@ And finally in the final stage the player finally faces the enemy’s final fort
 
 ### Stage 1
 
-![](https://github.com/Soniaremacha/VentoAureo/blob/Arte/Arte/Enemies/Tilemaps/Nivel%201%20Tilemap.png)
+![](https://github.com/Soniaremacha/VentoAureo/blob/Raiden/Arte/Tilemaps/Nivel%201%20Tilemap.png)
 
 
 ### Stage 2
 
-![](https://github.com/Soniaremacha/VentoAureo/blob/Arte/Arte/Enemies/Tilemaps/Nivel%202%20Tilemap.png)
+![](https://github.com/Soniaremacha/VentoAureo/blob/Raiden/Arte/Tilemaps/Nivel%202%20Tilemap.png)
 
 
 ### Stage 3
 
-![](https://github.com/Soniaremacha/VentoAureo/blob/Arte/Arte/Enemies/Tilemaps/Nivel%203%20Tilemap.png)
+![](https://github.com/Soniaremacha/VentoAureo/blob/Raiden/Arte/Tilemaps/Nivel%203%20Tilemap.png)
 
 
 ### Stage 4
 
-![](https://github.com/Soniaremacha/VentoAureo/blob/Arte/Arte/Enemies/Tilemaps/Nivel%204%20Tilemap.png)
+![](https://github.com/Soniaremacha/VentoAureo/blob/Raiden/Arte/Tilemaps/Nivel%204%20Tilemap.png)
 
 
 ### Stage 5
 
-![](https://github.com/Soniaremacha/VentoAureo/blob/Arte/Arte/Enemies/Tilemaps/Nivel%205%20Tilemap.png)
+![](https://github.com/Soniaremacha/VentoAureo/blob/Raiden/Arte/Tilemaps/Nivel%205%20Tilemap.png)
 
 
 ### Stage 6
 
-![](https://github.com/Soniaremacha/VentoAureo/blob/Arte/Arte/Enemies/Tilemaps/Nivel%206%20Tilemap.png)
+![](https://github.com/Soniaremacha/VentoAureo/blob/Raiden/Arte/Tilemaps/Nivel%206%20Tilemap.png)
 
 
 ### Stage 7
 
-![](https://github.com/Soniaremacha/VentoAureo/blob/Arte/Arte/Enemies/Tilemaps/Nivel%207%20Tilemap.png)
+![](https://github.com/Soniaremacha/VentoAureo/blob/Raiden/Arte/Tilemaps/Nivel%207%20Tilemap.png)
 
 
 ### Stage 8
 
-![](https://github.com/Soniaremacha/VentoAureo/blob/Arte/Arte/Enemies/Tilemaps/Nivel%208%20Tilemap.png)
+![](https://github.com/Soniaremacha/VentoAureo/blob/Raiden/Arte/Tilemaps/Nivel%208%20Tilemap.png)
 
 
 ## Power ups and bonuses
 
-![](https://github.com/Soniaremacha/VentoAureo/blob/Sprites/Powerups%20and%20bonusues%20(bueno).png)
+![](https://github.com/Soniaremacha/VentoAureo/blob/Raiden/Arte/Objects/Powerups%20and%20bonusues%20(bueno).png)
 
 
 ## Player and Enemies
 
-![](https://github.com/Soniaremacha/VentoAureo/blob/Images/lOYePKP.png)
+![](https://github.com/Soniaremacha/VentoAureo/blob/Raiden/Arte/Players/Players.png)
 
 This is the sprite sheet of the spaceship used by the player 1 the player 2 ship is the same but in blue an important detail in this game is that the spaceship gets some variations if the player gets the full powerup.
 In the other hand the enemies in this game obviously also are base on  sci-fi from a tank that can both act in the ground or in the ocean from a high-tech antiaircraft that will constantly cause trouble to the player in stage 3. 
@@ -68,41 +68,21 @@ Surely the bosses design is more complex that the normal enemies but they have a
 
 ### Stage 1
 
-* Light Shooter (This object uses these palettes: #4 #B #A)
-
-![](https://github.com/Soniaremacha/VentoAureo/blob/Arte/Arte/Enemies/Common%20enemies/Stage%201/Light%20Shooter.png)
-
-* Bonus Airship (This object uses these palettes: #F #C #B)
-
-![](https://github.com/Soniaremacha/VentoAureo/blob/Arte/Arte/Enemies/Common%20enemies/Stage%201/Bonus%20Airship.png)
-
-* Tank (These object uses these palettes: #7 #A #F)
-
-![](https://github.com/Soniaremacha/VentoAureo/blob/Arte/Arte/Enemies/Common%20enemies/Stage%201/Tank.png)
-
-* Medium Shooter (This object uses these palettes: #7 #C #8)
-
-![](https://github.com/Soniaremacha/VentoAureo/blob/Arte/Arte/Enemies/Common%20enemies/Stage%201/Medium%20Shooter.png)
-
-* Mega Tank (This object uses these palettes: #F #C #O)
-
-![](https://github.com/Soniaremacha/VentoAureo/blob/Arte/Arte/Enemies/Common%20enemies/Stage%201/Mega%20Tank.png)
-
-* Turret (This objesct uses these palettes: #F #C #O)
-
-![](https://github.com/Soniaremacha/VentoAureo/blob/Arte/Arte/Enemies/Common%20enemies/Stage%201/Turret.png)
-
-* Heavy Shooter (This objesct uses these palettes: #F #C #O)
-
-![](https://github.com/Soniaremacha/VentoAureo/blob/Arte/Arte/Enemies/Common%20enemies/Stage%201/Heavy%20Shooter.png)
-
-* Mine (This objesct uses these palettes: #A #C #F)
-
-![](https://github.com/Soniaremacha/VentoAureo/blob/Arte/Arte/Enemies/Common%20enemies/Stage%201/Mine.png)
+| Enemy | Palettes | Image |
+| ----- | -------- | ----- |
+| Light Shooter | #4 #B #A | ![](https://github.com/Soniaremacha/VentoAureo/blob/Raiden/Design/Enemies/Stage%201/Light%20shooter.png)  |
+| Bonus Airship | #F #C #B | ![](https://github.com/Soniaremacha/VentoAureo/blob/Raiden/Design/Enemies/Stage%201/Bonus%20Airship.jpg) |
+| Tank | #7 #A #F | ![](https://github.com/Soniaremacha/VentoAureo/blob/Raiden/Design/Enemies/Stage%201/Tank%20m.png) |
+| Medium Shooter | #7 #C #8 | ![](https://github.com/Soniaremacha/VentoAureo/blob/Raiden/Design/Enemies/Stage%201/Medium%20shooter.png) |
+| Mega Tank | #F #C #O | ![](https://github.com/Soniaremacha/VentoAureo/blob/Raiden/Design/Enemies/Stage%201/Mega%20Tank%20m.png) |
+| Turret | #F #C #O | ![](https://github.com/Soniaremacha/VentoAureo/blob/Raiden/Design/Enemies/Stage%201/Turret.png) |
+| Heavy Shooter | #F #C #O | ![](https://github.com/Soniaremacha/VentoAureo/blob/Raiden/Design/Enemies/Stage%201/Heavy%20Shooter.png) |
+| Mine | #A #C #F | ![](https://github.com/Soniaremacha/VentoAureo/blob/Raiden/Design/Enemies/Stage%201/Mine.png) |
 
 * Desert Spider
 
-![](https://github.com/Soniaremacha/VentoAureo/blob/Arte/Arte/Enemies/Bosses/Boss%201.png)
+![](https://github.com/Soniaremacha/VentoAureo/blob/Raiden/Design/Bosses/Bosses/Boss1.png)
+
 
 ### Stage 2
 
