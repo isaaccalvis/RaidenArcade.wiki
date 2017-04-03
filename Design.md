@@ -155,44 +155,24 @@ You start in the space, and go to the enemy base, that is like a mechanical plan
 | **Perfect Power-Up** | ![](http://piskel-imgstore-b.appspot.com/img/31bf218f-1249-11e7-84af-eb75370319df.gif) | Increase to Maximum Shoot Power-Up (_Only on Maximum Level_) | 10000 |
 | **1Up** | ![](http://piskel-imgstore-b.appspot.com/img/98609c7d-1248-11e7-ad61-eb75370319df.gif) | Gives an extra life | 0 |
 
-#Enemies#
+#Enemies
 
-I’ll explain enemies in level order. (the names aren’t real).
+We’ll explain enemies in level order. (the names aren’t real).
 To measure the health points of the units we use basic shot or the extra points to get it.
 
-**Level 1**:
+## Stage 1
 
-Light shooters (1): They appear flying fast to situate close to the player, then shoot a single bullet and go away. One bullet is enough to finish them off and they give 130 points to the player
+| Number | Enemy | Image | Info |
+| ----- | ----- | ----- | ---- |
+| #1 | Light Shooter | ![](https://github.com/Soniaremacha/VentoAureo/blob/Raiden/Design/Enemies/Stage%201/Light%20shooter.png)  | They appear flying fast to situate close to the player, then shoot a single bullet and go away. One bullet is enough to finish them off and they give 130 points to the player |
+| #2 | Bonus Plane   |  ![](https://github.com/Soniaremacha/VentoAureo/blob/Raiden/Design/Enemies/Stage%201/Bonus%20Airship.jpg) | It’s an arrow shaped plane which shoots three bullets at once with an arc shape. If the player manages to destroy it, the plane will drop a powerup. They are killed with approximately 17 hits and give 480 points. |
+| #3 | Tank          | ![](https://github.com/Soniaremacha/VentoAureo/blob/Raiden/Design/Enemies/Stage%201/Tank%20m.png)  | The tanks are obviously ground enemies but this does not  have any particular effect they can be wiped out the same way as the other enemies. They move with a defined route in the ground which makes sense with the physical layout. They shoot sporadically and with not much cadence, but won’t stop shooting until they are killed or the player advances in the level. Tanks won’t kill the player upon contact, as they are supposed to be on the ground while the player is flying. You can destroy the tank’s turret with 2 hits and the tank will still move, but you can kill the enemy by shooting it one more time. They give 130 points. |
+| #4 | Medium Shooter| ![](https://github.com/Soniaremacha/VentoAureo/blob/Raiden/Design/Enemies/Stage%201/Medium%20shooter.png)  | They are way bigger than the light shooters, and shoot two rows of bullets every few seconds. If the player ignores them, they will disappear and appear from behind. If they are ignored once again they won’t appear anymore. It takes 21 hits to take them down and give 480 points. |
+| #5 | Mega Tank     | ![](https://github.com/Soniaremacha/VentoAureo/blob/Raiden/Design/Enemies/Stage%201/Mega%20Tank%20m.png)  | They move just in one direction, and perform circular bursts of bullets every 2 seconds. If the player ignores them, they will disappear from behind. If the player collides with them, nothing will happen, as they are supposed to be in the ground. They are killed with 30 bullets and they give 1120 points. |
+| #6 | Turret        | ![](https://github.com/Soniaremacha/VentoAureo/blob/Raiden/Design/Enemies/Stage%201/Turret.png)  | They act like tanks but don’t move at any time. This turrets have an animation to aim in almost all the directions possible in the game They are killed with 4 bullets and give 180 points. |
+| #7 | Heavy Shooter | ![](https://github.com/Soniaremacha/VentoAureo/blob/Raiden/Design/Enemies/Stage%201/Heavy%20Shooter.png)  | They are as big as medium shooters, but deliver a way bigger burst. They shoot double rows of bullets which can be destroyed by the player ones. If the player ignores them, they will remain in the screen until the final boss is killed. They are killed with 30 bullets and give 480 points. |
+| #8 | Mine          | ![](https://github.com/Soniaremacha/VentoAureo/blob/Raiden/Design/Enemies/Stage%201/Mine.png)  | They remain in the middle of the screen, and if they are killed or explode by themselves, they will deliver a circular bullet attack. They are killed with 4 bullets and give 180 points. |
 
-![](https://github.com/Soniaremacha/VentoAureo/blob/Raiden/ImatgesEnemics/1.png)
-
-Bonus plane (2): It’s an arrow shaped plane which shoots three bullets at once with an arc shape. If the player manages to destroy it, the plane will drop a powerup. They are killed with approximately 17 hits and give 480 points.
-
-![](https://github.com/Soniaremacha/VentoAureo/blob/Raiden/ImatgesEnemics/2.jpg)
-
-Tank (3): The tanks are obviously ground enemies but this does not  have any particular effect they can be wiped out the same way as the other enemies. They move with a defined route in the ground which makes sense with the physical layout. They shoot sporadically and with not much cadence, but won’t stop shooting until they are killed or the player advances in the level. Tanks won’t kill the player upon contact, as they are supposed to be on the ground while the player is flying. You can destroy the tank’s turret with 2 hits and the tank will still move, but you can kill the enemy by shooting it one more time. They give 130 points.
-
-![](https://github.com/Soniaremacha/VentoAureo/blob/Raiden/ImatgesEnemics/3.png)
-
-Medium shooters (4): They are way bigger than the light shooters, and shoot two rows of bullets every few seconds. If the player ignores them, they will disappear and appear from behind. If they are ignored once again they won’t appear anymore. It takes 21 hits to take them down and give 480 points.
-
-![](https://github.com/Soniaremacha/VentoAureo/blob/Raiden/ImatgesEnemics/4.png)
-
-Mega Tanks (5): They move just in one direction, and perform circular bursts of bullets every 2 seconds. If the player ignores them, they will disappear from behind. If the player collides with them, nothing will happen, as they are supposed to be in the ground. They are killed with 30 bullets and they give 1120 points.
-
-![](https://github.com/Soniaremacha/VentoAureo/blob/Raiden/ImatgesEnemics/5.png)
-
-Turrets (6): They act like tanks but don’t move at any time. This turrets have an animation to aim in almost all the directions possible in the game They are killed with 4 bullets and give 180 points.
-
-![](https://github.com/Soniaremacha/VentoAureo/blob/Raiden/ImatgesEnemics/6.png)
-
-Heavy shooters (7): They are as big as medium shooters, but deliver a way bigger burst. They shoot double rows of bullets which can be destroyed by the player ones. If the player ignores them, they will remain in the screen until the final boss is killed. They are killed with 30 bullets and give 480 points.
-
-![](https://github.com/Soniaremacha/VentoAureo/blob/Raiden/ImatgesEnemics/7.png)
-
-Mines (8): They remain in the middle of the screen, and if they are killed or explode by themselves, they will deliver a circular bullet attack. They are killed with 4 bullets and give 180 points.
-
-![](https://github.com/Soniaremacha/VentoAureo/blob/Raiden/ImatgesEnemics/8.png)
 
 **Level 2**:
 
