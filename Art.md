@@ -1,6 +1,5 @@
-# Art
 
-![](https://github.com/Soniaremacha/VentoAureo/blob/Images/Raiden_arcadeflyer.png)
+![](https://github.com/Soniaremacha/VentoAureo/blob/Raiden/Design/Team/Team.png)
 
 Enviroment
 According to the data we were able to find and also looking and playing the game it’s clear that it is based in the sci-fi genere. The art matches with the plot being a soldier in a high-tech plane triying his hardest to protect earth, we can see all of this looking at the game art.
