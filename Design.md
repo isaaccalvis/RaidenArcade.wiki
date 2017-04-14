@@ -314,8 +314,8 @@ Remade enemies:
 
 | Number | Enemy | Image | Info | Points | Hits |
 | ----- | ----- | ----- | ---- | ------- | ---- |
-| #35 | Hard Light Shooter | ![]() | they have 1 point of live and give 150 points when destroyed. Shot a bullet to you every  second. When it enters , they start shooting  after a delay of 3 seconds. Every 4-5 bullets it stop shooting one second. | | |
-| #36 | Large Canon        | ![]() | It shoots every 3 seconds, 5 bullets, with a fixed direction It has 25 points of live, and give 1200 points. Once it stops it doesn’t move again until destroyed. | | |
+| #35 | Hard Light Shooter | ![]() | It shoots a bullet to you every second. When it enters the screen, it starts shooting  after a delay of 3 seconds. Every 4-5 bullets it stop shooting one second. | 150 | 1 |
+| #36 | Large Canon        | ![]() | It shoots every 3 seconds, 5 bullets, with a fixed direction. Once it stops it doesn’t move again until destroyed. | 1200 | 25 |
 
 
 ---------------------------------------------------------------------------------------------------------
