@@ -250,6 +250,9 @@ Return to [Home](Home)
 
 ---------------------------------------------------------------------------------------
 
-![](https://github.com/Soniaremacha/VentoAureo/blob/Raiden/Design/Team/Team.png)
 
-#### _Vento Aureo Team_
+
+> ![](https://github.com/Soniaremacha/VentoAureo/blob/Raiden/Design/Team/Team.png)
+> 
+> #### _Vento Aureo Team_ 
+---------------------------------------------------------------------------------------
