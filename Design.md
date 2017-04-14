@@ -216,12 +216,12 @@ Non-Original Stage enemies:
 
 | Number | Enemy | Image | Info | Points | Hits |
 | ----- | ----- | ----- | ---- | ------- | ---- |
-| #15 | V-Tank                 | ![]() | As a ground enemy they do not kill the player on contact. They shoot a v like pattern almost every second  and they can only move in one direction. | 600 | 6 |
-| #16 | In-Out Turret          | ![]() | This turrets appear from a gate and shoot one single bullet and then they hide again, the player can shoot this kind of towers no matter they are outside or hidden. | 300 | 16 |
-| #17 | Ship In-Out            | ![]() | This ships contain several turrets like the ones described before and move very slowly a quick way of destroying the enemy is hitting the “box” in the middle of it and sinks the ship killing both In-Out-Turrets. | 700 | 24 |
-| #18 | Heavy Turret           | ![]() | Althought they are similar to the other turrets the bullets this turret shoots are way bigger than the ones in the first levels they are also considered as ground enemies so the player will receive no harm. | 200 | 4 |
+| #15 | V-Tank                 | ![](https://github.com/Soniaremacha/VentoAureo/blob/Raiden/Design/Enemies/Stage%203/V%20Tank.png) | As a ground enemy they do not kill the player on contact. They shoot a v like pattern almost every second  and they can only move in one direction. | 600 | 6 |
+| #16 | In-Out Turret          | ![](https://github.com/Soniaremacha/VentoAureo/blob/Raiden/Design/Enemies/Stage%203/In-Out%20Turret.png) | This turrets appear from a gate and shoot one single bullet and then they hide again, the player can shoot this kind of towers no matter they are outside or hidden. | 300 | 16 |
+| #17 | Ship In-Out            | ![](https://github.com/Soniaremacha/VentoAureo/blob/Raiden/Design/Enemies/Stage%203/Ship%20In-Out%20Turret.png) | This ships contain several turrets like the ones described before and move very slowly a quick way of destroying the enemy is hitting the “box” in the middle of it and sinks the ship killing both In-Out-Turrets. | 700 | 24 |
+| #18 | Heavy Turret           | ![](https://github.com/Soniaremacha/VentoAureo/blob/Raiden/Design/Enemies/Stage%203/Heavy%20turret.png) | Althought they are similar to the other turrets the bullets this turret shoots are way bigger than the ones in the first levels they are also considered as ground enemies so the player will receive no harm. | 200 | 4 |
 | #19 | Medium Shotgun Shooter | ![]() | They are similar in size and form  to medium shooters the same sprite is used for both of them but resist more and shoot triple bullets by both wings every second. | 600 | 50 |
-| #20 | Medium Ship            | ![]() | They are rectangular shaped ships with a turret in the middle that goes in and out. The turret shoots 8 individual bullets that go towards the player with a very fast cadence every time they go out. Then goes in again and repeats. The time between going in and out is 2 seconds. It only moves vertically. The player is not killed by collision with them, as they are not in the air. | 600 | 45 |
+| #20 | Medium Ship            | ![](https://github.com/Soniaremacha/VentoAureo/blob/Raiden/Design/Enemies/Stage%203/Medium%20Ship.png) | They are rectangular shaped ships with a turret in the middle that goes in and out. The turret shoots 8 individual bullets that go towards the player with a very fast cadence every time they go out. Then goes in again and repeats. The time between going in and out is 2 seconds. It only moves vertically. The player is not killed by collision with them, as they are not in the air. | 600 | 45 |
 
 
 ## Stage 4
@@ -235,9 +235,9 @@ Non-Original Stage enemies:
 | Number | Enemy | Image | Info | Points | Hits |
 | ----- | ----- | ----- | ---- | ------- | ---- |
 | #21 | Heavy Disk Turret    | ![]() | They are shooting constantly but their bullets can be destroyed. | 180 | 4 |
-| #22 | Long Tank            | ![]() | They shoot 2 bullets from different positions  and they can move only on the X and Y axis. As a ground enemy no lethal damage is taken. | 1080 | 40 |
+| #22 | Long Tank            | ![](https://github.com/Soniaremacha/VentoAureo/blob/Raiden/Design/Enemies/Stage%204/Long%20Tank.png) | They shoot 2 bullets from different positions  and they can move only on the X and Y axis. As a ground enemy no lethal damage is taken. | 1080 | 40 |
 | #23 | Desert Kamikaze      | ![]() | They act the same way as a normal kamikazes but have different sprites. | 130 | 1 |
-| #24 | Little In-Out Turret | ![]() | It’s a kind of tower smaller than usual they shoot one bullet and they hide again. They can be shot whether they are in or out. | 280 | 4 |
+| #24 | Little In-Out Turret | ![](https://github.com/Soniaremacha/VentoAureo/blob/Raiden/Design/Enemies/Stage%204/Litlle%20In%20Out%20Turret.png) | It’s a kind of tower smaller than usual they shoot one bullet and they hide again. They can be shot whether they are in or out. | 280 | 4 |
 | #25 | Light Double Shooter | ![]() | Small sized planes that throw V sized rows of bullets every second. | 440 | 25 |
 | #26 | Multiple Turret Tank | ![]() | They have one static turret in each corner another one that moves up and down in the middle that shoots V shaped rows of bullets.  Static turrets are normally covered, but every 3 seconds they are uncovered and two of them shoot rows of bullets towards the player. They move vertically through rails. The player is not killed by collision with them, as they are not in the air.| 3000 | 200 |
 
@@ -259,8 +259,8 @@ Remade enemies:
 
 | Number | Enemy | Image | Info | Points | Hits |
 | ----- | ----- | ----- | ---- | ------- | ---- |
-| #27 | Train Tank            | ![]() | They are tanks that follow rails and have “In out turrets”, that come out every 3 seconds and shot 4 individual bullets that go straight to the player with a high cadence. The player is not killed by collision with them, as they are not in the air. | 740 | 10 |
-| #28 | Diamond Plane         | ![]() | They are diamond shaped planes that drop a bonus when killed. They throw two rows of bullets towards the player from each wing. | 480 | 40 |
+| #27 | Train Tank            | ![](https://github.com/Soniaremacha/VentoAureo/blob/Raiden/Design/Enemies/Stage%205/Train%20Tank.png) | They are tanks that follow rails and have “In out turrets”, that come out every 3 seconds and shot 4 individual bullets that go straight to the player with a high cadence. The player is not killed by collision with them, as they are not in the air. | 740 | 10 |
+| #28 | Diamond Plane         | ![](https://github.com/Soniaremacha/VentoAureo/blob/Raiden/Design/Enemies/Stage%205/Diamond%20Plane.png) | They are diamond shaped planes that drop a bonus when killed. They throw two rows of bullets towards the player from each wing. | 480 | 40 |
 | #29 | Destroyable Shot Tank | ![]() | They act like tanks and have the same life but shoot bullets that can be destroyed. The player is not killed by collision with them, as they are not in the air.| 180 | 4 |
 
 
@@ -277,8 +277,8 @@ Non-Original Stage enemies:
 
 | Number | Enemy | Image | Info | Points | Hits |
 | ----- | ----- | ----- | ---- | ------- | ---- |
-| #30 | Asteroid              | ![]() | It has a vertical direction to the bottom of the screen. It can collide with you (duh). | 400 | 3 |
-| #31 | Light Shooter Lateral | ![]() | This ships always appear from the sides of the screen shooting only one bullet . | 200 | |
+| #30 | Asteroid              | ![](https://github.com/Soniaremacha/VentoAureo/blob/Raiden/Design/Enemies/Stage%206/Asteroid.png) | It has a vertical direction to the bottom of the screen. It can collide with you (duh). | 400 | 3 |
+| #31 | Light Shooter Lateral | ![](https://github.com/Soniaremacha/VentoAureo/blob/Raiden/Design/Enemies/Stage%206/Light%20Shooter%20lateral.png) | This ships always appear from the sides of the screen shooting only one bullet . | 200 | |
 | #32 | Heavy Orange Airship  | ![]() | It comes from the bottom of the screen. Its big and slow. It has 2 attacks, the 1st one, that deploy 4 bombs (first 2 and 0,5 seconds after 2 more), and a second attack, that shoots bullets horizontally, the middle one has the player direction, but it’s the last to be shoot. Every 2,5 seconds it uses another bomb attack, and after 4 bombs atacks scape from the top of the screen. After the bomb attack comes the normal bullet attack. | 4000 | 140 |
 
 
@@ -303,8 +303,8 @@ Remade enemies:
 
 | Number | Enemy | Image | Info | Points | Hits |
 | ----- | ----- | ----- | ---- | ------- | ---- |
-| #33 | 4 Way Propelled Plane | ![]() | They are more or less as big “medium shooters” and shoot 4 individual shots towards the player every two seconds from their “in-out turrets”. | 2000 | 40 |
-| #34 | Spider Turret         | ![]() | They are “In-out turrets” that follow a tube segment of the map. They are under the tube while moving and go above to shoot a single bullet. | 250 | 4 |
+| #33 | 4 Way Propelled Plane | ![](https://github.com/Soniaremacha/VentoAureo/blob/Raiden/Design/Enemies/Stage%207/4%20Way%20Propelled.png) | They are more or less as big “medium shooters” and shoot 4 individual shots towards the player every two seconds from their “in-out turrets”. | 2000 | 40 |
+| #34 | Spider Turret         | ![](https://github.com/Soniaremacha/VentoAureo/blob/Raiden/Design/Enemies/Stage%207/Spider%20Turret.png) | They are “In-out turrets” that follow a tube segment of the map. They are under the tube while moving and go above to shoot a single bullet. | 250 | 4 |
 
 
 
@@ -315,7 +315,7 @@ Remade enemies:
 | Number | Enemy | Image | Info | Points | Hits |
 | ----- | ----- | ----- | ---- | ------- | ---- |
 | #35 | Hard Light Shooter | ![]() | It shoots a bullet to you every second. When it enters the screen, it starts shooting  after a delay of 3 seconds. Every 4-5 bullets it stop shooting one second. | 150 | 1 |
-| #36 | Large Canon        | ![]() | It shoots every 3 seconds, 5 bullets, with a fixed direction. Once it stops it doesn’t move again until destroyed. | 1200 | 25 |
+| #36 | Large Canon        | ![](https://github.com/Soniaremacha/VentoAureo/blob/Raiden/Design/Enemies/Stage%208/Large%20Cannon.png) | It shoots every 3 seconds, 5 bullets, with a fixed direction. Once it stops it doesn’t move again until destroyed. | 1200 | 25 |
 
 
 ---------------------------------------------------------------------------------------------------------
