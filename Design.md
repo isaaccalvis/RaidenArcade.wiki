@@ -27,6 +27,8 @@
 
 * ### [Narrative and Physical Layout](https://github.com/Soniaremacha/VentoAureo/wiki/Design#narrative-and-physical-layout-1)
 
+* ### [Difficulty of Raiden](https://github.com/Soniaremacha/VentoAureo/wiki/Design#difficulty-of-raiden-1)
+
 ------------------------------
 
 # Shoot Power Up’s
