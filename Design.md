@@ -1,13 +1,68 @@
 
-# Difficulty
+# Difficulty of Raiden
 
 Raiden's difficulty resides in the vast amount of enemies that shoot a lot of bullets at you. Your goal is to dodge this bullet hell through 8 stages, every one getting harder than the other. But the difficulty doesn't consist on being faster than your foes, it's to memorize all the levels. Enemies always spawn at the same time and place, and also do the same shot pattern. In Raiden, the only random things you'll find are the Score objects, found on the floor.
 
-# Weapon List
+# Narrative and Physical Layout
+
+![](https://github.com/Soniaremacha/VentoAureo/blob/Raiden/Wiki%20Images/Gifs/Start.gif)
+
+
+* Stage 1:
+We start the game watching the player aircraft taking off from an aircraft then the first stage begins fighting the first enemies in a forest and finally it ends by fighting the first boss in a deserted field.
+
+
+*¨Stage 2:
+In this stage you fly above a city which appears to be occupied by the enemy forces in this level the player fights trough the city and the devastated roads of it. Only to encounter as a second boss an airplane that slowly transforms its wings into the enemy known as kamikaze which is described later.
+
+
+* Stage 3:
+This stage we begin in a military camp and next the player is moved to a battle in the middle of the sea.
+
+
+* Stage 4:
+The stage begins in a dessert (also the OST changes) and in the an ancient temple appears.
+
+
+* Stage 5:
+The level basically consists in a military base with no important changes.
+
+
+* Stage 6:
+In level six the player goes to the same airship that appears in stage one(but this time the ship is seriously damaged) the the player is launched to space in order to get closer to the enemy main base.
+
+
+* Stage 7:
+Level seven begins with the player in the middle of the space and only one stage remains to face the final enemy
+
+
+* Stage 8:
+You start in the space, and go to the enemy base, that is like a mechanical planet. With the final boss, being part of the machine.
+
+---------------------------------------------------------------------------------------
+# Page Content
+
+### [Weapons](https://github.com/Soniaremacha/VentoAureo/wiki/Design#shoot-power-ups)
 
 * [Shoot Power Ups](https://github.com/Soniaremacha/VentoAureo/wiki/Design#shoot-power-ups)
 * [Missil Power Ups](https://github.com/Soniaremacha/VentoAureo/wiki/Design#missil-power-ups)
 * [Bombs](https://github.com/Soniaremacha/VentoAureo/wiki/Design#bombs)
+
+### [Items](https://github.com/Soniaremacha/VentoAureo/wiki/Design#items)
+
+### [Enemies] (https://github.com/Soniaremacha/VentoAureo/wiki/Design#enemies)
+
+* [Stage 1](https://github.com/Soniaremacha/VentoAureo/wiki/Design#stage-1-1)
+* [Stage 2](https://github.com/Soniaremacha/VentoAureo/wiki/Design#stage-2-1)
+* [Stage 3](https://github.com/Soniaremacha/VentoAureo/wiki/Design#stage-3-1)
+* [Stage 4](https://github.com/Soniaremacha/VentoAureo/wiki/Design#stage-4-1)
+* [Stage 5](https://github.com/Soniaremacha/VentoAureo/wiki/Design#stage-5-1)
+* [Stage 6](https://github.com/Soniaremacha/VentoAureo/wiki/Design#stage-6-1)
+* [Stage 7](https://github.com/Soniaremacha/VentoAureo/wiki/Design#stage-7-1)
+* [Stage 8](https://github.com/Soniaremacha/VentoAureo/wiki/Design#stage-8-1)
+
+
+### [Bosses](https://github.com/Soniaremacha/VentoAureo/wiki/Design#bosses)
 
 ------------------------------
 
@@ -102,48 +157,6 @@ At the start of the game you have 3 Bombs, but you can take up to 7 bombs. If yo
 The explosion needs 3 seconds to be shot, and it has a 4 second explosion effect. You can see the area of explosion.The bombs makes a total of 30 points (counting the 4 seconds of explosion).
 
 You can shoot a second bomb when the effect of the first has finished (final of the explosion animation). The bomb affects all units, flying and terreststral units, and can destroy the enemy bullets too.
-
-# Narrative and Physical Layout
-
-![](https://github.com/Soniaremacha/VentoAureo/blob/Raiden/Wiki%20Images/Gifs/Start.gif)
-
-
-## Stage 1
-
-We start the game watching the player aircraft taking off from an aircraft then the first stage begins fighting the first enemies in a forest and finally it ends by fighting the first boss in a deserted field.
-
-
-## Stage 2
-
-In this stage you fly above a city which appears to be occupied by the enemy forces in this level the player fights trough the city and the devastated roads of it. Only to encounter as a second boss an airplane that slowly transforms its wings into the enemy known as kamikaze which is described later.
-
-## Stage 3
-
-This stage we begin in a military camp and next the player is moved to a battle in the middle of the sea.
-
-
-## Stage 4
-
-The stage begins in a dessert (also the OST changes) and in the an ancient temple appears.
-
-
-## Stage 5
-
-The level basically consists in a military base with no important changes.
-
-
-## Stage 6
-In level six the player goes to the same airship that appears in stage one(but this time the ship is seriously damaged) the the player is launched to space in order to get closer to the enemy main base.
-
-
-## Stage 7
-
-Level seven begins with the player in the middle of the space and only one stage remains to face the final enemy
-
-
-## Stage 8
-
-You start in the space, and go to the enemy base, that is like a mechanical planet. With the final boss, being part of the machine.
 
 
 # Items
