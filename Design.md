@@ -6,15 +6,15 @@ Raiden's difficulty resides in the vast amount of enemies that shoot a lot of bu
 ---------------------------------------------------------------------------------------
 # Page Content
 
-1. ### [Weapons](https://github.com/Soniaremacha/VentoAureo/wiki/Design#shoot-power-ups-1)
+* ### [Weapons](https://github.com/Soniaremacha/VentoAureo/wiki/Design#shoot-power-ups-1)
 
     *  [Shoot Power Ups](https://github.com/Soniaremacha/VentoAureo/wiki/Design#shoot-power-ups-1)
     *  [Missil Power Ups](https://github.com/Soniaremacha/VentoAureo/wiki/Design#missil-power-ups-1)
     *  [Bombs](https://github.com/Soniaremacha/VentoAureo/wiki/Design#bombs-1)
 
-2. ### [Items](https://github.com/Soniaremacha/VentoAureo/wiki/Design#items-1)
+* ### [Items](https://github.com/Soniaremacha/VentoAureo/wiki/Design#items-1)
 
-3. ### [Enemies](https://github.com/Soniaremacha/VentoAureo/wiki/Design#enemies-1)
+* ### [Enemies](https://github.com/Soniaremacha/VentoAureo/wiki/Design#enemies-1)
 
     * [Stage 1](https://github.com/Soniaremacha/VentoAureo/wiki/Design#stage-1-1)
     * [Stage 2](https://github.com/Soniaremacha/VentoAureo/wiki/Design#stage-2-1)
@@ -26,11 +26,11 @@ Raiden's difficulty resides in the vast amount of enemies that shoot a lot of bu
     * [Stage 8](https://github.com/Soniaremacha/VentoAureo/wiki/Design#stage-8-1)
 
 
-4. ### [Bosses](https://github.com/Soniaremacha/VentoAureo/wiki/Design#bosses-1)
+* ### [Bosses](https://github.com/Soniaremacha/VentoAureo/wiki/Design#bosses-1)
 
-5. ### [Controls](https://github.com/Soniaremacha/VentoAureo/wiki/Design#controls-1)
+* ### [Controls](https://github.com/Soniaremacha/VentoAureo/wiki/Design#controls-1)
 
-6. ### [Narrative and Physical Layout](https://github.com/Soniaremacha/VentoAureo/wiki/Design#narrative-and-physical-layout-1)
+* ### [Narrative and Physical Layout](https://github.com/Soniaremacha/VentoAureo/wiki/Design#narrative-and-physical-layout-1)
 
 ------------------------------
 
