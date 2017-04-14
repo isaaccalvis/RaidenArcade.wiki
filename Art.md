@@ -1,36 +1,38 @@
 
 ![](https://github.com/Soniaremacha/VentoAureo/blob/Raiden/Design/Team/Team.png)
 
-_Vento Aureo Team_
+#### _Vento Aureo Team_
 ---------------------------------------------------------------------------------------
 
 # Art Page Content
 
-* ### [Environment]()
+* ### [Environment](https://github.com/Soniaremacha/VentoAureo/wiki/Art#environment-1)
 
-* ### [Stage Tilemaps]()
+* ### [Stage Tilemaps](https://github.com/Soniaremacha/VentoAureo/wiki/Art#stage-tilemaps-1)
 
-    * [Stage 1 Tilemap]()
-    * [Stage 2 Tilemap]()
-    * [Stage 3 Tilemap]()
-    * [Stage 4 Tilemap]()
-    * [Stage 5 Tilemap]()
-    * [Stage 6 Tilemap]()
-    * [Stage 7 Tilemap]()
-    * [Stage 8 Tilemap]()
+    * [Stage 1 Tilemap](https://github.com/Soniaremacha/VentoAureo/wiki/Art#stage-1)
+    * [Stage 2 Tilemap](https://github.com/Soniaremacha/VentoAureo/wiki/Art#stage-2)
+    * [Stage 3 Tilemap](https://github.com/Soniaremacha/VentoAureo/wiki/Art#stage-3)
+    * [Stage 4 Tilemap](https://github.com/Soniaremacha/VentoAureo/wiki/Art#stage-4)
+    * [Stage 5 Tilemap](https://github.com/Soniaremacha/VentoAureo/wiki/Art#stage-5)
+    * [Stage 6 Tilemap](https://github.com/Soniaremacha/VentoAureo/wiki/Art#stage-6)
+    * [Stage 7 Tilemap](https://github.com/Soniaremacha/VentoAureo/wiki/Art#stage-7)
+    * [Stage 8 Tilemap](https://github.com/Soniaremacha/VentoAureo/wiki/Art#stage-8)
 
-* ### Player and Enemies
+* ### [Power-Ups and Bonuses](https://github.com/Soniaremacha/VentoAureo/wiki/Art#power-ups-and-bonuses-1)
 
-* ### Enemies and Bosses SpriteSheets
+* ### [Player and Enemies](https://github.com/Soniaremacha/VentoAureo/wiki/Art#player-and-enemies-1)
 
-    * [Stage 1 Enemies]()
-    * [Stage 2 Enemies]()
-    * [Stage 3 Enemies]()
-    * [Stage 4 Enemies]()
-    * [Stage 5 Enemies]()
-    * [Stage 6 Enemies]()
-    * [Stage 7 Enemies]()
-    * [Stage 8 Enemies]()
+* ### [Enemies and Bosses SpriteSheets](https://github.com/Soniaremacha/VentoAureo/wiki/Art#enemies-and-bosses-spritesheets-1)
+
+    * [Stage 1 Enemies](https://github.com/Soniaremacha/VentoAureo/wiki/Art#stage-1-1)
+    * [Stage 2 Enemies](https://github.com/Soniaremacha/VentoAureo/wiki/Art#stage-2-1)
+    * [Stage 3 Enemies](https://github.com/Soniaremacha/VentoAureo/wiki/Art#stage-3-1)
+    * [Stage 4 Enemies](https://github.com/Soniaremacha/VentoAureo/wiki/Art#stage-4-1)
+    * [Stage 5 Enemies](https://github.com/Soniaremacha/VentoAureo/wiki/Art#stage-5-1)
+    * [Stage 6 Enemies](https://github.com/Soniaremacha/VentoAureo/wiki/Art#stage-6-1)
+    * [Stage 7 Enemies](https://github.com/Soniaremacha/VentoAureo/wiki/Art#stage-7-1)
+    * [Stage 8 Enemies](https://github.com/Soniaremacha/VentoAureo/wiki/Art#stage-8-1)
 
 ---------------------------------------------------------------------------------------
 
