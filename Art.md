@@ -1,6 +1,37 @@
 
 ![](https://github.com/Soniaremacha/VentoAureo/blob/Raiden/Design/Team/Team.png)
 
+_Vento Aureo Team_
+---------------------------------------------------------------------------------------
+
+# Art Page Content
+
+* ### [Environment]()
+
+* ### [Stage Tilemaps]()
+
+    * [Stage 1 Tilemap]()
+    * [Stage 2 Tilemap]()
+    * [Stage 3 Tilemap]()
+    * [Stage 4 Tilemap]()
+    * [Stage 5 Tilemap]()
+    * [Stage 6 Tilemap]()
+    * [Stage 7 Tilemap]()
+    * [Stage 8 Tilemap]()
+
+* ### Player and Enemies
+
+* ### Enemies and Bosses SpriteSheets
+
+    * [Stage 1 Enemies]()
+    * [Stage 2 Enemies]()
+    * [Stage 3 Enemies]()
+    * [Stage 4 Enemies]()
+    * [Stage 5 Enemies]()
+    * [Stage 6 Enemies]()
+    * [Stage 7 Enemies]()
+    * [Stage 8 Enemies]()
+
 ---------------------------------------------------------------------------------------
 
 # Environment
@@ -10,44 +41,48 @@ The first stages show us what is meaned to be our planet in the future , even th
 In the second stage the player flyes over what looks like a military base, in this part machines and metal structures begin to win importance in the enviroment as we pass to the third stage. In the forth and fifth stage there isn’t anything diferent from the other,whereas in the six and the in the last stage the main character is launched outside the earth orbit in order to finally destroy the alien menace, in this stages the only enviromental elements are the enemy spaceships and bases. The next stage begins with the player being trought at space the only background in this scenario is the space wich is represented with a black screen with White points simulating stars.
 And finally in the final stage the player finally faces the enemy’s final fortress wich occupes almost all the screen but this fortress appears to be build in the surface of an asteroid or something similar so the enviroment in this last part of the game is very different from the others and in it we can trully apreciatte the sci-fi theme that represents the game.
 
+## Stage Tilemaps
+
+These Tilemaps are separated by a "base" background, and objects that are above it. Sometimes, the velocity of these objects are not equal to the background's, so you can treat the right side of the image as a spritesheet.
+
 ### Stage 1
 
-![](https://github.com/Soniaremacha/VentoAureo/blob/Raiden/Arte/Tilemaps/Nivel%201%20Tilemap.png)
+![](https://github.com/Soniaremacha/VentoAureo/blob/Raiden/Arte/Tilemaps/Nivel_1_Tilemap.png)
 
 
 ### Stage 2
 
-![](https://github.com/Soniaremacha/VentoAureo/blob/Raiden/Arte/Tilemaps/Nivel%202%20Tilemap.png)
+![](https://github.com/Soniaremacha/VentoAureo/blob/Raiden/Arte/Tilemaps/Nivel_2_Tilemap.png)
 
 
 ### Stage 3
 
-![](https://github.com/Soniaremacha/VentoAureo/blob/Raiden/Arte/Tilemaps/Nivel%203%20Tilemap.png)
+![](https://github.com/Soniaremacha/VentoAureo/blob/Raiden/Arte/Tilemaps/Nivel_3_Tilemap.png)
 
 
 ### Stage 4
 
-![](https://github.com/Soniaremacha/VentoAureo/blob/Raiden/Arte/Tilemaps/Nivel%204%20Tilemap.png)
+![](https://github.com/Soniaremacha/VentoAureo/blob/Raiden/Arte/Tilemaps/Nivel_4_Tilemap.png)
 
 
 ### Stage 5
 
-![](https://github.com/Soniaremacha/VentoAureo/blob/Raiden/Arte/Tilemaps/Nivel%205%20Tilemap.png)
+![](https://github.com/Soniaremacha/VentoAureo/blob/Raiden/Arte/Tilemaps/Nivel_5_Tilemap.png)
 
 
 ### Stage 6
 
-![](https://github.com/Soniaremacha/VentoAureo/blob/Raiden/Arte/Tilemaps/Nivel%206%20Tilemap.png)
+![](https://github.com/Soniaremacha/VentoAureo/blob/Raiden/Arte/Tilemaps/Nivel_6_Tilemap.png)
 
 
 ### Stage 7
 
-![](https://github.com/Soniaremacha/VentoAureo/blob/Raiden/Arte/Tilemaps/Nivel%207%20Tilemap.png)
+![](https://github.com/Soniaremacha/VentoAureo/blob/Raiden/Arte/Tilemaps/Nivel_7_Tilemap.png)
 
 
 ### Stage 8
 
-![](https://github.com/Soniaremacha/VentoAureo/blob/Raiden/Arte/Tilemaps/Nivel%208%20Tilemap.png)
+![](https://github.com/Soniaremacha/VentoAureo/blob/Raiden/Arte/Tilemaps/Nivel_8_Tilemap.png)
 
 
 ## Power ups and bonuses
@@ -66,27 +101,27 @@ As for the bosses the player always faces huge war machines such as a tank the a
 Surely the bosses design is more complex that the normal enemies but they have a small amount of sprites because the majority of them stays static or do not make much moves which is normal considering the size of this enemies.
 
 
-## Enemy List
+# Enemies and Bosses SpriteSheets
 
-### Stage 1
+## Stage 1
 
 | Enemy | Palettes | Image |
 | ----- | -------- | ----- |
-| Light Shooter | #4 #B #A | ![](https://github.com/Soniaremacha/VentoAureo/blob/Raiden/Design/Enemies/Stage%201/Light%20shooter.png)  |
-| Bonus Airship | #F #C #B | ![](https://github.com/Soniaremacha/VentoAureo/blob/Raiden/Design/Enemies/Stage%201/Bonus%20Airship.jpg) |
-| Tank | #7 #A #F | ![](https://github.com/Soniaremacha/VentoAureo/blob/Raiden/Design/Enemies/Stage%201/Tank%20m.png) |
-| Medium Shooter | #7 #C #8 | ![](https://github.com/Soniaremacha/VentoAureo/blob/Raiden/Design/Enemies/Stage%201/Medium%20shooter.png) |
-| Mega Tank | #F #C #O | ![](https://github.com/Soniaremacha/VentoAureo/blob/Raiden/Design/Enemies/Stage%201/Mega%20Tank%20m.png) |
-| Turret | #F #C #O | ![](https://github.com/Soniaremacha/VentoAureo/blob/Raiden/Design/Enemies/Stage%201/Turret.png) |
-| Heavy Shooter | #F #C #O | ![](https://github.com/Soniaremacha/VentoAureo/blob/Raiden/Design/Enemies/Stage%201/Heavy%20Shooter.png) |
-| Mine | #A #C #F | ![](https://github.com/Soniaremacha/VentoAureo/blob/Raiden/Design/Enemies/Stage%201/Mine.png) |
+| Light Shooter | #4 #B #A | ![](https://github.com/Soniaremacha/VentoAureo/blob/Raiden/Arte/Enemies/Common_enemies/Stage_1/Light_Shooter.png)  |
+| Bonus Airship | #F #C #B | ![](https://github.com/Soniaremacha/VentoAureo/blob/Raiden/Arte/Enemies/Common_enemies/Stage_1/Bonus_Airship.png) |
+| Tank | #7 #A #F | ![](https://github.com/Soniaremacha/VentoAureo/blob/Raiden/Arte/Enemies/Common_enemies/Stage_1/Tank.png) |
+| Medium Shooter | #7 #C #8 | ![](https://github.com/Soniaremacha/VentoAureo/blob/Raiden/Arte/Enemies/Common_enemies/Stage_1/Medium_Shooter.png) |
+| Mega Tank | #F #C #O | ![](https://github.com/Soniaremacha/VentoAureo/blob/Raiden/Arte/Enemies/Common_enemies/Stage_1/Mega_Tank.png) |
+| Turret | #F #C #O | ![](https://github.com/Soniaremacha/VentoAureo/blob/Raiden/Arte/Enemies/Common_enemies/Stage_1/Turret.png) |
+| Heavy Shooter | #F #C #O | ![](https://github.com/Soniaremacha/VentoAureo/blob/Raiden/Arte/Enemies/Common_enemies/Stage_1/Heavy_Shooter.png) |
+| Mine | #A #C #F | ![](https://github.com/Soniaremacha/VentoAureo/blob/Raiden/Arte/Enemies/Common_enemies/Stage_1/Mine.png) |
 
-* Desert Spider
+### Boss 1: "Desert Spider"
 
-![](https://github.com/Soniaremacha/VentoAureo/blob/Raiden/Design/Bosses/Bosses/Boss1.png)
+![](https://github.com/Soniaremacha/VentoAureo/blob/Raiden/Arte/Enemies/Bosses/Boss_1.png)
 
 
-### Stage 2
+## Stage 2
 
 * Light Shooter Kamikaze (This objesct uses these palettes: #3)
 
