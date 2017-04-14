@@ -11,14 +11,14 @@
 
 * ### [Enemies](https://github.com/Soniaremacha/VentoAureo/wiki/Design#enemies-1)
 
-    * [Stage 1](https://github.com/Soniaremacha/VentoAureo/wiki/Design#stage-1-1)
-    * [Stage 2](https://github.com/Soniaremacha/VentoAureo/wiki/Design#stage-2-1)
-    * [Stage 3](https://github.com/Soniaremacha/VentoAureo/wiki/Design#stage-3-1)
-    * [Stage 4](https://github.com/Soniaremacha/VentoAureo/wiki/Design#stage-4-1)
-    * [Stage 5](https://github.com/Soniaremacha/VentoAureo/wiki/Design#stage-5-1)
-    * [Stage 6](https://github.com/Soniaremacha/VentoAureo/wiki/Design#stage-6-1)
-    * [Stage 7](https://github.com/Soniaremacha/VentoAureo/wiki/Design#stage-7-1)
-    * [Stage 8](https://github.com/Soniaremacha/VentoAureo/wiki/Design#stage-8-1)
+    * [Stage 1](https://github.com/Soniaremacha/VentoAureo/wiki/Design#stage-1)
+    * [Stage 2](https://github.com/Soniaremacha/VentoAureo/wiki/Design#stage-2)
+    * [Stage 3](https://github.com/Soniaremacha/VentoAureo/wiki/Design#stage-3)
+    * [Stage 4](https://github.com/Soniaremacha/VentoAureo/wiki/Design#stage-4)
+    * [Stage 5](https://github.com/Soniaremacha/VentoAureo/wiki/Design#stage-5)
+    * [Stage 6](https://github.com/Soniaremacha/VentoAureo/wiki/Design#stage-6)
+    * [Stage 7](https://github.com/Soniaremacha/VentoAureo/wiki/Design#stage-7)
+    * [Stage 8](https://github.com/Soniaremacha/VentoAureo/wiki/Design#stage-8)
 
 
 * ### [Bosses](https://github.com/Soniaremacha/VentoAureo/wiki/Design#bosses-1)
