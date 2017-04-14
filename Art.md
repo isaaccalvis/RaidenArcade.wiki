@@ -1,9 +1,3 @@
-
-![](https://github.com/Soniaremacha/VentoAureo/blob/Raiden/Design/Team/Team.png)
-
-#### _Vento Aureo Team_
----------------------------------------------------------------------------------------
-
 # Art Page Content
 
 * ### [Environment](https://github.com/Soniaremacha/VentoAureo/wiki/Art#environment-1)
@@ -43,56 +37,56 @@ The first stages show us what is meaned to be our planet in the future , even th
 In the second stage the player flyes over what looks like a military base, in this part machines and metal structures begin to win importance in the enviroment as we pass to the third stage. In the forth and fifth stage there isn’t anything diferent from the other,whereas in the six and the in the last stage the main character is launched outside the earth orbit in order to finally destroy the alien menace, in this stages the only enviromental elements are the enemy spaceships and bases. The next stage begins with the player being trought at space the only background in this scenario is the space wich is represented with a black screen with White points simulating stars.
 And finally in the final stage the player finally faces the enemy’s final fortress wich occupes almost all the screen but this fortress appears to be build in the surface of an asteroid or something similar so the enviroment in this last part of the game is very different from the others and in it we can trully apreciatte the sci-fi theme that represents the game.
 
-## Stage Tilemaps
+# Stage Tilemaps
 
 These Tilemaps are separated by a "base" background, and objects that are above it. Sometimes, the velocity of these objects are not equal to the background's, so you can treat the right side of the image as a spritesheet.
 
-### Stage 1
+## Stage 1
 
 ![](https://github.com/Soniaremacha/VentoAureo/blob/Raiden/Arte/Tilemaps/Nivel_1_Tilemap.png)
 
 
-### Stage 2
+## Stage 2
 
 ![](https://github.com/Soniaremacha/VentoAureo/blob/Raiden/Arte/Tilemaps/Nivel_2_Tilemap.png)
 
 
-### Stage 3
+## Stage 3
 
 ![](https://github.com/Soniaremacha/VentoAureo/blob/Raiden/Arte/Tilemaps/Nivel_3_Tilemap.png)
 
 
-### Stage 4
+## Stage 4
 
 ![](https://github.com/Soniaremacha/VentoAureo/blob/Raiden/Arte/Tilemaps/Nivel_4_Tilemap.png)
 
 
-### Stage 5
+## Stage 5
 
 ![](https://github.com/Soniaremacha/VentoAureo/blob/Raiden/Arte/Tilemaps/Nivel_5_Tilemap.png)
 
 
-### Stage 6
+## Stage 6
 
 ![](https://github.com/Soniaremacha/VentoAureo/blob/Raiden/Arte/Tilemaps/Nivel_6_Tilemap.png)
 
 
-### Stage 7
+## Stage 7
 
 ![](https://github.com/Soniaremacha/VentoAureo/blob/Raiden/Arte/Tilemaps/Nivel_7_Tilemap.png)
 
 
-### Stage 8
+## Stage 8
 
 ![](https://github.com/Soniaremacha/VentoAureo/blob/Raiden/Arte/Tilemaps/Nivel_8_Tilemap.png)
 
 
-## Power ups and bonuses
+# Power ups and bonuses
 
 ![](https://github.com/Soniaremacha/VentoAureo/blob/Raiden/Arte/Objects/Powerups%20and%20bonusues%20(bueno).png)
 
 
-## Player and Enemies
+# Player and Enemies
 
 ![](https://github.com/Soniaremacha/VentoAureo/blob/Raiden/Arte/Players/Players.png)
 
@@ -253,3 +247,9 @@ Surely the bosses design is more complex that the normal enemies but they have a
 
 
 Return to [Home](Home)
+
+---------------------------------------------------------------------------------------
+
+![](https://github.com/Soniaremacha/VentoAureo/blob/Raiden/Design/Team/Team.png)
+
+#### _Vento Aureo Team_
