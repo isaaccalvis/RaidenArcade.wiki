@@ -1,10 +1,5 @@
-__
-# Difficulty of Raiden
 
-Raiden's difficulty resides in the vast amount of enemies that shoot a lot of bullets at you. Your goal is to dodge this bullet hell through 8 stages, every one getting harder than the other. But the difficulty doesn't consist on being faster than your foes, it's to memorize all the levels. Enemies always spawn at the same time and place, and also do the same shot pattern. In Raiden, the only random things you'll find are the Score objects, found on the floor.
-
----------------------------------------------------------------------------------------
-# Page Content
+# Design Page Content
 
 * ### [Weapons](https://github.com/Soniaremacha/VentoAureo/wiki/Design#shoot-power-ups-1)
 
@@ -419,6 +414,10 @@ Level seven begins with the player in the middle of the space and only one stage
 * Stage 8:
 You start in the space, and go to the enemy base, that is like a mechanical planet. With the final boss, being part of the machine.
 
+
+# Difficulty of Raiden
+
+Raiden's difficulty resides in the vast amount of enemies that shoot a lot of bullets at you. Your goal is to dodge this bullet hell through 8 stages, every one getting harder than the other. But the difficulty doesn't consist on being faster than your foes, it's to memorize all the levels. Enemies always spawn at the same time and place, and also do the same shot pattern. In Raiden, the only random things you'll find are the Score objects, found on the floor.
 
 Return to [Home](Home)
 ***
