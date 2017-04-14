@@ -30,6 +30,8 @@ Raiden's difficulty resides in the vast amount of enemies that shoot a lot of bu
 
 5. ### [Controls](https://github.com/Soniaremacha/VentoAureo/wiki/Design#controls-1)
 
+6. ### [Narrative and Physical Layout](https://github.com/Soniaremacha/VentoAureo/wiki/Design#narrative-and-physical-layout-1)
+
 ------------------------------
 
 # Shoot Power Up’s
